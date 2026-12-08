@@ -1,0 +1,653 @@
+provider,provider_label,gpu_model,gpu_slug,vram_gb,offer_type,region,price_usd_hr,min_gpu_count,available_count,interconnect,source_url,fetched_at,rent_url
+vast,Vast.ai,A10,a10,22,on-demand,,0.229,1,3,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/vast?gpu=a10&src=hf-dataset
+aws,AWS,A10,a10,24,spot,,0.263,4,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/aws?gpu=a10&count=4&src=hf-dataset
+azure,Azure,A10,a10,24,spot,,0.591,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/azure?gpu=a10&src=hf-dataset
+modal,Modal,A10,a10,24,on-demand,,0.99,1,,,https://modal.com/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/modal?gpu=a10&src=hf-dataset
+aws,AWS,A10,a10,24,on-demand,,1.006,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/aws?gpu=a10&src=hf-dataset
+baseten,Baseten,A10,a10,24,on-demand,,1.207,1,,,https://www.baseten.co/pricing/,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/baseten?gpu=a10&src=hf-dataset
+lambdalabs,Lambda,A10,a10,24,on-demand,,1.29,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/lambdalabs?gpu=a10&src=hf-dataset
+fluence,Fluence,A10,a10,24,on-demand,,1.419,1,,,https://fluence.ai/gpu-cloud,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/fluence?gpu=a10&src=hf-dataset
+oci,Oracle Cloud,A10,a10,24,on-demand,,2,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/oci?gpu=a10&src=hf-dataset
+azure,Azure,A10,a10,24,on-demand,,3.2,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/azure?gpu=a10&src=hf-dataset
+vast,Vast.ai,A100 40GB,a100-40gb,40,on-demand,,0.389,1,29,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/vast?gpu=a100-40gb&src=hf-dataset
+fluence,Fluence,A100 40GB,a100-40gb,40,on-demand,,0.466,3,,,https://fluence.ai/gpu-cloud,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/fluence?gpu=a100-40gb&count=3&src=hf-dataset
+aws,AWS,A100 40GB,a100-40gb,40,spot,,0.697,8,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/aws?gpu=a100-40gb&count=8&src=hf-dataset
+azure,Azure,A100 40GB,a100-40gb,40,spot,,0.738,8,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/azure?gpu=a100-40gb&count=8&src=hf-dataset
+clore,Clore.ai,A100 40GB,a100-40gb,40,on-demand,,0.831,1,3,,https://clore.ai/marketplace?gpu=A100SXM440GB,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/clore?gpu=a100-40gb&to=https%3A%2F%2Fclore.ai%2Fmarketplace%3Fgpu%3DA100SXM440GB&src=hf-dataset
+verda,Verda,A100 40GB,a100-40gb,40,spot,,0.866,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/verda?gpu=a100-40gb&src=hf-dataset
+runpod,RunPod,A100 40GB,a100-40gb,40,community,,1,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=a100-40gb&src=hf-dataset
+databasemart,Database Mart,A100 40GB,a100-40gb,40,reserved,,1.095,1,,,https://console.databasemart.com/check/gpu_a100_01/59ff1c8d526b4fbc857ce273ad1cb514,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/databasemart?gpu=a100-40gb&to=https%3A%2F%2Fconsole.databasemart.com%2Fcheck%2Fgpu_a100_01%2F59ff1c8d526b4fbc857ce273ad1cb514&src=hf-dataset
+northflank,Northflank,A100 40GB,a100-40gb,40,on-demand,,1.42,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/northflank?gpu=a100-40gb&src=hf-dataset
+gcp,Google Cloud,A100 40GB,a100-40gb,40,spot,,1.721,16,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/gcp?gpu=a100-40gb&count=16&src=hf-dataset
+verda,Verda,A100 40GB,a100-40gb,40,on-demand,,1.732,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/verda?gpu=a100-40gb&src=hf-dataset
+lambdalabs,Lambda,A100 40GB,a100-40gb,40,on-demand,,1.99,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/lambdalabs?gpu=a100-40gb&src=hf-dataset
+modal,Modal,A100 40GB,a100-40gb,40,on-demand,,2.189,1,,,https://modal.com/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/modal?gpu=a100-40gb&src=hf-dataset
+gcp,Google Cloud,A100 40GB,a100-40gb,40,on-demand,,2.486,16,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/gcp?gpu=a100-40gb&count=16&src=hf-dataset
+aws,AWS,A100 40GB,a100-40gb,40,on-demand,,2.745,8,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/aws?gpu=a100-40gb&count=8&src=hf-dataset
+oci,Oracle Cloud,A100 40GB,a100-40gb,40,on-demand,,3.05,8,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/oci?gpu=a100-40gb&count=8&src=hf-dataset
+azure,Azure,A100 40GB,a100-40gb,40,on-demand,,3.4,8,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/azure?gpu=a100-40gb&count=8&src=hf-dataset
+azure,Azure,A100 80GB,a100-80gb,80,spot,,0.679,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/azure?gpu=a100-80gb&src=hf-dataset
+lium,Lium,A100 80GB,a100-80gb,80,on-demand,,0.8,1,2,,https://lium.io/?gpu=NVIDIA%20A100%2080GB%20PCIe,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/lium?gpu=a100-80gb&to=https%3A%2F%2Flium.io%2F%3Fgpu%3DNVIDIA%2520A100%252080GB%2520PCIe&src=hf-dataset
+vast,Vast.ai,A100 80GB,a100-80gb,80,on-demand,,0.869,1,29,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/vast?gpu=a100-80gb&src=hf-dataset
+lium,Lium,A100 80GB,a100-80gb,80,spot,,0.87,1,1,,https://lium.io/?gpu=NVIDIA%20A100-SXM4-80GB,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/lium?gpu=a100-80gb&to=https%3A%2F%2Flium.io%2F%3Fgpu%3DNVIDIA%2520A100-SXM4-80GB&src=hf-dataset
+fluence,Fluence,A100 80GB,a100-80gb,80,spot,,0.958,1,,,https://fluence.ai/gpu-cloud,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/fluence?gpu=a100-80gb&src=hf-dataset
+thundercompute,Thunder Compute,A100 80GB,a100-80gb,80,on-demand,,1.09,1,,,https://www.thundercompute.com/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/thundercompute?gpu=a100-80gb&src=hf-dataset
+openrelay,OpenRelay,A100 80GB,a100-80gb,80,on-demand,,1.1,1,,,https://openrelay.inc/gpus/a100,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/openrelay?gpu=a100-80gb&src=hf-dataset
+fluence,Fluence,A100 80GB,a100-80gb,80,on-demand,,1.101,1,,,https://fluence.ai/gpu-cloud,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/fluence?gpu=a100-80gb&src=hf-dataset
+runpod,RunPod,A100 80GB,a100-80gb,80,community,,1.19,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=a100-80gb&src=hf-dataset
+verda,Verda,A100 80GB,a100-80gb,80,spot,,1.292,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/verda?gpu=a100-80gb&src=hf-dataset
+coreweave,CoreWeave,A100 80GB,a100-80gb,80,spot,,1.38,8,,,https://www.coreweave.com/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/coreweave?gpu=a100-80gb&count=8&src=hf-dataset
+hyperstack,Hyperstack,A100 80GB,a100-80gb,80,on-demand,,1.4,1,,nvlink,https://www.hyperstack.cloud/gpu-pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/hyperstack?gpu=a100-80gb&src=hf-dataset
+deepinfra,DeepInfra,A100 80GB,a100-80gb,80,on-demand,,1.49,1,,,https://deepinfra.com/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/deepinfra?gpu=a100-80gb&src=hf-dataset
+vultr,Vultr,A100 80GB,a100-80gb,80,spot,,1.49,8,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/vultr?gpu=a100-80gb&count=8&src=hf-dataset
+quantacloud,QuantaCloud,A100 80GB,a100-80gb,80,on-demand,,1.51,1,,nvlink,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/quantacloud?gpu=a100-80gb&src=hf-dataset
+koyeb,Koyeb,A100 80GB,a100-80gb,80,serverless,,1.6,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/koyeb?gpu=a100-80gb&src=hf-dataset
+aws,AWS,A100 80GB,a100-80gb,80,spot,,1.67,8,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/aws?gpu=a100-80gb&count=8&src=hf-dataset
+northflank,Northflank,A100 80GB,a100-80gb,80,on-demand,,1.76,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/northflank?gpu=a100-80gb&src=hf-dataset
+gcp,Google Cloud,A100 80GB,a100-80gb,80,spot,,1.841,2,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/gcp?gpu=a100-80gb&count=2&src=hf-dataset
+theta,Theta EdgeCloud,A100 80GB,a100-80gb,80,on-demand,,1.99,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/theta?gpu=a100-80gb&src=hf-dataset
+crusoe,Crusoe,A100 80GB,a100-80gb,80,on-demand,,2,1,,,https://www.crusoe.ai/cloud/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/crusoe?gpu=a100-80gb&src=hf-dataset
+runpod,RunPod,A100 80GB,a100-80gb,80,on-demand,,2.09,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=a100-80gb&src=hf-dataset
+runpod,RunPod,A100 80GB,a100-80gb,80,reserved,,2.09,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=a100-80gb&src=hf-dataset
+databasemart,Database Mart,A100 80GB,a100-80gb,80,reserved,,2.327,1,,,https://console.databasemart.com/check/gpu_a100_02/cb5ebee2c4fd4579a037bbdbca1497e9,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/databasemart?gpu=a100-80gb&to=https%3A%2F%2Fconsole.databasemart.com%2Fcheck%2Fgpu_a100_02%2Fcb5ebee2c4fd4579a037bbdbca1497e9&src=hf-dataset
+vultr,Vultr,A100 80GB,a100-80gb,80,on-demand,ewr,2.397,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/vultr?gpu=a100-80gb&src=hf-dataset
+verda,Verda,A100 80GB,a100-80gb,80,on-demand,,2.584,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/verda?gpu=a100-80gb&src=hf-dataset
+modal,Modal,A100 80GB,a100-80gb,80,on-demand,,2.689,1,,,https://modal.com/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/modal?gpu=a100-80gb&src=hf-dataset
+ovhcloud,OVHcloud,A100 80GB,a100-80gb,80,on-demand,,3.07,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/ovhcloud?gpu=a100-80gb&src=hf-dataset
+lambdalabs,Lambda,A100 80GB,a100-80gb,80,on-demand,,3.19,8,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/lambdalabs?gpu=a100-80gb&count=8&src=hf-dataset
+gcp,Google Cloud,A100 80GB,a100-80gb,80,on-demand,,3.356,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/gcp?gpu=a100-80gb&src=hf-dataset
+aws,AWS,A100 80GB,a100-80gb,80,on-demand,,3.431,8,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/aws?gpu=a100-80gb&count=8&src=hf-dataset
+azure,Azure,A100 80GB,a100-80gb,80,on-demand,,3.673,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/azure?gpu=a100-80gb&src=hf-dataset
+baseten,Baseten,A100 80GB,a100-80gb,80,on-demand,,4,1,,,https://www.baseten.co/pricing/,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/baseten?gpu=a100-80gb&src=hf-dataset
+oci,Oracle Cloud,A100 80GB,a100-80gb,80,on-demand,,4,8,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/oci?gpu=a100-80gb&count=8&src=hf-dataset
+replicate,Replicate,A100 80GB,a100-80gb,80,on-demand,,5.04,1,,,https://replicate.com/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/replicate?gpu=a100-80gb&src=hf-dataset
+vultr,Vultr,A16,a16,16,on-demand,,0.471,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/vultr?gpu=a16&src=hf-dataset
+exoscale,Exoscale,A30,a30,24,on-demand,,1.226,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/exoscale?gpu=a30&src=hf-dataset
+runpod,RunPod,A40,a40,48,on-demand,,0.59,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=a40&src=hf-dataset
+runpod,RunPod,A40,a40,48,reserved,,0.59,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=a40&src=hf-dataset
+databasemart,Database Mart,A40,a40,48,reserved,,0.752,1,,,https://console.databasemart.com/check/gpu_a40_01/b5618711d2574dabb63755c2f8bdf1b4,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/databasemart?gpu=a40&to=https%3A%2F%2Fconsole.databasemart.com%2Fcheck%2Fgpu_a40_01%2Fb5618711d2574dabb63755c2f8bdf1b4&src=hf-dataset
+fluence,Fluence,A40,a40,48,on-demand,,0.939,1,,,https://fluence.ai/gpu-cloud,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/fluence?gpu=a40&src=hf-dataset
+exoscale,Exoscale,A40,a40,48,on-demand,,1.045,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/exoscale?gpu=a40&src=hf-dataset
+vultr,Vultr,A40,a40,48,on-demand,,1.712,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/vultr?gpu=a40&src=hf-dataset
+runpod,RunPod,A5000,a5000,24,community,,0.16,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=a5000&src=hf-dataset
+vast,Vast.ai,A5000,a5000,24,on-demand,,0.162,1,10,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/vast?gpu=a5000&src=hf-dataset
+runpod,RunPod,A5000,a5000,24,on-demand,,0.27,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=a5000&src=hf-dataset
+runpod,RunPod,A5000,a5000,24,reserved,,0.27,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=a5000&src=hf-dataset
+databasemart,Database Mart,A5000,a5000,24,reserved,,0.478,1,,,https://console.databasemart.com/check/gpu_a5000_01/9bde417ba6f04f6a8e287ba574f98998,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/databasemart?gpu=a5000&to=https%3A%2F%2Fconsole.databasemart.com%2Fcheck%2Fgpu_a5000_01%2F9bde417ba6f04f6a8e287ba574f98998&src=hf-dataset
+exoscale,Exoscale,A5000,a5000,24,on-demand,,1.34,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/exoscale?gpu=a5000&src=hf-dataset
+fluence,Fluence,A5000,a5000,24,on-demand,,1.562,1,,,https://fluence.ai/gpu-cloud,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/fluence?gpu=a5000&src=hf-dataset
+runpod,RunPod,A6000,a6000,48,community,,0.33,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=a6000&src=hf-dataset
+vast,Vast.ai,A6000,a6000,48,on-demand,,0.336,1,4,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/vast?gpu=a6000&src=hf-dataset
+thundercompute,Thunder Compute,A6000,a6000,48,on-demand,,0.35,1,,,https://www.thundercompute.com/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/thundercompute?gpu=a6000&src=hf-dataset
+lium,Lium,A6000,a6000,48,on-demand,,0.42,1,11,,https://lium.io/?gpu=NVIDIA%20RTX%20A6000,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/lium?gpu=a6000&to=https%3A%2F%2Flium.io%2F%3Fgpu%3DNVIDIA%2520RTX%2520A6000&src=hf-dataset
+lium,Lium,A6000,a6000,48,spot,,0.42,1,1,nvlink,https://lium.io/?gpu=NVIDIA%20RTX%20A6000,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/lium?gpu=a6000&to=https%3A%2F%2Flium.io%2F%3Fgpu%3DNVIDIA%2520RTX%2520A6000&src=hf-dataset
+tensordock,TensorDock,A6000,a6000,48,on-demand,,0.45,1,1,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/tensordock?gpu=a6000&src=hf-dataset
+fluence,Fluence,A6000,a6000,48,on-demand,,0.462,4,,,https://fluence.ai/gpu-cloud,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/fluence?gpu=a6000&count=4&src=hf-dataset
+verda,Verda,A6000,a6000,48,spot,,0.476,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/verda?gpu=a6000&src=hf-dataset
+hyperstack,Hyperstack,A6000,a6000,48,on-demand,,0.5,1,,,https://www.hyperstack.cloud/gpu-pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/hyperstack?gpu=a6000&src=hf-dataset
+quantacloud,QuantaCloud,A6000,a6000,48,on-demand,,0.53,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/quantacloud?gpu=a6000&src=hf-dataset
+runpod,RunPod,A6000,a6000,48,on-demand,,0.69,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=a6000&src=hf-dataset
+runpod,RunPod,A6000,a6000,48,reserved,,0.69,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=a6000&src=hf-dataset
+koyeb,Koyeb,A6000,a6000,48,serverless,,0.75,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/koyeb?gpu=a6000&src=hf-dataset
+databasemart,Database Mart,A6000,a6000,48,reserved,,0.752,1,,,https://console.databasemart.com/check/gpu_a6000_01/d0e2f9a13e8e4f3f98694f3ed56b9ef5,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/databasemart?gpu=a6000&to=https%3A%2F%2Fconsole.databasemart.com%2Fcheck%2Fgpu_a6000_01%2Fd0e2f9a13e8e4f3f98694f3ed56b9ef5&src=hf-dataset
+verda,Verda,A6000,a6000,48,on-demand,,0.951,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/verda?gpu=a6000&src=hf-dataset
+lambdalabs,Lambda,A6000,a6000,48,on-demand,,1.09,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/lambdalabs?gpu=a6000&src=hf-dataset
+gcp,Google Cloud,B200,b200,180,spot,,1.74,8,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/gcp?gpu=b200&count=8&src=hf-dataset
+vultr,Vultr,B200,b200,180,spot,,3.2,8,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/vultr?gpu=b200&count=8&src=hf-dataset
+aws,AWS,B200,b200,180,spot,,3.359,8,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/aws?gpu=b200&count=8&src=hf-dataset
+impossiblecloud,Impossible Cloud,B200,b200,180,reserved,EU,4.21,8,,infiniband,https://www.impossiblecloud.com/baremetal?utm_source=fastgpu&utm_medium=referral&utm_campaign=baremetal_listings,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/impossiblecloud?gpu=b200&count=8&src=hf-dataset
+together,Together AI,B200,b200,180,spot,,4.65,1,,,https://www.together.ai/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/together?gpu=b200&src=hf-dataset
+deepinfra,DeepInfra,B200,b200,180,on-demand,,4.89,1,,,https://deepinfra.com/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/deepinfra?gpu=b200&src=hf-dataset
+fluence,Fluence,B200,b200,192,spot,,4.95,8,,,https://fluence.ai/gpu-cloud,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/fluence?gpu=b200&count=8&src=hf-dataset
+gmi,GMI Cloud,B200,b200,180,on-demand,,5,1,,,https://www.gmicloud.ai/en/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/gmi?gpu=b200&src=hf-dataset
+coreweave,CoreWeave,B200,b200,180,spot,,5.01,8,,,https://www.coreweave.com/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/coreweave?gpu=b200&count=8&src=hf-dataset
+verda,Verda,B200,b200,180,spot,,5.22,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/verda?gpu=b200&src=hf-dataset
+gpuwerk,GPUwerk,B200,b200,180,on-demand,EU-Central,5.49,1,,,https://gpuwerk.com/gpus/b200/,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/gpuwerk?gpu=b200&src=hf-dataset
+lium,Lium,B200,b200,179,spot,,5.7,1,2,,https://lium.io/?gpu=NVIDIA%20B200,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/lium?gpu=b200&to=https%3A%2F%2Flium.io%2F%3Fgpu%3DNVIDIA%2520B200&src=hf-dataset
+northflank,Northflank,B200,b200,180,on-demand,,5.87,8,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/northflank?gpu=b200&count=8&src=hf-dataset
+runpod,RunPod,B200,b200,180,community,,5.98,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=b200&src=hf-dataset
+lium,Lium,B200,b200,179,on-demand,,6.1,1,2,,https://lium.io/?gpu=NVIDIA%20B200,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/lium?gpu=b200&to=https%3A%2F%2Flium.io%2F%3Fgpu%3DNVIDIA%2520B200&src=hf-dataset
+fluence,Fluence,B200,b200,192,on-demand,,6.712,1,,,https://fluence.ai/gpu-cloud,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/fluence?gpu=b200&src=hf-dataset
+hyperstack,Hyperstack,B200,b200,180,on-demand,,7,1,0,,https://www.hyperstack.cloud/gpu-pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/hyperstack?gpu=b200&src=hf-dataset
+impossiblecloud,Impossible Cloud,B200,b200,180,reserved,North America,7.36,8,,,https://www.impossiblecloud.com/baremetal?utm_source=fastgpu&utm_medium=referral&utm_campaign=baremetal_listings,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/impossiblecloud?gpu=b200&count=8&src=hf-dataset
+modal,Modal,B200,b200,180,on-demand,,7.492,1,,,https://modal.com/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/modal?gpu=b200&src=hf-dataset
+openrelay,OpenRelay,B200,b200,180,on-demand,,7.5,1,,,https://openrelay.inc/gpus/b200,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/openrelay?gpu=b200&src=hf-dataset
+lambdalabs,Lambda,B200,b200,180,on-demand,,7.69,8,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/lambdalabs?gpu=b200&count=8&src=hf-dataset
+crusoe,Crusoe,B200,b200,180,on-demand,,8.5,1,,,https://www.crusoe.ai/cloud/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/crusoe?gpu=b200&src=hf-dataset
+nebius,Nebius,B200,b200,180,on-demand,,8.5,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/nebius?gpu=b200&src=hf-dataset
+runpod,RunPod,B200,b200,180,on-demand,,8.99,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=b200&src=hf-dataset
+runpod,RunPod,B200,b200,180,reserved,,8.99,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=b200&src=hf-dataset
+together,Together AI,B200,b200,180,on-demand,,9.29,1,,,https://www.together.ai/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/together?gpu=b200&src=hf-dataset
+baseten,Baseten,B200,b200,180,on-demand,,9.98,1,,,https://www.baseten.co/pricing/,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/baseten?gpu=b200&src=hf-dataset
+verda,Verda,B200,b200,180,on-demand,,10.44,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/verda?gpu=b200&src=hf-dataset
+gcp,Google Cloud,B200,b200,180,reserved,,11.277,8,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/gcp?gpu=b200&count=8&src=hf-dataset
+vast,Vast.ai,B200,b200,179,on-demand,,11.885,1,8,nvlink,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/vast?gpu=b200&src=hf-dataset
+oci,Oracle Cloud,B200,b200,180,on-demand,,14,8,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/oci?gpu=b200&count=8&src=hf-dataset
+aws,AWS,B200,b200,180,on-demand,,14.242,8,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/aws?gpu=b200&count=8&src=hf-dataset
+lium,Lium,B300,b300,269,spot,,4,8,8,nvlink,https://lium.io/?gpu=NVIDIA%20B300%20SXM6%20AC,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/lium?gpu=b300&count=8&to=https%3A%2F%2Flium.io%2F%3Fgpu%3DNVIDIA%2520B300%2520SXM6%2520AC&src=hf-dataset
+impossiblecloud,Impossible Cloud,B300,b300,270,reserved,North America,4.32,8,,infiniband,https://www.impossiblecloud.com/baremetal?utm_source=fastgpu&utm_medium=referral&utm_campaign=baremetal_listings,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/impossiblecloud?gpu=b300&count=8&src=hf-dataset
+fluence,Fluence,B300,b300,288,spot,,4.4,8,,,https://fluence.ai/gpu-cloud,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/fluence?gpu=b300&count=8&src=hf-dataset
+impossiblecloud,Impossible Cloud,B300,b300,270,reserved,EU,4.49,8,,infiniband,https://www.impossiblecloud.com/baremetal?utm_source=fastgpu&utm_medium=referral&utm_campaign=baremetal_listings,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/impossiblecloud?gpu=b300&count=8&src=hf-dataset
+impossiblecloud,Impossible Cloud,B300,b300,270,reserved,US,4.49,8,,infiniband,https://www.impossiblecloud.com/baremetal?utm_source=fastgpu&utm_medium=referral&utm_campaign=baremetal_listings,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/impossiblecloud?gpu=b300&count=8&src=hf-dataset
+aws,AWS,B300,b300,270,spot,,4.952,8,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/aws?gpu=b300&count=8&src=hf-dataset
+daytona,Daytona,B300,b300,270,spot,,5.17,1,,,https://www.daytona.io/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/daytona?gpu=b300&src=hf-dataset
+everxcloud,EverXCloud,B300,b300,288,spot,,5.18,1,,,https://everxcloud.ai/en/gpu/b300-288gb,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/everxcloud?gpu=b300&src=hf-dataset
+coreweave,CoreWeave,B300,b300,270,spot,,5.4,8,,,https://www.coreweave.com/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/coreweave?gpu=b300&count=8&src=hf-dataset
+together,Together AI,B300,b300,270,spot,,5.75,1,,,https://www.together.ai/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/together?gpu=b300&src=hf-dataset
+deepinfra,DeepInfra,B300,b300,270,on-demand,,5.89,1,,,https://deepinfra.com/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/deepinfra?gpu=b300&src=hf-dataset
+impossiblecloud,Impossible Cloud,B300,b300,270,reserved,,6.32,8,,,https://www.impossiblecloud.com/baremetal?utm_source=fastgpu&utm_medium=referral&utm_campaign=baremetal_listings,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/impossiblecloud?gpu=b300&count=8&src=hf-dataset
+gpuwerk,GPUwerk,B300,b300,270,on-demand,EU-Central,6.49,1,,,https://gpuwerk.com/gpus/b300/,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/gpuwerk?gpu=b300&src=hf-dataset
+impossiblecloud,Impossible Cloud,B300,b300,270,reserved,APAC,6.66,8,,,https://www.impossiblecloud.com/baremetal?utm_source=fastgpu&utm_medium=referral&utm_campaign=baremetal_listings,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/impossiblecloud?gpu=b300&count=8&src=hf-dataset
+verda,Verda,B300,b300,268,spot,,6.925,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/verda?gpu=b300&src=hf-dataset
+runpod,RunPod,B300,b300,288,community,,6.94,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=b300&src=hf-dataset
+paperspace,Paperspace,B300,b300,270,reserved,,7.94,1,,,https://www.digitalocean.com/pricing/gpu-droplets,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/paperspace?gpu=b300&src=hf-dataset
+fluence,Fluence,B300,b300,288,on-demand,,8.69,8,,,https://fluence.ai/gpu-cloud,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/fluence?gpu=b300&count=8&src=hf-dataset
+modal,Modal,B300,b300,270,on-demand,,8.989,1,,,https://modal.com/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/modal?gpu=b300&src=hf-dataset
+daytona,Daytona,B300,b300,270,on-demand,,8.99,1,,,https://www.daytona.io/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/daytona?gpu=b300&src=hf-dataset
+runpod,RunPod,B300,b300,288,on-demand,,9.29,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=b300&src=hf-dataset
+openrelay,OpenRelay,B300,b300,288,on-demand,,9.49,1,,,https://openrelay.inc/gpus/b300,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/openrelay?gpu=b300&src=hf-dataset
+nebius,Nebius,B300,b300,270,on-demand,,9.5,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/nebius?gpu=b300&src=hf-dataset
+crusoe,Crusoe,B300,b300,270,on-demand,,9.9,1,,,https://www.crusoe.ai/cloud/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/crusoe?gpu=b300&src=hf-dataset
+hyperstack,Hyperstack,B300,b300,270,on-demand,,10,1,,,https://www.hyperstack.cloud/gpu-pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/hyperstack?gpu=b300&src=hf-dataset
+vast,Vast.ai,B300,b300,269,on-demand,,10.203,1,9,nvlink,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/vast?gpu=b300&src=hf-dataset
+lium,Lium,B300,b300,269,on-demand,,10.56,1,6,,https://lium.io/browse-pods/95a849e3-b023-45d8-aff2-428c416fcef1,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/lium?gpu=b300&to=https%3A%2F%2Flium.io%2Fbrowse-pods%2F95a849e3-b023-45d8-aff2-428c416fcef1&src=hf-dataset
+paperspace,Paperspace,B300,b300,270,on-demand,,11.19,1,,,https://www.digitalocean.com/pricing/gpu-droplets,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/paperspace?gpu=b300&src=hf-dataset
+together,Together AI,B300,b300,270,on-demand,,11.49,1,,,https://www.together.ai/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/together?gpu=b300&src=hf-dataset
+verda,Verda,B300,b300,268,on-demand,,13.85,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/verda?gpu=b300&src=hf-dataset
+oci,Oracle Cloud,B300,b300,270,on-demand,,15,8,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/oci?gpu=b300&count=8&src=hf-dataset
+aws,AWS,B300,b300,270,on-demand,,17.802,8,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/aws?gpu=b300&count=8&src=hf-dataset
+gpuwerk,GPUwerk,DGX Spark,dgx-spark,128,spot,,0.49,1,,,https://console.gpuwerk.com/deploy?type=spark-1x,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/gpuwerk?gpu=dgx-spark&src=hf-dataset
+interserver,InterServer,DGX Spark,dgx-spark,128,reserved,New York,0.684,1,,,https://www.interserver.net/dedicated/nvidia-dgx-spark?server=1441,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/interserver?gpu=dgx-spark&to=https%3A%2F%2Fwww.interserver.net%2Fdedicated%2Fnvidia-dgx-spark%3Fserver%3D1441&src=hf-dataset
+gpuwerk,GPUwerk,DGX Spark,dgx-spark,128,on-demand,,0.79,1,,,https://console.gpuwerk.com/deploy?type=spark-1x,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/gpuwerk?gpu=dgx-spark&src=hf-dataset
+gmi,GMI Cloud,GB200,gb200,186,on-demand,,8,1,,,https://www.gmicloud.ai/en/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/gmi?gpu=gb200&src=hf-dataset
+oci,Oracle Cloud,GB200,gb200,186,on-demand,,16,4,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/oci?gpu=gb200&count=4&src=hf-dataset
+azure,Azure,GB200,gb200,186,on-demand,,27.04,4,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/azure?gpu=gb200&count=4&src=hf-dataset
+azure,Azure,GB200,gb200,186,spot,,27.04,4,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/azure?gpu=gb200&count=4&src=hf-dataset
+verda,Verda,GB300,gb300,288,spot,,7.964,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/verda?gpu=gb300&src=hf-dataset
+together,Together AI,GB300,gb300,279,on-demand,,15.79,1,,,https://www.together.ai/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/together?gpu=gb300&src=hf-dataset
+verda,Verda,GB300,gb300,288,on-demand,,15.928,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/verda?gpu=gb300&src=hf-dataset
+oci,Oracle Cloud,GB300,gb300,270,on-demand,,18,4,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/oci?gpu=gb300&count=4&src=hf-dataset
+vultr,Vultr,GH200,gh200,96,spot,,1.99,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/vultr?gpu=gh200&src=hf-dataset
+lambdalabs,Lambda,GH200,gh200,96,on-demand,,2.59,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/lambdalabs?gpu=gh200&src=hf-dataset
+clore,Clore.ai,H100 NVL,h100-nvl,94,on-demand,,0.984,2,3,,https://clore.ai/marketplace?gpu=H100%20NVL,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/clore?gpu=h100-nvl&count=2&to=https%3A%2F%2Fclore.ai%2Fmarketplace%3Fgpu%3DH100%2520NVL&src=hf-dataset
+azure,Azure,H100 NVL,h100-nvl,94,spot,,1.396,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/azure?gpu=h100-nvl&src=hf-dataset
+runpod,RunPod,H100 NVL,h100-nvl,94,community,,2.59,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=h100-nvl&src=hf-dataset
+vast,Vast.ai,H100 NVL,h100-nvl,94,on-demand,,2.804,1,7,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/vast?gpu=h100-nvl&src=hf-dataset
+runpod,RunPod,H100 NVL,h100-nvl,94,on-demand,,3.19,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=h100-nvl&src=hf-dataset
+runpod,RunPod,H100 NVL,h100-nvl,94,reserved,,3.19,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=h100-nvl&src=hf-dataset
+fluence,Fluence,H100 NVL,h100-nvl,94,on-demand,,4.514,2,,,https://fluence.ai/gpu-cloud,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/fluence?gpu=h100-nvl&count=2&src=hf-dataset
+azure,Azure,H100 NVL,h100-nvl,94,on-demand,,6.98,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/azure?gpu=h100-nvl&src=hf-dataset
+impossiblecloud,Impossible Cloud,H100 PCIe,h100-pcie,80,reserved,EU,1.73,1,,infiniband,https://www.impossiblecloud.com/baremetal?utm_source=fastgpu&utm_medium=referral&utm_campaign=baremetal_listings,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/impossiblecloud?gpu=h100-pcie&src=hf-dataset
+lium,Lium,H100 PCIe,h100-pcie,80,on-demand,,1.9,1,3,,https://lium.io/?gpu=NVIDIA%20H100%20PCIe,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/lium?gpu=h100-pcie&to=https%3A%2F%2Flium.io%2F%3Fgpu%3DNVIDIA%2520H100%2520PCIe&src=hf-dataset
+runpod,RunPod,H100 PCIe,h100-pcie,80,community,,1.99,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=h100-pcie&src=hf-dataset
+fluence,Fluence,H100 PCIe,h100-pcie,80,spot,,2.379,1,,,https://fluence.ai/gpu-cloud,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/fluence?gpu=h100-pcie&src=hf-dataset
+vast,Vast.ai,H100 PCIe,h100-pcie,80,on-demand,,2.524,1,7,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/vast?gpu=h100-pcie&src=hf-dataset
+hyperstack,Hyperstack,H100 PCIe,h100-pcie,80,on-demand,,2.7,1,,nvlink,https://www.hyperstack.cloud/gpu-pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/hyperstack?gpu=h100-pcie&src=hf-dataset
+runpod,RunPod,H100 PCIe,h100-pcie,80,on-demand,,2.89,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=h100-pcie&src=hf-dataset
+runpod,RunPod,H100 PCIe,h100-pcie,80,reserved,,2.89,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=h100-pcie&src=hf-dataset
+ovhcloud,OVHcloud,H100 PCIe,h100-pcie,80,on-demand,,2.99,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/ovhcloud?gpu=h100-pcie&src=hf-dataset
+quantacloud,QuantaCloud,H100 PCIe,h100-pcie,80,on-demand,,3.07,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/quantacloud?gpu=h100-pcie&src=hf-dataset
+fluence,Fluence,H100 PCIe,h100-pcie,80,on-demand,,3.443,1,,,https://fluence.ai/gpu-cloud,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/fluence?gpu=h100-pcie&src=hf-dataset
+databasemart,Database Mart,H100 PCIe,h100-pcie,80,reserved,,3.56,1,,,https://console.databasemart.com/check/gpu_h100_01/ed70d0f797a940508fcdb7a5c12ae87f,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/databasemart?gpu=h100-pcie&to=https%3A%2F%2Fconsole.databasemart.com%2Fcheck%2Fgpu_h100_01%2Fed70d0f797a940508fcdb7a5c12ae87f&src=hf-dataset
+lambdalabs,Lambda,H100 PCIe,h100-pcie,80,on-demand,,3.79,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/lambdalabs?gpu=h100-pcie&src=hf-dataset
+gcp,Google Cloud,H100 SXM,h100-sxm,80,spot,,1.088,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/gcp?gpu=h100-sxm&src=hf-dataset
+fluence,Fluence,H100 SXM,h100-sxm,80,spot,,1.43,8,,,https://fluence.ai/gpu-cloud,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/fluence?gpu=h100-sxm&count=8&src=hf-dataset
+vast,Vast.ai,H100 SXM,h100-sxm,80,on-demand,,1.736,1,16,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/vast?gpu=h100-sxm&src=hf-dataset
+impossiblecloud,Impossible Cloud,H100 SXM,h100-sxm,80,reserved,US,1.89,8,,infiniband,https://www.impossiblecloud.com/baremetal?utm_source=fastgpu&utm_medium=referral&utm_campaign=baremetal_listings,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/impossiblecloud?gpu=h100-sxm&count=8&src=hf-dataset
+voltagepark,Voltage Park,H100 SXM,h100-sxm,80,on-demand,,1.99,8,,infiniband,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/voltagepark?gpu=h100-sxm&count=8&src=hf-dataset
+together,Together AI,H100 SXM,h100-sxm,80,spot,,2,1,,,https://www.together.ai/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/together?gpu=h100-sxm&src=hf-dataset
+fluence,Fluence,H100 SXM,h100-sxm,80,on-demand,,2.091,1,,,https://fluence.ai/gpu-cloud,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/fluence?gpu=h100-sxm&src=hf-dataset
+aws,AWS,H100 SXM,h100-sxm,80,spot,,2.119,8,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/aws?gpu=h100-sxm&count=8&src=hf-dataset
+lium,Lium,H100 SXM,h100-sxm,80,spot,,2.15,1,9,nvlink,https://lium.io/?gpu=NVIDIA%20H100%2080GB%20HBM3,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/lium?gpu=h100-sxm&to=https%3A%2F%2Flium.io%2F%3Fgpu%3DNVIDIA%2520H100%252080GB%2520HBM3&src=hf-dataset
+azure,Azure,H100 SXM,h100-sxm,80,spot,,2.271,8,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/azure?gpu=h100-sxm&count=8&src=hf-dataset
+theta,Theta EdgeCloud,H100 SXM,h100-sxm,80,on-demand,,2.29,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/theta?gpu=h100-sxm&src=hf-dataset
+vultr,Vultr,H100 SXM,h100-sxm,80,spot,,2.3,8,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/vultr?gpu=h100-sxm&count=8&src=hf-dataset
+kilawatt,Kilawatt Cloud,H100 SXM,h100-sxm,80,on-demand,,2.45,1,,,https://www.kilawattcloud.dev/console,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/kilawatt?gpu=h100-sxm&src=hf-dataset
+daytona,Daytona,H100 SXM,h100-sxm,80,spot,,2.47,1,,,https://www.daytona.io/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/daytona?gpu=h100-sxm&src=hf-dataset
+koyeb,Koyeb,H100 SXM,h100-sxm,80,serverless,,2.5,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/koyeb?gpu=h100-sxm&src=hf-dataset
+gmi,GMI Cloud,H100 SXM,h100-sxm,80,on-demand,,2.6,1,,,https://www.gmicloud.ai/en/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/gmi?gpu=h100-sxm&src=hf-dataset
+lium,Lium,H100 SXM,h100-sxm,80,on-demand,,2.6,1,2,nvlink,https://lium.io/?gpu=NVIDIA%20H100%2080GB%20HBM3,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/lium?gpu=h100-sxm&to=https%3A%2F%2Flium.io%2F%3Fgpu%3DNVIDIA%2520H100%252080GB%2520HBM3&src=hf-dataset
+openrelay,OpenRelay,H100 SXM,h100-sxm,80,on-demand,,2.6,1,,,https://openrelay.inc/gpus/h100,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/openrelay?gpu=h100-sxm&src=hf-dataset
+gpuwerk,GPUwerk,H100 SXM,h100-sxm,80,on-demand,EU-Central,2.69,1,,,https://gpuwerk.com/gpus/h100/,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/gpuwerk?gpu=h100-sxm&src=hf-dataset
+runpod,RunPod,H100 SXM,h100-sxm,80,community,,2.69,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=h100-sxm&src=hf-dataset
+northflank,Northflank,H100 SXM,h100-sxm,80,on-demand,,2.74,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/northflank?gpu=h100-sxm&src=hf-dataset
+coreweave,CoreWeave,H100 SXM,h100-sxm,80,spot,,2.78,8,,,https://www.coreweave.com/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/coreweave?gpu=h100-sxm&count=8&src=hf-dataset
+verda,Verda,H100 SXM,h100-sxm,80,spot,,2.81,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/verda?gpu=h100-sxm&src=hf-dataset
+deepinfra,DeepInfra,H100 SXM,h100-sxm,80,on-demand,,2.9,1,,,https://deepinfra.com/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/deepinfra?gpu=h100-sxm&src=hf-dataset
+thundercompute,Thunder Compute,H100 SXM,h100-sxm,80,on-demand,,3.2,1,,,https://www.thundercompute.com/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/thundercompute?gpu=h100-sxm&src=hf-dataset
+paperspace,Paperspace,H100 SXM,h100-sxm,80,reserved,,3.26,1,,,https://www.digitalocean.com/pricing/gpu-droplets,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/paperspace?gpu=h100-sxm&src=hf-dataset
+hyperstack,Hyperstack,H100 SXM,h100-sxm,80,on-demand,,3.84,1,0,,https://www.hyperstack.cloud/gpu-pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/hyperstack?gpu=h100-sxm&src=hf-dataset
+together,Together AI,H100 SXM,h100-sxm,80,on-demand,,3.99,1,,,https://www.together.ai/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/together?gpu=h100-sxm&src=hf-dataset
+impossiblecloud,Impossible Cloud,H100 SXM,h100-sxm,80,reserved,North America,4.2,8,,nvlink,https://www.impossiblecloud.com/baremetal?utm_source=fastgpu&utm_medium=referral&utm_campaign=baremetal_listings,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/impossiblecloud?gpu=h100-sxm&count=8&src=hf-dataset
+daytona,Daytona,H100 SXM,h100-sxm,80,on-demand,,4.29,1,,,https://www.daytona.io/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/daytona?gpu=h100-sxm&src=hf-dataset
+modal,Modal,H100 SXM,h100-sxm,80,on-demand,,4.291,1,,,https://modal.com/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/modal?gpu=h100-sxm&src=hf-dataset
+runpod,RunPod,H100 SXM,h100-sxm,80,on-demand,,4.39,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=h100-sxm&src=hf-dataset
+runpod,RunPod,H100 SXM,h100-sxm,80,reserved,,4.39,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=h100-sxm&src=hf-dataset
+paperspace,Paperspace,H100 SXM,h100-sxm,80,on-demand,,4.41,1,,,https://www.digitalocean.com/pricing/gpu-droplets,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/paperspace?gpu=h100-sxm&src=hf-dataset
+crusoe,Crusoe,H100 SXM,h100-sxm,80,on-demand,,4.5,1,,,https://www.crusoe.ai/cloud/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/crusoe?gpu=h100-sxm&src=hf-dataset
+nebius,Nebius,H100 SXM,h100-sxm,80,on-demand,,4.5,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/nebius?gpu=h100-sxm&src=hf-dataset
+lambdalabs,Lambda,H100 SXM,h100-sxm,80,on-demand,,4.59,8,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/lambdalabs?gpu=h100-sxm&count=8&src=hf-dataset
+replicate,Replicate,H100 SXM,h100-sxm,80,on-demand,,5.49,1,,,https://replicate.com/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/replicate?gpu=h100-sxm&src=hf-dataset
+verda,Verda,H100 SXM,h100-sxm,80,on-demand,,5.619,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/verda?gpu=h100-sxm&src=hf-dataset
+gcp,Google Cloud,H100 SXM,h100-sxm,80,on-demand,,6.223,8,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/gcp?gpu=h100-sxm&count=8&src=hf-dataset
+baseten,Baseten,H100 SXM,h100-sxm,80,on-demand,,6.5,1,,,https://www.baseten.co/pricing/,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/baseten?gpu=h100-sxm&src=hf-dataset
+aws,AWS,H100 SXM,h100-sxm,80,on-demand,,6.88,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/aws?gpu=h100-sxm&src=hf-dataset
+oci,Oracle Cloud,H100 SXM,h100-sxm,80,on-demand,,10,8,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/oci?gpu=h100-sxm&count=8&src=hf-dataset
+azure,Azure,H100 SXM,h100-sxm,80,on-demand,,12.29,8,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/azure?gpu=h100-sxm&count=8&src=hf-dataset
+aws,AWS,H200,h200,141,spot,,1.716,8,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/aws?gpu=h200&count=8&src=hf-dataset
+fluence,Fluence,H200,h200,141,spot,,1.994,8,,,https://fluence.ai/gpu-cloud,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/fluence?gpu=h200&count=8&src=hf-dataset
+daytona,Daytona,H200,h200,141,spot,,2.87,1,,,https://www.daytona.io/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/daytona?gpu=h200&src=hf-dataset
+coreweave,CoreWeave,H200,h200,141,spot,,2.96,8,,,https://www.coreweave.com/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/coreweave?gpu=h200&count=8&src=hf-dataset
+koyeb,Koyeb,H200,h200,141,serverless,,3,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/koyeb?gpu=h200&src=hf-dataset
+together,Together AI,H200,h200,141,spot,,3,1,,,https://www.together.ai/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/together?gpu=h200&src=hf-dataset
+northflank,Northflank,H200,h200,141,on-demand,,3.14,8,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/northflank?gpu=h200&count=8&src=hf-dataset
+impossiblecloud,Impossible Cloud,H200,h200,141,reserved,US,3.16,8,,infiniband,https://www.impossiblecloud.com/baremetal?utm_source=fastgpu&utm_medium=referral&utm_campaign=baremetal_listings,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/impossiblecloud?gpu=h200&count=8&src=hf-dataset
+gmi,GMI Cloud,H200,h200,141,on-demand,,3.2,1,,,https://www.gmicloud.ai/en/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/gmi?gpu=h200&src=hf-dataset
+paperspace,Paperspace,H200,h200,141,reserved,,3.4,1,,,https://www.digitalocean.com/pricing/gpu-droplets,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/paperspace?gpu=h200&src=hf-dataset
+vast,Vast.ai,H200,h200,140,on-demand,,3.469,1,44,nvlink,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/vast?gpu=h200&src=hf-dataset
+deepinfra,DeepInfra,H200,h200,141,on-demand,,3.49,1,,,https://deepinfra.com/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/deepinfra?gpu=h200&src=hf-dataset
+gpuwerk,GPUwerk,H200,h200,141,on-demand,EU-Central,3.49,1,,,https://gpuwerk.com/gpus/h200/,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/gpuwerk?gpu=h200&src=hf-dataset
+fluence,Fluence,H200,h200,141,on-demand,,3.587,2,,,https://fluence.ai/gpu-cloud,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/fluence?gpu=h200&count=2&src=hf-dataset
+runpod,RunPod,H200,h200,141,community,,3.59,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=h200&src=hf-dataset
+theta,Theta EdgeCloud,H200,h200,141,on-demand,,3.69,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/theta?gpu=h200&src=hf-dataset
+verda,Verda,H200,h200,141,spot,,3.7,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/verda?gpu=h200&src=hf-dataset
+runpod,RunPod,H200,h200,143,on-demand,,3.79,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=h200&src=hf-dataset
+runpod,RunPod,H200,h200,143,reserved,,3.79,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=h200&src=hf-dataset
+lium,Lium,H200,h200,140,on-demand,,3.9,1,15,nvlink,https://lium.io/?gpu=NVIDIA%20H200,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/lium?gpu=h200&to=https%3A%2F%2Flium.io%2F%3Fgpu%3DNVIDIA%2520H200&src=hf-dataset
+quantacloud,QuantaCloud,H200,h200,141,on-demand,,3.91,1,,nvlink,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/quantacloud?gpu=h200&src=hf-dataset
+paperspace,Paperspace,H200,h200,141,on-demand,,4.47,1,,,https://www.digitalocean.com/pricing/gpu-droplets,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/paperspace?gpu=h200&src=hf-dataset
+daytona,Daytona,H200,h200,141,on-demand,,4.99,1,,,https://www.daytona.io/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/daytona?gpu=h200&src=hf-dataset
+modal,Modal,H200,h200,141,on-demand,,4.99,1,,,https://modal.com/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/modal?gpu=h200&src=hf-dataset
+hyperstack,Hyperstack,H200,h200,141,on-demand,,5,1,0,,https://www.hyperstack.cloud/gpu-pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/hyperstack?gpu=h200&src=hf-dataset
+kilawatt,Kilawatt Cloud,H200,h200,141,on-demand,,5.2,1,,,https://www.kilawattcloud.dev/console,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/kilawatt?gpu=h200&src=hf-dataset
+impossiblecloud,Impossible Cloud,H200,h200,141,reserved,North America,5.25,8,,,https://www.impossiblecloud.com/baremetal?utm_source=fastgpu&utm_medium=referral&utm_campaign=baremetal_listings,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/impossiblecloud?gpu=h200&count=8&src=hf-dataset
+crusoe,Crusoe,H200,h200,141,on-demand,,5.4,1,,,https://www.crusoe.ai/cloud/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/crusoe?gpu=h200&src=hf-dataset
+nebius,Nebius,H200,h200,141,on-demand,,5.4,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/nebius?gpu=h200&src=hf-dataset
+replicate,Replicate,H200,h200,141,on-demand,,5.49,1,,,https://replicate.com/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/replicate?gpu=h200&src=hf-dataset
+together,Together AI,H200,h200,141,on-demand,,5.99,1,,,https://www.together.ai/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/together?gpu=h200&src=hf-dataset
+ovhcloud,OVHcloud,H200,h200,141,on-demand,,6.195,8,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/ovhcloud?gpu=h200&count=8&src=hf-dataset
+verda,Verda,H200,h200,141,on-demand,,7.4,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/verda?gpu=h200&src=hf-dataset
+aws,AWS,H200,h200,141,on-demand,,7.912,8,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/aws?gpu=h200&count=8&src=hf-dataset
+oci,Oracle Cloud,H200,h200,141,on-demand,,10,8,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/oci?gpu=h200&count=8&src=hf-dataset
+azure,Azure,H200,h200,141,on-demand,,10.6,8,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/azure?gpu=h200&count=8&src=hf-dataset
+azure,Azure,H200,h200,141,spot,,10.6,8,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/azure?gpu=h200&count=8&src=hf-dataset
+clore,Clore.ai,L4,l4,23,on-demand,,0.109,1,1,,https://clore.ai/marketplace?gpu=L4,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/clore?gpu=l4&to=https%3A%2F%2Fclore.ai%2Fmarketplace%3Fgpu%3DL4&src=hf-dataset
+aws,AWS,L4,l4,24,spot,,0.121,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/aws?gpu=l4&src=hf-dataset
+vast,Vast.ai,L4,l4,22,on-demand,,0.228,1,12,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/vast?gpu=l4&src=hf-dataset
+gcp,Google Cloud,L4,l4,24,spot,,0.304,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/gcp?gpu=l4&src=hf-dataset
+gpuwerk,GPUwerk,L4,l4,24,on-demand,EU-Central,0.49,1,,,https://gpuwerk.com/gpus/l4/,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/gpuwerk?gpu=l4&src=hf-dataset
+fluence,Fluence,L4,l4,24,on-demand,,0.59,4,,,https://fluence.ai/gpu-cloud,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/fluence?gpu=l4&count=4&src=hf-dataset
+runpod,RunPod,L4,l4,24,on-demand,,0.69,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=l4&src=hf-dataset
+runpod,RunPod,L4,l4,24,reserved,,0.69,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=l4&src=hf-dataset
+gcp,Google Cloud,L4,l4,24,on-demand,,0.706,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/gcp?gpu=l4&src=hf-dataset
+modal,Modal,L4,l4,24,on-demand,,0.742,1,,,https://modal.com/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/modal?gpu=l4&src=hf-dataset
+northflank,Northflank,L4,l4,24,on-demand,,0.8,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/northflank?gpu=l4&src=hf-dataset
+aws,AWS,L4,l4,24,on-demand,,0.805,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/aws?gpu=l4&src=hf-dataset
+baseten,Baseten,L4,l4,24,on-demand,,0.848,1,,,https://www.baseten.co/pricing/,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/baseten?gpu=l4&src=hf-dataset
+ovhcloud,OVHcloud,L4,l4,24,on-demand,,1,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/ovhcloud?gpu=l4&src=hf-dataset
+lium,Lium,L40,l40,45,on-demand,,0.33,2,2,,https://lium.io/?gpu=NVIDIA%20L40,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/lium?gpu=l40&count=2&to=https%3A%2F%2Flium.io%2F%3Fgpu%3DNVIDIA%2520L40&src=hf-dataset
+fluence,Fluence,L40,l40,48,on-demand,,0.363,4,,,https://fluence.ai/gpu-cloud,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/fluence?gpu=l40&count=4&src=hf-dataset
+vast,Vast.ai,L40,l40,45,on-demand,,0.508,1,6,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/vast?gpu=l40&src=hf-dataset
+runpod,RunPod,L40,l40,48,community,,0.69,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=l40&src=hf-dataset
+thundercompute,Thunder Compute,L40,l40,48,on-demand,,0.79,1,,,https://www.thundercompute.com/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/thundercompute?gpu=l40&src=hf-dataset
+runpod,RunPod,L40,l40,48,on-demand,,0.82,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=l40&src=hf-dataset
+runpod,RunPod,L40,l40,48,reserved,,0.82,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=l40&src=hf-dataset
+coreweave,CoreWeave,L40,l40,48,spot,,0.94,8,,,https://www.coreweave.com/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/coreweave?gpu=l40&count=8&src=hf-dataset
+quantacloud,QuantaCloud,L40,l40,48,on-demand,,0.96,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/quantacloud?gpu=l40&src=hf-dataset
+hyperstack,Hyperstack,L40,l40,48,on-demand,,1,1,,,https://www.hyperstack.cloud/gpu-pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/hyperstack?gpu=l40&src=hf-dataset
+lium,Lium,L40S,l40s,45,on-demand,,0.38,1,3,,https://lium.io/?gpu=NVIDIA%20L40S,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/lium?gpu=l40s&to=https%3A%2F%2Flium.io%2F%3Fgpu%3DNVIDIA%2520L40S&src=hf-dataset
+aws,AWS,L40S,l40s,48,spot,,0.406,8,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/aws?gpu=l40s&count=8&src=hf-dataset
+fluence,Fluence,L40S,l40s,48,on-demand,,0.419,4,,,https://fluence.ai/gpu-cloud,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/fluence?gpu=l40s&count=4&src=hf-dataset
+vast,Vast.ai,L40S,l40s,45,on-demand,,0.603,1,16,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/vast?gpu=l40s&src=hf-dataset
+nebius,Nebius,L40S,l40s,48,spot,,0.749,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/nebius?gpu=l40s&src=hf-dataset
+runpod,RunPod,L40S,l40s,48,community,,0.79,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=l40s&src=hf-dataset
+verda,Verda,L40S,l40s,48,spot,,0.979,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/verda?gpu=l40s&src=hf-dataset
+gpuwerk,GPUwerk,L40S,l40s,48,on-demand,EU-Central,0.99,1,,,https://gpuwerk.com/gpus/l40s/,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/gpuwerk?gpu=l40s&src=hf-dataset
+runpod,RunPod,L40S,l40s,48,on-demand,,1.09,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=l40s&src=hf-dataset
+runpod,RunPod,L40S,l40s,48,reserved,,1.09,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=l40s&src=hf-dataset
+kilawatt,Kilawatt Cloud,L40S,l40s,48,on-demand,,1.1,1,,,https://www.kilawattcloud.dev/console,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/kilawatt?gpu=l40s&src=hf-dataset
+coreweave,CoreWeave,L40S,l40s,48,spot,,1.13,8,,,https://www.coreweave.com/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/coreweave?gpu=l40s&count=8&src=hf-dataset
+koyeb,Koyeb,L40S,l40s,48,serverless,,1.2,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/koyeb?gpu=l40s&src=hf-dataset
+quantacloud,QuantaCloud,L40S,l40s,48,on-demand,,1.2,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/quantacloud?gpu=l40s&src=hf-dataset
+clore,Clore.ai,L40S,l40s,45,on-demand,,1.4,1,1,,https://clore.ai/marketplace?gpu=L40S,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/clore?gpu=l40s&to=https%3A%2F%2Fclore.ai%2Fmarketplace%3Fgpu%3DL40S&src=hf-dataset
+vultr,Vultr,L40S,l40s,48,spot,,1.49,8,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/vultr?gpu=l40s&count=8&src=hf-dataset
+crusoe,Crusoe,L40S,l40s,48,on-demand,,1.5,1,,,https://www.crusoe.ai/cloud/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/crusoe?gpu=l40s&src=hf-dataset
+nebius,Nebius,L40S,l40s,48,on-demand,,1.548,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/nebius?gpu=l40s&src=hf-dataset
+paperspace,Paperspace,L40S,l40s,48,on-demand,,1.57,1,,,https://www.digitalocean.com/pricing/gpu-droplets,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/paperspace?gpu=l40s&src=hf-dataset
+vultr,Vultr,L40S,l40s,48,on-demand,,1.671,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/vultr?gpu=l40s&src=hf-dataset
+ovhcloud,OVHcloud,L40S,l40s,48,on-demand,,1.8,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/ovhcloud?gpu=l40s&src=hf-dataset
+aws,AWS,L40S,l40s,48,on-demand,,1.861,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/aws?gpu=l40s&src=hf-dataset
+verda,Verda,L40S,l40s,48,on-demand,,1.958,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/verda?gpu=l40s&src=hf-dataset
+modal,Modal,L40S,l40s,48,on-demand,,1.991,1,,,https://modal.com/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/modal?gpu=l40s&src=hf-dataset
+oci,Oracle Cloud,L40S,l40s,48,on-demand,,3.5,4,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/oci?gpu=l40s&count=4&src=hf-dataset
+replicate,Replicate,L40S,l40s,48,on-demand,,3.51,1,,,https://replicate.com/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/replicate?gpu=l40s&src=hf-dataset
+azure,Azure,MI300X,mi300x,192,spot,,1.109,8,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/azure?gpu=mi300x&count=8&src=hf-dataset
+tensorwave,TensorWave,MI300X,mi300x,192,on-demand,,1.71,1,,,https://tensorwave.com/products/accelerators/amd-mi300x,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/tensorwave?gpu=mi300x&src=hf-dataset
+vultr,Vultr,MI300X,mi300x,192,spot,,1.85,8,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/vultr?gpu=mi300x&count=8&src=hf-dataset
+paperspace,Paperspace,MI300X,mi300x,192,reserved,,1.91,1,,,https://www.digitalocean.com/pricing/gpu-droplets,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/paperspace?gpu=mi300x&src=hf-dataset
+runpod,RunPod,MI300X,mi300x,192,on-demand,,2.39,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=mi300x&src=hf-dataset
+runpod,RunPod,MI300X,mi300x,192,reserved,,2.39,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=mi300x&src=hf-dataset
+paperspace,Paperspace,MI300X,mi300x,192,on-demand,,2.59,1,,,https://www.digitalocean.com/pricing/gpu-droplets,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/paperspace?gpu=mi300x&src=hf-dataset
+fluence,Fluence,MI300X,mi300x,192,on-demand,,3.289,2,,,https://fluence.ai/gpu-cloud,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/fluence?gpu=mi300x&count=2&src=hf-dataset
+crusoe,Crusoe,MI300X,mi300x,192,on-demand,,3.45,1,,,https://www.crusoe.ai/cloud/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/crusoe?gpu=mi300x&src=hf-dataset
+azure,Azure,MI300X,mi300x,192,on-demand,,6,8,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/azure?gpu=mi300x&count=8&src=hf-dataset
+oci,Oracle Cloud,MI300X,mi300x,192,on-demand,,6,8,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/oci?gpu=mi300x&count=8&src=hf-dataset
+vultr,Vultr,MI325X,mi325x,256,spot,,2,8,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/vultr?gpu=mi325x&count=8&src=hf-dataset
+tensorwave,TensorWave,MI325X,mi325x,256,on-demand,,2.25,1,,,https://tensorwave.com/products/accelerators/amd-mi325x,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/tensorwave?gpu=mi325x&src=hf-dataset
+paperspace,Paperspace,MI325X,mi325x,256,reserved,,2.88,1,,,https://www.digitalocean.com/pricing/gpu-droplets,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/paperspace?gpu=mi325x&src=hf-dataset
+paperspace,Paperspace,MI325X,mi325x,256,on-demand,,3.8,1,,,https://www.digitalocean.com/pricing/gpu-droplets,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/paperspace?gpu=mi325x&src=hf-dataset
+impossiblecloud,Impossible Cloud,MI350X,mi350x,288,reserved,EU,2.34,8,,,https://www.impossiblecloud.com/baremetal?utm_source=fastgpu&utm_medium=referral&utm_campaign=baremetal_listings,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/impossiblecloud?gpu=mi350x&count=8&src=hf-dataset
+cloudrift,CloudRift,MI350X,mi350x,288,on-demand,,4,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/cloudrift?gpu=mi350x&src=hf-dataset
+fluence,Fluence,MI350X,mi350x,288,on-demand,,4.4,1,,,https://fluence.ai/gpu-cloud,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/fluence?gpu=mi350x&src=hf-dataset
+paperspace,Paperspace,MI350X,mi350x,288,reserved,,4.76,1,,,https://www.digitalocean.com/pricing/gpu-droplets,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/paperspace?gpu=mi350x&src=hf-dataset
+runpod,RunPod,MI350X,mi350x,294,on-demand,,5.49,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=mi350x&src=hf-dataset
+paperspace,Paperspace,MI350X,mi350x,288,on-demand,,6.16,1,,,https://www.digitalocean.com/pricing/gpu-droplets,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/paperspace?gpu=mi350x&src=hf-dataset
+vultr,Vultr,MI355X,mi355x,288,spot,,2.59,8,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/vultr?gpu=mi355x&count=8&src=hf-dataset
+tensorwave,TensorWave,MI355X,mi355x,288,on-demand,,2.85,1,,,https://tensorwave.com/products/accelerators/amd-mi355x,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/tensorwave?gpu=mi355x&src=hf-dataset
+daytona,Daytona,MI355X,mi355x,288,spot,,3.56,1,,,https://www.daytona.io/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/daytona?gpu=mi355x&src=hf-dataset
+impossiblecloud,Impossible Cloud,MI355X,mi355x,288,reserved,EU,6.13,8,,,https://www.impossiblecloud.com/baremetal?utm_source=fastgpu&utm_medium=referral&utm_campaign=baremetal_listings,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/impossiblecloud?gpu=mi355x&count=8&src=hf-dataset
+daytona,Daytona,MI355X,mi355x,288,on-demand,,6.2,1,,,https://www.daytona.io/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/daytona?gpu=mi355x&src=hf-dataset
+openrelay,OpenRelay,MI355X,mi355x,288,on-demand,,6.3,1,,,https://openrelay.inc/gpus/mi355x,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/openrelay?gpu=mi355x&src=hf-dataset
+oci,Oracle Cloud,MI355X,mi355x,288,on-demand,,8.6,8,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/oci?gpu=mi355x&count=8&src=hf-dataset
+vast,Vast.ai,P100,p100,12,on-demand,,0.074,2,2,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/vast?gpu=p100&count=2&src=hf-dataset
+databasemart,Database Mart,P100,p100,16,reserved,,0.273,1,,,https://console.databasemart.com/check/gpu_p100_01/467a139ef4004f4dbb63828ba1e35139,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/databasemart?gpu=p100&to=https%3A%2F%2Fconsole.databasemart.com%2Fcheck%2Fgpu_p100_01%2F467a139ef4004f4dbb63828ba1e35139&src=hf-dataset
+clore,Clore.ai,P40,p40,23,on-demand,,0.106,1,1,,https://clore.ai/marketplace?gpu=Tesla%20P40,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/clore?gpu=p40&to=https%3A%2F%2Fclore.ai%2Fmarketplace%3Fgpu%3DTesla%2520P40&src=hf-dataset
+vast,Vast.ai,P40,p40,24,on-demand,,0.108,1,2,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/vast?gpu=p40&src=hf-dataset
+vast,Vast.ai,Quadro RTX 6000,quadro-rtx-6000,23,on-demand,,0.134,2,1,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/vast?gpu=quadro-rtx-6000&count=2&src=hf-dataset
+fluence,Fluence,Quadro RTX 6000,quadro-rtx-6000,24,on-demand,,0.759,1,,,https://fluence.ai/gpu-cloud,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/fluence?gpu=quadro-rtx-6000&src=hf-dataset
+linode,Akamai Cloud,Quadro RTX 6000,quadro-rtx-6000,24,on-demand,,1.5,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/linode?gpu=quadro-rtx-6000&src=hf-dataset
+vast,Vast.ai,Quadro RTX 8000,quadro-rtx-8000,48,on-demand,,0.268,1,1,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/vast?gpu=quadro-rtx-8000&src=hf-dataset
+runpod,RunPod,RTX 2000 Ada,rtx-2000-ada,16,on-demand,,0.24,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=rtx-2000-ada&src=hf-dataset
+runpod,RunPod,RTX 2000 Ada,rtx-2000-ada,16,reserved,,0.24,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=rtx-2000-ada&src=hf-dataset
+interserver,InterServer,RTX 2080 Ti,rtx-2080-ti,11,reserved,New York,0.396,1,,,https://www.interserver.net/dedicated/amd-ryzen-5900x?server=1667,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/interserver?gpu=rtx-2080-ti&to=https%3A%2F%2Fwww.interserver.net%2Fdedicated%2Famd-ryzen-5900x%3Fserver%3D1667&src=hf-dataset
+clore,Clore.ai,RTX 3060 12GB,rtx-3060-12gb,12,on-demand,,0.04,1,36,,https://clore.ai/marketplace?gpu=RTX%203060,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/clore?gpu=rtx-3060-12gb&to=https%3A%2F%2Fclore.ai%2Fmarketplace%3Fgpu%3DRTX%25203060&src=hf-dataset
+vast,Vast.ai,RTX 3060 12GB,rtx-3060-12gb,12,on-demand,,0.075,1,2,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/vast?gpu=rtx-3060-12gb&src=hf-dataset
+octaspace,OctaSpace,RTX 3060 12GB,rtx-3060-12gb,12,on-demand,,0.085,1,3,,https://console.octa.space/compute?node=M42B-W25R-P,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/octaspace?gpu=rtx-3060-12gb&src=hf-dataset
+lium,Lium,RTX 3060 12GB,rtx-3060-12gb,12,on-demand,,0.1,1,1,,https://lium.io/?gpu=NVIDIA%20GeForce%20RTX%203060,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/lium?gpu=rtx-3060-12gb&to=https%3A%2F%2Flium.io%2F%3Fgpu%3DNVIDIA%2520GeForce%2520RTX%25203060&src=hf-dataset
+fluence,Fluence,RTX 3060 12GB,rtx-3060-12gb,12,on-demand,,0.111,1,,,https://fluence.ai/gpu-cloud,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/fluence?gpu=rtx-3060-12gb&src=hf-dataset
+clore,Clore.ai,RTX 3060 8GB,rtx-3060-8gb,8,on-demand,,0.08,1,1,,https://clore.ai/marketplace?gpu=RTX%203060,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/clore?gpu=rtx-3060-8gb&to=https%3A%2F%2Fclore.ai%2Fmarketplace%3Fgpu%3DRTX%25203060&src=hf-dataset
+clore,Clore.ai,RTX 3060 Ti,rtx-3060-ti,8,on-demand,,0.036,1,10,,https://clore.ai/marketplace?gpu=RTX%203060%20Ti,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/clore?gpu=rtx-3060-ti&to=https%3A%2F%2Fclore.ai%2Fmarketplace%3Fgpu%3DRTX%25203060%2520Ti&src=hf-dataset
+vast,Vast.ai,RTX 3060 Ti,rtx-3060-ti,8,on-demand,,0.119,1,1,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/vast?gpu=rtx-3060-ti&src=hf-dataset
+databasemart,Database Mart,RTX 3060 Ti,rtx-3060-ti,8,reserved,,0.327,1,,,https://console.databasemart.com/check/gpu_rtx3060ti_01/d3b4912dca3d49f0a84eb52918c01729,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/databasemart?gpu=rtx-3060-ti&to=https%3A%2F%2Fconsole.databasemart.com%2Fcheck%2Fgpu_rtx3060ti_01%2Fd3b4912dca3d49f0a84eb52918c01729&src=hf-dataset
+clore,Clore.ai,RTX 3070,rtx-3070,8,on-demand,,0.055,1,28,,https://clore.ai/marketplace?gpu=RTX%203070,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/clore?gpu=rtx-3070&to=https%3A%2F%2Fclore.ai%2Fmarketplace%3Fgpu%3DRTX%25203070&src=hf-dataset
+octaspace,OctaSpace,RTX 3070,rtx-3070,8,on-demand,,0.06,1,2,,https://console.octa.space/compute?node=9MD1-EXX6-D,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/octaspace?gpu=rtx-3070&src=hf-dataset
+vast,Vast.ai,RTX 3070,rtx-3070,8,on-demand,,0.078,1,1,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/vast?gpu=rtx-3070&src=hf-dataset
+runpod,RunPod,RTX 3070,rtx-3070,8,community,,0.13,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=rtx-3070&src=hf-dataset
+clore,Clore.ai,RTX 3070 Ti,rtx-3070-ti,8,on-demand,,0.053,1,18,,https://clore.ai/marketplace?gpu=RTX%203070%20Ti,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/clore?gpu=rtx-3070-ti&to=https%3A%2F%2Fclore.ai%2Fmarketplace%3Fgpu%3DRTX%25203070%2520Ti&src=hf-dataset
+lium,Lium,RTX 3070 Ti,rtx-3070-ti,8,spot,,0.09,1,1,,https://lium.io/?gpu=NVIDIA%20GeForce%20RTX%203070%20Ti,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/lium?gpu=rtx-3070-ti&to=https%3A%2F%2Flium.io%2F%3Fgpu%3DNVIDIA%2520GeForce%2520RTX%25203070%2520Ti&src=hf-dataset
+fluence,Fluence,RTX 3070 Ti,rtx-3070-ti,8,spot,,0.099,1,,,https://fluence.ai/gpu-cloud,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/fluence?gpu=rtx-3070-ti&src=hf-dataset
+lium,Lium,RTX 3070 Ti,rtx-3070-ti,8,on-demand,,0.1,1,2,,https://lium.io/?gpu=NVIDIA%20GeForce%20RTX%203070%20Ti,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/lium?gpu=rtx-3070-ti&to=https%3A%2F%2Flium.io%2F%3Fgpu%3DNVIDIA%2520GeForce%2520RTX%25203070%2520Ti&src=hf-dataset
+fluence,Fluence,RTX 3070 Ti,rtx-3070-ti,8,on-demand,,0.111,1,,,https://fluence.ai/gpu-cloud,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/fluence?gpu=rtx-3070-ti&src=hf-dataset
+vast,Vast.ai,RTX 3070 Ti,rtx-3070-ti,8,on-demand,,0.137,1,2,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/vast?gpu=rtx-3070-ti&src=hf-dataset
+salad,SaladCloud,RTX 3080,rtx-3080,10,spot,,0.06,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/salad?gpu=rtx-3080&src=hf-dataset
+clore,Clore.ai,RTX 3080,rtx-3080,10,on-demand,,0.072,1,34,,https://clore.ai/marketplace?gpu=RTX%203080,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/clore?gpu=rtx-3080&to=https%3A%2F%2Fclore.ai%2Fmarketplace%3Fgpu%3DRTX%25203080&src=hf-dataset
+vast,Vast.ai,RTX 3080,rtx-3080,10,on-demand,,0.111,1,27,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/vast?gpu=rtx-3080&src=hf-dataset
+salad,SaladCloud,RTX 3080,rtx-3080,10,community,,0.155,1,185,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/salad?gpu=rtx-3080&src=hf-dataset
+lium,Lium,RTX 3080,rtx-3080,10,on-demand,,0.16,1,1,,https://lium.io/?gpu=NVIDIA%20GeForce%20RTX%203080,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/lium?gpu=rtx-3080&to=https%3A%2F%2Flium.io%2F%3Fgpu%3DNVIDIA%2520GeForce%2520RTX%25203080&src=hf-dataset
+runpod,RunPod,RTX 3080,rtx-3080,10,community,,0.17,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=rtx-3080&src=hf-dataset
+salad,SaladCloud,RTX 3080 Ti,rtx-3080-ti,12,spot,,0.08,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/salad?gpu=rtx-3080-ti&src=hf-dataset
+clore,Clore.ai,RTX 3080 Ti,rtx-3080-ti,12,on-demand,,0.09,1,27,,https://clore.ai/marketplace?gpu=RTX%203080%20Ti,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/clore?gpu=rtx-3080-ti&to=https%3A%2F%2Fclore.ai%2Fmarketplace%3Fgpu%3DRTX%25203080%2520Ti&src=hf-dataset
+vast,Vast.ai,RTX 3080 Ti,rtx-3080-ti,12,on-demand,,0.114,1,1,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/vast?gpu=rtx-3080-ti&src=hf-dataset
+runpod,RunPod,RTX 3080 Ti,rtx-3080-ti,12,community,,0.18,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=rtx-3080-ti&src=hf-dataset
+salad,SaladCloud,RTX 3080 Ti,rtx-3080-ti,12,community,,0.195,1,106,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/salad?gpu=rtx-3080-ti&src=hf-dataset
+exoscale,Exoscale,RTX 3080 Ti,rtx-3080-ti,12,on-demand,,0.924,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/exoscale?gpu=rtx-3080-ti&src=hf-dataset
+salad,SaladCloud,RTX 3090,rtx-3090,24,spot,,0.09,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/salad?gpu=rtx-3090&src=hf-dataset
+clore,Clore.ai,RTX 3090,rtx-3090,24,on-demand,,0.101,1,59,,https://clore.ai/marketplace?gpu=RTX%203090,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/clore?gpu=rtx-3090&to=https%3A%2F%2Fclore.ai%2Fmarketplace%3Fgpu%3DRTX%25203090&src=hf-dataset
+octaspace,OctaSpace,RTX 3090,rtx-3090,24,on-demand,,0.145,1,18,,https://console.octa.space/compute?node=3JQE-S9QV-C,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/octaspace?gpu=rtx-3090&src=hf-dataset
+lium,Lium,RTX 3090,rtx-3090,24,spot,,0.16,1,1,,https://lium.io/?gpu=NVIDIA%20GeForce%20RTX%203090,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/lium?gpu=rtx-3090&to=https%3A%2F%2Flium.io%2F%3Fgpu%3DNVIDIA%2520GeForce%2520RTX%25203090&src=hf-dataset
+vast,Vast.ai,RTX 3090,rtx-3090,24,on-demand,,0.17,1,85,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/vast?gpu=rtx-3090&src=hf-dataset
+fluence,Fluence,RTX 3090,rtx-3090,24,on-demand,,0.176,8,,,https://fluence.ai/gpu-cloud,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/fluence?gpu=rtx-3090&count=8&src=hf-dataset
+openrelay,OpenRelay,RTX 3090,rtx-3090,24,on-demand,,0.18,1,,,https://openrelay.inc/gpus/rtx-3090,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/openrelay?gpu=rtx-3090&src=hf-dataset
+salad,SaladCloud,RTX 3090,rtx-3090,24,community,,0.2,1,447,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/salad?gpu=rtx-3090&src=hf-dataset
+lium,Lium,RTX 3090,rtx-3090,24,on-demand,,0.22,1,6,,https://lium.io/?gpu=NVIDIA%20GeForce%20RTX%203090,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/lium?gpu=rtx-3090&to=https%3A%2F%2Flium.io%2F%3Fgpu%3DNVIDIA%2520GeForce%2520RTX%25203090&src=hf-dataset
+runpod,RunPod,RTX 3090,rtx-3090,24,community,,0.22,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=rtx-3090&src=hf-dataset
+runpod,RunPod,RTX 3090,rtx-3090,24,on-demand,,0.5,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=rtx-3090&src=hf-dataset
+runpod,RunPod,RTX 3090,rtx-3090,24,reserved,,0.5,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=rtx-3090&src=hf-dataset
+salad,SaladCloud,RTX 3090 Ti,rtx-3090-ti,24,spot,,0.1,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/salad?gpu=rtx-3090-ti&src=hf-dataset
+octaspace,OctaSpace,RTX 3090 Ti,rtx-3090-ti,24,on-demand,,0.149,1,1,,https://console.octa.space/compute?node=SK1A-SYA2-7,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/octaspace?gpu=rtx-3090-ti&src=hf-dataset
+clore,Clore.ai,RTX 3090 Ti,rtx-3090-ti,24,on-demand,,0.201,1,4,,https://clore.ai/marketplace?gpu=RTX%203090%20Ti,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/clore?gpu=rtx-3090-ti&to=https%3A%2F%2Fclore.ai%2Fmarketplace%3Fgpu%3DRTX%25203090%2520Ti&src=hf-dataset
+salad,SaladCloud,RTX 3090 Ti,rtx-3090-ti,24,community,,0.22,1,52,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/salad?gpu=rtx-3090-ti&src=hf-dataset
+runpod,RunPod,RTX 3090 Ti,rtx-3090-ti,24,community,,0.27,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=rtx-3090-ti&src=hf-dataset
+runpod,RunPod,RTX 4000 Ada,rtx-4000-ada,20,community,,0.2,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=rtx-4000-ada&src=hf-dataset
+runpod,RunPod,RTX 4000 Ada,rtx-4000-ada,20,on-demand,,0.28,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=rtx-4000-ada&src=hf-dataset
+runpod,RunPod,RTX 4000 Ada,rtx-4000-ada,20,reserved,,0.28,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=rtx-4000-ada&src=hf-dataset
+linode,Akamai Cloud,RTX 4000 Ada,rtx-4000-ada,20,on-demand,,0.52,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/linode?gpu=rtx-4000-ada&src=hf-dataset
+paperspace,Paperspace,RTX 4000 Ada,rtx-4000-ada,20,on-demand,,0.76,1,,,https://www.digitalocean.com/pricing/gpu-droplets,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/paperspace?gpu=rtx-4000-ada&src=hf-dataset
+vast,Vast.ai,RTX 4060,rtx-4060,8,on-demand,,0.083,1,1,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/vast?gpu=rtx-4060&src=hf-dataset
+databasemart,Database Mart,RTX 4060,rtx-4060,8,reserved,,0.245,1,,,https://console.databasemart.com/check/gpu_rtx4060_01/44bff0a87daa456092ff4c37436dabe7,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/databasemart?gpu=rtx-4060&to=https%3A%2F%2Fconsole.databasemart.com%2Fcheck%2Fgpu_rtx4060_01%2F44bff0a87daa456092ff4c37436dabe7&src=hf-dataset
+salad,SaladCloud,RTX 4060 Ti 16GB,rtx-4060-ti-16gb,16,spot,,0.08,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/salad?gpu=rtx-4060-ti-16gb&src=hf-dataset
+vast,Vast.ai,RTX 4060 Ti 16GB,rtx-4060-ti-16gb,16,on-demand,,0.116,2,1,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/vast?gpu=rtx-4060-ti-16gb&count=2&src=hf-dataset
+lium,Lium,RTX 4060 Ti 16GB,rtx-4060-ti-16gb,16,on-demand,,0.13,1,3,,https://lium.io/?gpu=NVIDIA%20GeForce%20RTX%204060%20Ti,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/lium?gpu=rtx-4060-ti-16gb&to=https%3A%2F%2Flium.io%2F%3Fgpu%3DNVIDIA%2520GeForce%2520RTX%25204060%2520Ti&src=hf-dataset
+salad,SaladCloud,RTX 4060 Ti 16GB,rtx-4060-ti-16gb,16,community,,0.14,1,161,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/salad?gpu=rtx-4060-ti-16gb&src=hf-dataset
+fluence,Fluence,RTX 4060 Ti 16GB,rtx-4060-ti-16gb,16,on-demand,,0.147,1,,,https://fluence.ai/gpu-cloud,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/fluence?gpu=rtx-4060-ti-16gb&src=hf-dataset
+octaspace,OctaSpace,RTX 4060 Ti 16GB,rtx-4060-ti-16gb,16,on-demand,,0.15,1,2,,https://console.octa.space/compute?node=NDCH-5Y67-C,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/octaspace?gpu=rtx-4060-ti-16gb&src=hf-dataset
+clore,Clore.ai,RTX 4060 Ti 16GB,rtx-4060-ti-16gb,15,on-demand,,0.35,1,2,,https://clore.ai/marketplace?gpu=RTX%204060%20Ti,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/clore?gpu=rtx-4060-ti-16gb&to=https%3A%2F%2Fclore.ai%2Fmarketplace%3Fgpu%3DRTX%25204060%2520Ti&src=hf-dataset
+salad,SaladCloud,RTX 4070,rtx-4070,12,spot,,0.07,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/salad?gpu=rtx-4070&src=hf-dataset
+clore,Clore.ai,RTX 4070,rtx-4070,12,on-demand,,0.085,1,11,,https://clore.ai/marketplace?gpu=RTX%204070,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/clore?gpu=rtx-4070&to=https%3A%2F%2Fclore.ai%2Fmarketplace%3Fgpu%3DRTX%25204070&src=hf-dataset
+octaspace,OctaSpace,RTX 4070,rtx-4070,12,on-demand,,0.1,1,1,,https://console.octa.space/compute?node=C0FP-QKCV-Q,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/octaspace?gpu=rtx-4070&src=hf-dataset
+vast,Vast.ai,RTX 4070,rtx-4070,12,on-demand,,0.121,1,1,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/vast?gpu=rtx-4070&src=hf-dataset
+fluence,Fluence,RTX 4070,rtx-4070,12,on-demand,,0.158,3,,,https://fluence.ai/gpu-cloud,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/fluence?gpu=rtx-4070&count=3&src=hf-dataset
+salad,SaladCloud,RTX 4070,rtx-4070,12,community,,0.165,1,267,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/salad?gpu=rtx-4070&src=hf-dataset
+clore,Clore.ai,RTX 4070 Super,rtx-4070-super,12,on-demand,,0.101,1,6,,https://clore.ai/marketplace?gpu=RTX%204070%20SUPER,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/clore?gpu=rtx-4070-super&to=https%3A%2F%2Fclore.ai%2Fmarketplace%3Fgpu%3DRTX%25204070%2520SUPER&src=hf-dataset
+fluence,Fluence,RTX 4070 Super,rtx-4070-super,12,on-demand,,0.221,12,,,https://fluence.ai/gpu-cloud,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/fluence?gpu=rtx-4070-super&count=12&src=hf-dataset
+salad,SaladCloud,RTX 4070 Ti,rtx-4070-ti,12,spot,,0.08,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/salad?gpu=rtx-4070-ti&src=hf-dataset
+octaspace,OctaSpace,RTX 4070 Ti,rtx-4070-ti,12,on-demand,,0.1,1,3,,https://console.octa.space/compute?node=EJRK-PVP1-9,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/octaspace?gpu=rtx-4070-ti&src=hf-dataset
+clore,Clore.ai,RTX 4070 Ti,rtx-4070-ti,12,on-demand,,0.164,1,9,,https://clore.ai/marketplace?gpu=RTX%204070%20Ti,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/clore?gpu=rtx-4070-ti&to=https%3A%2F%2Fclore.ai%2Fmarketplace%3Fgpu%3DRTX%25204070%2520Ti&src=hf-dataset
+runpod,RunPod,RTX 4070 Ti,rtx-4070-ti,12,community,,0.19,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=rtx-4070-ti&src=hf-dataset
+salad,SaladCloud,RTX 4070 Ti,rtx-4070-ti,12,community,,0.2,1,114,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/salad?gpu=rtx-4070-ti&src=hf-dataset
+salad,SaladCloud,RTX 4070 Ti Super,rtx-4070-ti-super,16,spot,,0.09,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/salad?gpu=rtx-4070-ti-super&src=hf-dataset
+clore,Clore.ai,RTX 4070 Ti Super,rtx-4070-ti-super,16,on-demand,,0.131,1,13,,https://clore.ai/marketplace?gpu=RTX%204070%20Ti%20SUPER,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/clore?gpu=rtx-4070-ti-super&to=https%3A%2F%2Fclore.ai%2Fmarketplace%3Fgpu%3DRTX%25204070%2520Ti%2520SUPER&src=hf-dataset
+octaspace,OctaSpace,RTX 4070 Ti Super,rtx-4070-ti-super,16,on-demand,,0.14,1,3,,https://console.octa.space/compute?node=W2DA-S6VN-M,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/octaspace?gpu=rtx-4070-ti-super&src=hf-dataset
+vast,Vast.ai,RTX 4070 Ti Super,rtx-4070-ti-super,16,on-demand,,0.162,1,1,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/vast?gpu=rtx-4070-ti-super&src=hf-dataset
+lium,Lium,RTX 4070 Ti Super,rtx-4070-ti-super,16,on-demand,,0.2,1,2,,https://lium.io/?gpu=NVIDIA%20GeForce%20RTX%204070%20Ti%20SUPER,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/lium?gpu=rtx-4070-ti-super&to=https%3A%2F%2Flium.io%2F%3Fgpu%3DNVIDIA%2520GeForce%2520RTX%25204070%2520Ti%2520SUPER&src=hf-dataset
+fluence,Fluence,RTX 4070 Ti Super,rtx-4070-ti-super,16,on-demand,,0.222,1,,,https://fluence.ai/gpu-cloud,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/fluence?gpu=rtx-4070-ti-super&src=hf-dataset
+salad,SaladCloud,RTX 4070 Ti Super,rtx-4070-ti-super,16,community,,0.24,1,200,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/salad?gpu=rtx-4070-ti-super&src=hf-dataset
+salad,SaladCloud,RTX 4080,rtx-4080,16,spot,,0.11,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/salad?gpu=rtx-4080&src=hf-dataset
+clore,Clore.ai,RTX 4080,rtx-4080,16,on-demand,,0.142,1,15,,https://clore.ai/marketplace?gpu=RTX%204080%20SUPER,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/clore?gpu=rtx-4080&to=https%3A%2F%2Fclore.ai%2Fmarketplace%3Fgpu%3DRTX%25204080%2520SUPER&src=hf-dataset
+octaspace,OctaSpace,RTX 4080,rtx-4080,16,on-demand,,0.16,2,2,,https://console.octa.space/compute?node=VYTK-1T0Q-2,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/octaspace?gpu=rtx-4080&count=2&src=hf-dataset
+vast,Vast.ai,RTX 4080,rtx-4080,16,on-demand,,0.202,1,14,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/vast?gpu=rtx-4080&src=hf-dataset
+runpod,RunPod,RTX 4080,rtx-4080,16,community,,0.27,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=rtx-4080&src=hf-dataset
+salad,SaladCloud,RTX 4080,rtx-4080,16,community,,0.27,1,256,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/salad?gpu=rtx-4080&src=hf-dataset
+salad,SaladCloud,RTX 4090,rtx-4090,24,spot,,0.16,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/salad?gpu=rtx-4090&src=hf-dataset
+everxcloud,EverXCloud,RTX 4090,rtx-4090,24,spot,,0.17,1,,,https://everxcloud.ai/en/gpu/rtx-4090-24gb,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/everxcloud?gpu=rtx-4090&src=hf-dataset
+clore,Clore.ai,RTX 4090,rtx-4090,24,on-demand,,0.241,1,54,,https://clore.ai/marketplace?gpu=RTX%204090,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/clore?gpu=rtx-4090&to=https%3A%2F%2Fclore.ai%2Fmarketplace%3Fgpu%3DRTX%25204090&src=hf-dataset
+octaspace,OctaSpace,RTX 4090,rtx-4090,24,on-demand,,0.259,1,14,,https://console.octa.space/compute?node=AZR0-8ZSN-M,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/octaspace?gpu=rtx-4090&src=hf-dataset
+lium,Lium,RTX 4090,rtx-4090,24,spot,,0.26,1,5,,https://lium.io/?gpu=NVIDIA%20GeForce%20RTX%204090,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/lium?gpu=rtx-4090&to=https%3A%2F%2Flium.io%2F%3Fgpu%3DNVIDIA%2520GeForce%2520RTX%25204090&src=hf-dataset
+vast,Vast.ai,RTX 4090,rtx-4090,24,on-demand,,0.269,1,157,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/vast?gpu=rtx-4090&src=hf-dataset
+fluence,Fluence,RTX 4090,rtx-4090,24,spot,,0.289,1,,,https://fluence.ai/gpu-cloud,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/fluence?gpu=rtx-4090&src=hf-dataset
+runpod,RunPod,RTX 4090,rtx-4090,24,community,,0.34,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=rtx-4090&src=hf-dataset
+everxcloud,EverXCloud,RTX 4090,rtx-4090,24,on-demand,,0.35,1,,,https://everxcloud.ai/en/gpu/rtx-4090-24gb,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/everxcloud?gpu=rtx-4090&src=hf-dataset
+lium,Lium,RTX 4090,rtx-4090,24,on-demand,,0.35,1,24,,https://lium.io/?gpu=NVIDIA%20GeForce%20RTX%204090,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/lium?gpu=rtx-4090&to=https%3A%2F%2Flium.io%2F%3Fgpu%3DNVIDIA%2520GeForce%2520RTX%25204090&src=hf-dataset
+openrelay,OpenRelay,RTX 4090,rtx-4090,24,on-demand,,0.35,1,,,https://openrelay.inc/gpus/rtx-4090,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/openrelay?gpu=rtx-4090&src=hf-dataset
+cloudrift,CloudRift,RTX 4090,rtx-4090,24,on-demand,,0.36,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/cloudrift?gpu=rtx-4090&src=hf-dataset
+fluence,Fluence,RTX 4090,rtx-4090,24,on-demand,,0.388,1,,,https://fluence.ai/gpu-cloud,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/fluence?gpu=rtx-4090&src=hf-dataset
+salad,SaladCloud,RTX 4090,rtx-4090,24,community,,0.44,1,512,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/salad?gpu=rtx-4090&src=hf-dataset
+daytona,Daytona,RTX 4090,rtx-4090,24,spot,,0.57,1,,,https://www.daytona.io/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/daytona?gpu=rtx-4090&src=hf-dataset
+databasemart,Database Mart,RTX 4090,rtx-4090,24,reserved,,0.752,1,,,https://console.databasemart.com/check/gpu_rtx4090_01/6786e38ecd52465d809149ccb1ca29c8,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/databasemart?gpu=rtx-4090&to=https%3A%2F%2Fconsole.databasemart.com%2Fcheck%2Fgpu_rtx4090_01%2F6786e38ecd52465d809149ccb1ca29c8&src=hf-dataset
+runpod,RunPod,RTX 4090,rtx-4090,24,on-demand,,0.89,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=rtx-4090&src=hf-dataset
+runpod,RunPod,RTX 4090,rtx-4090,24,reserved,,0.89,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=rtx-4090&src=hf-dataset
+daytona,Daytona,RTX 4090,rtx-4090,24,on-demand,,0.99,1,,,https://www.daytona.io/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/daytona?gpu=rtx-4090&src=hf-dataset
+interserver,InterServer,RTX 4090,rtx-4090,24,reserved,New York,1.047,1,,,https://www.interserver.net/dedicated/amd-ryzen-7950x3d?server=9183,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/interserver?gpu=rtx-4090&to=https%3A%2F%2Fwww.interserver.net%2Fdedicated%2Famd-ryzen-7950x3d%3Fserver%3D9183&src=hf-dataset
+vast,Vast.ai,RTX 5000 Ada,rtx-5000-ada,32,on-demand,,0.377,1,4,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/vast?gpu=rtx-5000-ada&src=hf-dataset
+runpod,RunPod,RTX 5000 Ada,rtx-5000-ada,32,community,,0.49,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=rtx-5000-ada&src=hf-dataset
+runpod,RunPod,RTX 5000 Ada,rtx-5000-ada,32,reserved,,0.71,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=rtx-5000-ada&src=hf-dataset
+clore,Clore.ai,RTX 5060,rtx-5060,8,on-demand,,0.053,1,4,,https://clore.ai/marketplace?gpu=RTX%205060,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/clore?gpu=rtx-5060&to=https%3A%2F%2Fclore.ai%2Fmarketplace%3Fgpu%3DRTX%25205060&src=hf-dataset
+salad,SaladCloud,RTX 5060,rtx-5060,8,spot,,0.065,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/salad?gpu=rtx-5060&src=hf-dataset
+vast,Vast.ai,RTX 5060,rtx-5060,8,on-demand,,0.089,2,1,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/vast?gpu=rtx-5060&count=2&src=hf-dataset
+salad,SaladCloud,RTX 5060,rtx-5060,8,community,,0.115,1,114,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/salad?gpu=rtx-5060&src=hf-dataset
+lium,Lium,RTX 5060,rtx-5060,8,on-demand,,0.13,1,2,,https://lium.io/?gpu=NVIDIA%20GeForce%20RTX%205060,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/lium?gpu=rtx-5060&to=https%3A%2F%2Flium.io%2F%3Fgpu%3DNVIDIA%2520GeForce%2520RTX%25205060&src=hf-dataset
+databasemart,Database Mart,RTX 5060,rtx-5060,8,reserved,,0.136,1,,,https://console.databasemart.com/check/gpuvps_rtx5060_01/411c68b94ace4b5c890317cc7181f0a0,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/databasemart?gpu=rtx-5060&to=https%3A%2F%2Fconsole.databasemart.com%2Fcheck%2Fgpuvps_rtx5060_01%2F411c68b94ace4b5c890317cc7181f0a0&src=hf-dataset
+fluence,Fluence,RTX 5060,rtx-5060,8,on-demand,,0.147,1,,,https://fluence.ai/gpu-cloud,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/fluence?gpu=rtx-5060&src=hf-dataset
+salad,SaladCloud,RTX 5060 Ti 16GB,rtx-5060-ti-16gb,16,spot,,0.07,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/salad?gpu=rtx-5060-ti-16gb&src=hf-dataset
+clore,Clore.ai,RTX 5060 Ti 16GB,rtx-5060-ti-16gb,16,on-demand,,0.092,1,7,,https://clore.ai/marketplace?gpu=RTX%205060%20Ti,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/clore?gpu=rtx-5060-ti-16gb&to=https%3A%2F%2Fclore.ai%2Fmarketplace%3Fgpu%3DRTX%25205060%2520Ti&src=hf-dataset
+vast,Vast.ai,RTX 5060 Ti 16GB,rtx-5060-ti-16gb,16,on-demand,,0.104,1,3,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/vast?gpu=rtx-5060-ti-16gb&src=hf-dataset
+lium,Lium,RTX 5060 Ti 16GB,rtx-5060-ti-16gb,16,on-demand,,0.11,1,8,,https://lium.io/?gpu=NVIDIA%20GeForce%20RTX%205060%20Ti,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/lium?gpu=rtx-5060-ti-16gb&to=https%3A%2F%2Flium.io%2F%3Fgpu%3DNVIDIA%2520GeForce%2520RTX%25205060%2520Ti&src=hf-dataset
+octaspace,OctaSpace,RTX 5060 Ti 16GB,rtx-5060-ti-16gb,16,on-demand,,0.115,2,1,,https://console.octa.space/compute?node=VE54-P1CV-1,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/octaspace?gpu=rtx-5060-ti-16gb&count=2&src=hf-dataset
+fluence,Fluence,RTX 5060 Ti 16GB,rtx-5060-ti-16gb,16,on-demand,,0.123,1,,,https://fluence.ai/gpu-cloud,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/fluence?gpu=rtx-5060-ti-16gb&src=hf-dataset
+salad,SaladCloud,RTX 5060 Ti 16GB,rtx-5060-ti-16gb,16,community,,0.155,1,178,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/salad?gpu=rtx-5060-ti-16gb&src=hf-dataset
+clore,Clore.ai,RTX 5060 Ti 8GB,rtx-5060-ti-8gb,8,on-demand,,0.075,1,19,,https://clore.ai/marketplace?gpu=RTX%205060%20Ti,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/clore?gpu=rtx-5060-ti-8gb&to=https%3A%2F%2Fclore.ai%2Fmarketplace%3Fgpu%3DRTX%25205060%2520Ti&src=hf-dataset
+vast,Vast.ai,RTX 5060 Ti 8GB,rtx-5060-ti-8gb,8,on-demand,,0.106,1,2,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/vast?gpu=rtx-5060-ti-8gb&src=hf-dataset
+lium,Lium,RTX 5060 Ti 8GB,rtx-5060-ti-8gb,8,spot,,0.119,1,2,,https://lium.io/?gpu=NVIDIA%20GeForce%20RTX%205060%20Ti,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/lium?gpu=rtx-5060-ti-8gb&to=https%3A%2F%2Flium.io%2F%3Fgpu%3DNVIDIA%2520GeForce%2520RTX%25205060%2520Ti&src=hf-dataset
+lium,Lium,RTX 5060 Ti 8GB,rtx-5060-ti-8gb,8,on-demand,,0.12,1,1,,https://lium.io/?gpu=NVIDIA%20GeForce%20RTX%205060%20Ti,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/lium?gpu=rtx-5060-ti-8gb&to=https%3A%2F%2Flium.io%2F%3Fgpu%3DNVIDIA%2520GeForce%2520RTX%25205060%2520Ti&src=hf-dataset
+fluence,Fluence,RTX 5060 Ti 8GB,rtx-5060-ti-8gb,8,on-demand,,0.135,1,,,https://fluence.ai/gpu-cloud,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/fluence?gpu=rtx-5060-ti-8gb&src=hf-dataset
+salad,SaladCloud,RTX 5070,rtx-5070,12,spot,,0.08,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/salad?gpu=rtx-5070&src=hf-dataset
+clore,Clore.ai,RTX 5070,rtx-5070,12,on-demand,,0.096,1,30,,https://clore.ai/marketplace?gpu=RTX%205070,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/clore?gpu=rtx-5070&to=https%3A%2F%2Fclore.ai%2Fmarketplace%3Fgpu%3DRTX%25205070&src=hf-dataset
+octaspace,OctaSpace,RTX 5070,rtx-5070,12,on-demand,,0.14,1,1,,https://console.octa.space/compute?node=9AV2-ACF6-7,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/octaspace?gpu=rtx-5070&src=hf-dataset
+vast,Vast.ai,RTX 5070,rtx-5070,12,on-demand,,0.149,1,2,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/vast?gpu=rtx-5070&src=hf-dataset
+lium,Lium,RTX 5070,rtx-5070,12,on-demand,,0.17,1,1,,https://lium.io/?gpu=NVIDIA%20GeForce%20RTX%205070,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/lium?gpu=rtx-5070&to=https%3A%2F%2Flium.io%2F%3Fgpu%3DNVIDIA%2520GeForce%2520RTX%25205070&src=hf-dataset
+fluence,Fluence,RTX 5070,rtx-5070,12,on-demand,,0.19,1,,,https://fluence.ai/gpu-cloud,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/fluence?gpu=rtx-5070&src=hf-dataset
+salad,SaladCloud,RTX 5070,rtx-5070,12,community,,0.2,1,313,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/salad?gpu=rtx-5070&src=hf-dataset
+salad,SaladCloud,RTX 5070 Ti,rtx-5070-ti,16,spot,,0.1,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/salad?gpu=rtx-5070-ti&src=hf-dataset
+clore,Clore.ai,RTX 5070 Ti,rtx-5070-ti,16,on-demand,,0.147,1,86,,https://clore.ai/marketplace?gpu=RTX%205070%20Ti,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/clore?gpu=rtx-5070-ti&to=https%3A%2F%2Fclore.ai%2Fmarketplace%3Fgpu%3DRTX%25205070%2520Ti&src=hf-dataset
+lium,Lium,RTX 5070 Ti,rtx-5070-ti,16,on-demand,,0.19,1,7,,https://lium.io/?gpu=NVIDIA%20GeForce%20RTX%205070%20Ti,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/lium?gpu=rtx-5070-ti&to=https%3A%2F%2Flium.io%2F%3Fgpu%3DNVIDIA%2520GeForce%2520RTX%25205070%2520Ti&src=hf-dataset
+fluence,Fluence,RTX 5070 Ti,rtx-5070-ti,16,on-demand,,0.21,1,,,https://fluence.ai/gpu-cloud,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/fluence?gpu=rtx-5070-ti&src=hf-dataset
+lium,Lium,RTX 5070 Ti,rtx-5070-ti,16,spot,,0.21,1,1,,https://lium.io/?gpu=NVIDIA%20GeForce%20RTX%205070%20Ti,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/lium?gpu=rtx-5070-ti&to=https%3A%2F%2Flium.io%2F%3Fgpu%3DNVIDIA%2520GeForce%2520RTX%25205070%2520Ti&src=hf-dataset
+octaspace,OctaSpace,RTX 5070 Ti,rtx-5070-ti,16,on-demand,,0.25,1,2,,https://console.octa.space/compute?node=DJVJ-FT2P-V,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/octaspace?gpu=rtx-5070-ti&src=hf-dataset
+salad,SaladCloud,RTX 5070 Ti,rtx-5070-ti,16,community,,0.27,1,471,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/salad?gpu=rtx-5070-ti&src=hf-dataset
+octaspace,OctaSpace,RTX 5080,rtx-5080,16,on-demand,,0.13,1,5,,https://console.octa.space/compute?node=ZZNW-MND5-Y,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/octaspace?gpu=rtx-5080&src=hf-dataset
+salad,SaladCloud,RTX 5080,rtx-5080,16,spot,,0.15,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/salad?gpu=rtx-5080&src=hf-dataset
+clore,Clore.ai,RTX 5080,rtx-5080,16,on-demand,,0.171,1,68,,https://clore.ai/marketplace?gpu=RTX%205080,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/clore?gpu=rtx-5080&to=https%3A%2F%2Fclore.ai%2Fmarketplace%3Fgpu%3DRTX%25205080&src=hf-dataset
+vast,Vast.ai,RTX 5080,rtx-5080,16,on-demand,,0.196,1,1,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/vast?gpu=rtx-5080&src=hf-dataset
+lium,Lium,RTX 5080,rtx-5080,16,on-demand,,0.22,1,6,,https://lium.io/?gpu=NVIDIA%20GeForce%20RTX%205080,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/lium?gpu=rtx-5080&to=https%3A%2F%2Flium.io%2F%3Fgpu%3DNVIDIA%2520GeForce%2520RTX%25205080&src=hf-dataset
+fluence,Fluence,RTX 5080,rtx-5080,16,on-demand,,0.236,8,,,https://fluence.ai/gpu-cloud,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/fluence?gpu=rtx-5080&count=8&src=hf-dataset
+salad,SaladCloud,RTX 5080,rtx-5080,16,community,,0.32,1,596,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/salad?gpu=rtx-5080&src=hf-dataset
+runpod,RunPod,RTX 5080,rtx-5080,16,community,,0.39,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=rtx-5080&src=hf-dataset
+salad,SaladCloud,RTX 5090,rtx-5090,32,spot,,0.25,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/salad?gpu=rtx-5090&src=hf-dataset
+octaspace,OctaSpace,RTX 5090,rtx-5090,32,on-demand,,0.358,1,4,,https://console.octa.space/compute?node=555R-A9YS-E,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/octaspace?gpu=rtx-5090&src=hf-dataset
+clore,Clore.ai,RTX 5090,rtx-5090,32,on-demand,,0.359,1,102,,https://clore.ai/marketplace?gpu=RTX%205090,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/clore?gpu=rtx-5090&to=https%3A%2F%2Fclore.ai%2Fmarketplace%3Fgpu%3DRTX%25205090&src=hf-dataset
+everxcloud,EverXCloud,RTX 5090,rtx-5090,32,spot,,0.45,1,,,https://everxcloud.ai/en/gpu/rtx-5090-32gb,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/everxcloud?gpu=rtx-5090&src=hf-dataset
+vast,Vast.ai,RTX 5090,rtx-5090,32,on-demand,,0.468,1,129,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/vast?gpu=rtx-5090&src=hf-dataset
+lium,Lium,RTX 5090,rtx-5090,32,spot,,0.51,1,11,,https://lium.io/?gpu=NVIDIA%20GeForce%20RTX%205090,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/lium?gpu=rtx-5090&to=https%3A%2F%2Flium.io%2F%3Fgpu%3DNVIDIA%2520GeForce%2520RTX%25205090&src=hf-dataset
+fluence,Fluence,RTX 5090,rtx-5090,32,on-demand,,0.551,8,,,https://fluence.ai/gpu-cloud,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/fluence?gpu=rtx-5090&count=8&src=hf-dataset
+openrelay,OpenRelay,RTX 5090,rtx-5090,32,on-demand,,0.57,1,,,https://openrelay.inc/gpus/rtx-5090,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/openrelay?gpu=rtx-5090&src=hf-dataset
+salad,SaladCloud,RTX 5090,rtx-5090,32,community,,0.6,1,468,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/salad?gpu=rtx-5090&src=hf-dataset
+lium,Lium,RTX 5090,rtx-5090,32,on-demand,,0.61,1,17,,https://lium.io/?gpu=NVIDIA%20GeForce%20RTX%205090,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/lium?gpu=rtx-5090&to=https%3A%2F%2Flium.io%2F%3Fgpu%3DNVIDIA%2520GeForce%2520RTX%25205090&src=hf-dataset
+cloudrift,CloudRift,RTX 5090,rtx-5090,32,on-demand,,0.65,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/cloudrift?gpu=rtx-5090&src=hf-dataset
+gpuwerk,GPUwerk,RTX 5090,rtx-5090,32,on-demand,EU-Central,0.69,1,,,https://console.gpuwerk.com/deploy?type=rtx5090-1x,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/gpuwerk?gpu=rtx-5090&src=hf-dataset
+runpod,RunPod,RTX 5090,rtx-5090,32,community,,0.69,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=rtx-5090&src=hf-dataset
+databasemart,Database Mart,RTX 5090,rtx-5090,32,reserved,,0.738,1,,,https://console.databasemart.com/check/gpuvps_rtx5090_01/0c654cb774ee4f4cb817c8e88d34a606,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/databasemart?gpu=rtx-5090&to=https%3A%2F%2Fconsole.databasemart.com%2Fcheck%2Fgpuvps_rtx5090_01%2F0c654cb774ee4f4cb817c8e88d34a606&src=hf-dataset
+daytona,Daytona,RTX 5090,rtx-5090,32,spot,,0.74,1,,,https://www.daytona.io/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/daytona?gpu=rtx-5090&src=hf-dataset
+everxcloud,EverXCloud,RTX 5090,rtx-5090,32,on-demand,,0.9,1,,,https://everxcloud.ai/en/gpu/rtx-5090-32gb,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/everxcloud?gpu=rtx-5090&src=hf-dataset
+daytona,Daytona,RTX 5090,rtx-5090,32,on-demand,,1.29,1,,,https://www.daytona.io/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/daytona?gpu=rtx-5090&src=hf-dataset
+runpod,RunPod,RTX 5090,rtx-5090,32,on-demand,,1.39,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=rtx-5090&src=hf-dataset
+runpod,RunPod,RTX 5090,rtx-5090,32,reserved,,1.39,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=rtx-5090&src=hf-dataset
+vast,Vast.ai,RTX 6000 Ada,rtx-6000-ada,48,on-demand,,0.602,1,10,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/vast?gpu=rtx-6000-ada&src=hf-dataset
+lium,Lium,RTX 6000 Ada,rtx-6000-ada,48,on-demand,,0.68,1,8,,https://lium.io/?gpu=NVIDIA%20RTX%206000%20Ada%20Generation,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/lium?gpu=rtx-6000-ada&to=https%3A%2F%2Flium.io%2F%3Fgpu%3DNVIDIA%2520RTX%25206000%2520Ada%2520Generation&src=hf-dataset
+runpod,RunPod,RTX 6000 Ada,rtx-6000-ada,48,community,,0.74,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=rtx-6000-ada&src=hf-dataset
+fluence,Fluence,RTX 6000 Ada,rtx-6000-ada,48,on-demand,,0.749,1,,,https://fluence.ai/gpu-cloud,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/fluence?gpu=rtx-6000-ada&src=hf-dataset
+gpuwerk,GPUwerk,RTX 6000 Ada,rtx-6000-ada,48,on-demand,EU-Central,0.75,1,,,https://gpuwerk.com/gpus/rtx-6000-ada/,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/gpuwerk?gpu=rtx-6000-ada&src=hf-dataset
+quantacloud,QuantaCloud,RTX 6000 Ada,rtx-6000-ada,48,on-demand,,0.81,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/quantacloud?gpu=rtx-6000-ada&src=hf-dataset
+verda,Verda,RTX 6000 Ada,rtx-6000-ada,48,spot,,0.861,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/verda?gpu=rtx-6000-ada&src=hf-dataset
+lium,Lium,RTX 6000 Ada,rtx-6000-ada,48,spot,,1.04,1,1,,https://lium.io/?gpu=NVIDIA%20RTX%206000%20Ada%20Generation,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/lium?gpu=rtx-6000-ada&to=https%3A%2F%2Flium.io%2F%3Fgpu%3DNVIDIA%2520RTX%25206000%2520Ada%2520Generation&src=hf-dataset
+runpod,RunPod,RTX 6000 Ada,rtx-6000-ada,48,on-demand,,1.09,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=rtx-6000-ada&src=hf-dataset
+runpod,RunPod,RTX 6000 Ada,rtx-6000-ada,48,reserved,,1.09,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=rtx-6000-ada&src=hf-dataset
+paperspace,Paperspace,RTX 6000 Ada,rtx-6000-ada,48,on-demand,,1.57,1,,,https://www.digitalocean.com/pricing/gpu-droplets,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/paperspace?gpu=rtx-6000-ada&src=hf-dataset
+verda,Verda,RTX 6000 Ada,rtx-6000-ada,48,on-demand,,1.722,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/verda?gpu=rtx-6000-ada&src=hf-dataset
+lium,Lium,RTX A2000 12GB,rtx-a2000-12gb,11,on-demand,,0.15,1,1,,https://lium.io/?gpu=NVIDIA%20RTX%20A2000%2012GB,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/lium?gpu=rtx-a2000-12gb&to=https%3A%2F%2Flium.io%2F%3Fgpu%3DNVIDIA%2520RTX%2520A2000%252012GB&src=hf-dataset
+fluence,Fluence,RTX A2000 12GB,rtx-a2000-12gb,11,on-demand,,0.166,1,,,https://fluence.ai/gpu-cloud,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/fluence?gpu=rtx-a2000-12gb&src=hf-dataset
+clore,Clore.ai,RTX A2000 6GB,rtx-a2000-6gb,6,on-demand,,0.037,1,5,,https://clore.ai/marketplace?gpu=RTX%20A2000,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/clore?gpu=rtx-a2000-6gb&to=https%3A%2F%2Fclore.ai%2Fmarketplace%3Fgpu%3DRTX%2520A2000&src=hf-dataset
+runpod,RunPod,RTX A2000 6GB,rtx-a2000-6gb,6,community,,0.12,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=rtx-a2000-6gb&src=hf-dataset
+vast,Vast.ai,RTX A4000,rtx-a4000,16,on-demand,,0.088,1,20,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/vast?gpu=rtx-a4000&src=hf-dataset
+octaspace,OctaSpace,RTX A4000,rtx-a4000,16,on-demand,,0.09,2,1,,https://console.octa.space/compute?node=KYWC-6ECB-R,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/octaspace?gpu=rtx-a4000&count=2&src=hf-dataset
+lium,Lium,RTX A4000,rtx-a4000,16,on-demand,,0.14,1,2,,https://lium.io/?gpu=NVIDIA%20RTX%20A4000,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/lium?gpu=rtx-a4000&to=https%3A%2F%2Flium.io%2F%3Fgpu%3DNVIDIA%2520RTX%2520A4000&src=hf-dataset
+hyperstack,Hyperstack,RTX A4000,rtx-a4000,16,on-demand,,0.15,1,,,https://www.hyperstack.cloud/gpu-pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/hyperstack?gpu=rtx-a4000&src=hf-dataset
+fluence,Fluence,RTX A4000,rtx-a4000,16,on-demand,,0.155,1,,,https://fluence.ai/gpu-cloud,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/fluence?gpu=rtx-a4000&src=hf-dataset
+runpod,RunPod,RTX A4000,rtx-a4000,16,community,,0.17,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=rtx-a4000&src=hf-dataset
+databasemart,Database Mart,RTX A4000,rtx-a4000,16,reserved,,0.204,1,,,https://console.databasemart.com/check/gpuvps_a4000_01/fc6456d28a9b4c259f6d9469eff37351,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/databasemart?gpu=rtx-a4000&to=https%3A%2F%2Fconsole.databasemart.com%2Fcheck%2Fgpuvps_a4000_01%2Ffc6456d28a9b4c259f6d9469eff37351&src=hf-dataset
+databasemart,Database Mart,RTX A4000,rtx-a4000,16,on-demand,,0.25,1,,,https://console.databasemart.com/check/gpuvps_a4000_01/fc6456d28a9b4c259f6d9469eff37351,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/databasemart?gpu=rtx-a4000&to=https%3A%2F%2Fconsole.databasemart.com%2Fcheck%2Fgpuvps_a4000_01%2Ffc6456d28a9b4c259f6d9469eff37351&src=hf-dataset
+runpod,RunPod,RTX A4000,rtx-a4000,16,on-demand,,0.25,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=rtx-a4000&src=hf-dataset
+runpod,RunPod,RTX A4000,rtx-a4000,16,reserved,,0.25,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=rtx-a4000&src=hf-dataset
+lium,Lium,RTX A4500,rtx-a4500,20,on-demand,,0.18,1,1,,https://lium.io/?gpu=NVIDIA%20RTX%20A4500,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/lium?gpu=rtx-a4500&to=https%3A%2F%2Flium.io%2F%3Fgpu%3DNVIDIA%2520RTX%2520A4500&src=hf-dataset
+runpod,RunPod,RTX A4500,rtx-a4500,20,community,,0.19,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=rtx-a4500&src=hf-dataset
+fluence,Fluence,RTX A4500,rtx-a4500,20,on-demand,,0.198,1,,,https://fluence.ai/gpu-cloud,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/fluence?gpu=rtx-a4500&src=hf-dataset
+vast,Vast.ai,RTX A4500,rtx-a4500,20,on-demand,,0.23,1,1,nvlink,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/vast?gpu=rtx-a4500&src=hf-dataset
+runpod,RunPod,RTX A4500,rtx-a4500,20,on-demand,,0.25,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=rtx-a4500&src=hf-dataset
+runpod,RunPod,RTX A4500,rtx-a4500,20,reserved,,0.25,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=rtx-a4500&src=hf-dataset
+clore,Clore.ai,RTX PRO 2000,rtx-pro-2000,16,on-demand,,0.102,3,1,,https://clore.ai/marketplace?gpu=RTX%20PRO%202000%20Blackwell,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/clore?gpu=rtx-pro-2000&count=3&to=https%3A%2F%2Fclore.ai%2Fmarketplace%3Fgpu%3DRTX%2520PRO%25202000%2520Blackwell&src=hf-dataset
+lium,Lium,RTX PRO 2000,rtx-pro-2000,16,on-demand,,0.17,1,4,,https://lium.io/?gpu=NVIDIA%20RTX%20PRO%202000%20Blackwell,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/lium?gpu=rtx-pro-2000&to=https%3A%2F%2Flium.io%2F%3Fgpu%3DNVIDIA%2520RTX%2520PRO%25202000%2520Blackwell&src=hf-dataset
+fluence,Fluence,RTX PRO 2000,rtx-pro-2000,16,on-demand,,0.19,1,,,https://fluence.ai/gpu-cloud,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/fluence?gpu=rtx-pro-2000&src=hf-dataset
+databasemart,Database Mart,RTX PRO 2000,rtx-pro-2000,16,reserved,,0.245,1,,,https://console.databasemart.com/check/gpuvps_rtxpro2000_01/2c4aa8eab1804a6fae26f4d1453f14d5,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/databasemart?gpu=rtx-pro-2000&to=https%3A%2F%2Fconsole.databasemart.com%2Fcheck%2Fgpuvps_rtxpro2000_01%2F2c4aa8eab1804a6fae26f4d1453f14d5&src=hf-dataset
+clore,Clore.ai,RTX PRO 4000,rtx-pro-4000,24,on-demand,,0.19,1,2,,https://clore.ai/marketplace?gpu=RTX%20PRO%204000%20Blackwell,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/clore?gpu=rtx-pro-4000&to=https%3A%2F%2Fclore.ai%2Fmarketplace%3Fgpu%3DRTX%2520PRO%25204000%2520Blackwell&src=hf-dataset
+databasemart,Database Mart,RTX PRO 4000,rtx-pro-4000,24,reserved,,0.314,1,,,https://console.databasemart.com/check/gpuvps_rtxpro4000_01/9010af2d07d1433594a1c2b88fe98ff3,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/databasemart?gpu=rtx-pro-4000&to=https%3A%2F%2Fconsole.databasemart.com%2Fcheck%2Fgpuvps_rtxpro4000_01%2F9010af2d07d1433594a1c2b88fe98ff3&src=hf-dataset
+runpod,RunPod,RTX PRO 4000,rtx-pro-4000,24,on-demand,,0.57,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=rtx-pro-4000&src=hf-dataset
+runpod,RunPod,RTX PRO 4000,rtx-pro-4000,24,reserved,,0.57,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=rtx-pro-4000&src=hf-dataset
+fluence,Fluence,RTX PRO 4000,rtx-pro-4000,24,on-demand,,0.911,1,,,https://fluence.ai/gpu-cloud,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/fluence?gpu=rtx-pro-4000&src=hf-dataset
+aws,AWS,RTX PRO 4500,rtx-pro-4500,32,spot,,0.402,2,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/aws?gpu=rtx-pro-4500&count=2&src=hf-dataset
+lium,Lium,RTX PRO 4500,rtx-pro-4500,32,on-demand,,0.46,1,5,,https://lium.io/?gpu=NVIDIA%20RTX%20PRO%204500%20Blackwell,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/lium?gpu=rtx-pro-4500&to=https%3A%2F%2Flium.io%2F%3Fgpu%3DNVIDIA%2520RTX%2520PRO%25204500%2520Blackwell&src=hf-dataset
+verda,Verda,RTX PRO 4500,rtx-pro-4500,32,spot,,0.5,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/verda?gpu=rtx-pro-4500&src=hf-dataset
+fluence,Fluence,RTX PRO 4500,rtx-pro-4500,32,on-demand,,0.507,1,,,https://fluence.ai/gpu-cloud,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/fluence?gpu=rtx-pro-4500&src=hf-dataset
+runpod,RunPod,RTX PRO 4500,rtx-pro-4500,32,on-demand,,0.72,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=rtx-pro-4500&src=hf-dataset
+runpod,RunPod,RTX PRO 4500,rtx-pro-4500,32,reserved,,0.72,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=rtx-pro-4500&src=hf-dataset
+verda,Verda,RTX PRO 4500,rtx-pro-4500,32,on-demand,,1,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/verda?gpu=rtx-pro-4500&src=hf-dataset
+aws,AWS,RTX PRO 4500,rtx-pro-4500,32,on-demand,,2.52,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/aws?gpu=rtx-pro-4500&src=hf-dataset
+databasemart,Database Mart,RTX PRO 5000,rtx-pro-5000,48,reserved,,0.574,1,,,https://console.databasemart.com/check/gpuvps_rtxpro5000_01/d0fc787ed0b34360a7047fb9d3b7f211,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/databasemart?gpu=rtx-pro-5000&to=https%3A%2F%2Fconsole.databasemart.com%2Fcheck%2Fgpuvps_rtxpro5000_01%2Fd0fc787ed0b34360a7047fb9d3b7f211&src=hf-dataset
+lium,Lium,RTX PRO 5000,rtx-pro-5000,48,on-demand,,0.8,1,3,,https://lium.io/?gpu=NVIDIA%20RTX%20PRO%205000%20Blackwell,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/lium?gpu=rtx-pro-5000&to=https%3A%2F%2Flium.io%2F%3Fgpu%3DNVIDIA%2520RTX%2520PRO%25205000%2520Blackwell&src=hf-dataset
+runpod,RunPod,RTX PRO 5000,rtx-pro-5000,48,community,,0.82,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=rtx-pro-5000&src=hf-dataset
+fluence,Fluence,RTX PRO 5000,rtx-pro-5000,48,on-demand,,0.883,1,,,https://fluence.ai/gpu-cloud,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/fluence?gpu=rtx-pro-5000&src=hf-dataset
+runpod,RunPod,RTX PRO 5000,rtx-pro-5000,48,on-demand,,0.96,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=rtx-pro-5000&src=hf-dataset
+runpod,RunPod,RTX PRO 5000,rtx-pro-5000,48,reserved,,0.96,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=rtx-pro-5000&src=hf-dataset
+aws,AWS,RTX PRO 6000,rtx-pro-6000,96,spot,,0.467,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/aws?gpu=rtx-pro-6000&src=hf-dataset
+everxcloud,EverXCloud,RTX PRO 6000,rtx-pro-6000,96,spot,,0.79,1,,,https://everxcloud.ai/en/gpu/rtx-pro-6000-96gb,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/everxcloud?gpu=rtx-pro-6000&src=hf-dataset
+azure,Azure,RTX PRO 6000,rtx-pro-6000,96,spot,,1.016,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/azure?gpu=rtx-pro-6000&src=hf-dataset
+databasemart,Database Mart,RTX PRO 6000,rtx-pro-6000,96,reserved,,1.026,1,,,https://console.databasemart.com/check/gpuvps_rtxpro6000_01/68ec8cf103324ee48905b4ee54527480,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/databasemart?gpu=rtx-pro-6000&to=https%3A%2F%2Fconsole.databasemart.com%2Fcheck%2Fgpuvps_rtxpro6000_01%2F68ec8cf103324ee48905b4ee54527480&src=hf-dataset
+octaspace,OctaSpace,RTX PRO 6000,rtx-pro-6000,96,on-demand,,1.045,2,1,,https://console.octa.space/compute?node=FENF-FQK8-1,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/octaspace?gpu=rtx-pro-6000&count=2&src=hf-dataset
+vast,Vast.ai,RTX PRO 6000,rtx-pro-6000,96,on-demand,,1.07,1,74,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/vast?gpu=rtx-pro-6000&src=hf-dataset
+clore,Clore.ai,RTX PRO 6000,rtx-pro-6000,96,on-demand,,1.159,1,2,,https://clore.ai/marketplace?gpu=RTX%20PRO%206000%20Blackwell%20Workstation%20Edition,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/clore?gpu=rtx-pro-6000&to=https%3A%2F%2Fclore.ai%2Fmarketplace%3Fgpu%3DRTX%2520PRO%25206000%2520Blackwell%2520Workstation%2520Edition&src=hf-dataset
+gcp,Google Cloud,RTX PRO 6000,rtx-pro-6000,96,spot,,1.226,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/gcp?gpu=rtx-pro-6000&src=hf-dataset
+everxcloud,EverXCloud,RTX PRO 6000,rtx-pro-6000,96,on-demand,,1.29,1,,,https://everxcloud.ai/en/gpu/rtx-pro-6000-96gb,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/everxcloud?gpu=rtx-pro-6000&src=hf-dataset
+fluence,Fluence,RTX PRO 6000,rtx-pro-6000,96,on-demand,,1.39,1,,,https://fluence.ai/gpu-cloud,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/fluence?gpu=rtx-pro-6000&src=hf-dataset
+lium,Lium,RTX PRO 6000,rtx-pro-6000,96,on-demand,,1.39,1,12,,https://lium.io/?gpu=NVIDIA%20RTX%20PRO%206000%20Blackwell%20Workstation%20Edition,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/lium?gpu=rtx-pro-6000&to=https%3A%2F%2Flium.io%2F%3Fgpu%3DNVIDIA%2520RTX%2520PRO%25206000%2520Blackwell%2520Workstation%2520Edition&src=hf-dataset
+openrelay,OpenRelay,RTX PRO 6000,rtx-pro-6000,96,on-demand,,1.48,1,,,https://openrelay.inc/gpus/pro-6000,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/openrelay?gpu=rtx-pro-6000&src=hf-dataset
+coreweave,CoreWeave,RTX PRO 6000,rtx-pro-6000,96,spot,,1.55,8,,,https://www.coreweave.com/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/coreweave?gpu=rtx-pro-6000&count=8&src=hf-dataset
+verda,Verda,RTX PRO 6000,rtx-pro-6000,96,spot,,1.575,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/verda?gpu=rtx-pro-6000&src=hf-dataset
+runpod,RunPod,RTX PRO 6000,rtx-pro-6000,96,community,,1.64,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=rtx-pro-6000&src=hf-dataset
+nebius,Nebius,RTX PRO 6000,rtx-pro-6000,96,on-demand,,1.8,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/nebius?gpu=rtx-pro-6000&src=hf-dataset
+gpuwerk,GPUwerk,RTX PRO 6000,rtx-pro-6000,96,on-demand,EU-Central,1.89,1,,,https://gpuwerk.com/gpus/rtx-pro-6000/,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/gpuwerk?gpu=rtx-pro-6000&src=hf-dataset
+hetzner,Hetzner,RTX PRO 6000,rtx-pro-6000,96,on-demand,,1.921,1,,,https://www.hetzner.com/dedicated-rootserver/gex63/,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/hetzner?gpu=rtx-pro-6000&src=hf-dataset
+daytona,Daytona,RTX PRO 6000,rtx-pro-6000,96,spot,,1.95,1,,,https://www.daytona.io/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/daytona?gpu=rtx-pro-6000&src=hf-dataset
+cloudrift,CloudRift,RTX PRO 6000,rtx-pro-6000,96,on-demand,,1.99,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/cloudrift?gpu=rtx-pro-6000&src=hf-dataset
+hyperstack,Hyperstack,RTX PRO 6000,rtx-pro-6000,96,on-demand,,2.1,1,0,,https://www.hyperstack.cloud/gpu-pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/hyperstack?gpu=rtx-pro-6000&src=hf-dataset
+exoscale,Exoscale,RTX PRO 6000,rtx-pro-6000,96,on-demand,,2.153,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/exoscale?gpu=rtx-pro-6000&src=hf-dataset
+koyeb,Koyeb,RTX PRO 6000,rtx-pro-6000,96,serverless,,2.2,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/koyeb?gpu=rtx-pro-6000&src=hf-dataset
+quantacloud,QuantaCloud,RTX PRO 6000,rtx-pro-6000,96,on-demand,,2.39,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/quantacloud?gpu=rtx-pro-6000&src=hf-dataset
+runpod,RunPod,RTX PRO 6000,rtx-pro-6000,96,on-demand,,2.69,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=rtx-pro-6000&src=hf-dataset
+runpod,RunPod,RTX PRO 6000,rtx-pro-6000,96,reserved,,2.69,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=rtx-pro-6000&src=hf-dataset
+northflank,Northflank,RTX PRO 6000,rtx-pro-6000,96,on-demand,,3,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/northflank?gpu=rtx-pro-6000&src=hf-dataset
+verda,Verda,RTX PRO 6000,rtx-pro-6000,96,on-demand,,3.149,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/verda?gpu=rtx-pro-6000&src=hf-dataset
+aws,AWS,RTX PRO 6000,rtx-pro-6000,96,on-demand,,3.363,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/aws?gpu=rtx-pro-6000&src=hf-dataset
+daytona,Daytona,RTX PRO 6000,rtx-pro-6000,96,on-demand,,3.39,1,,,https://www.daytona.io/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/daytona?gpu=rtx-pro-6000&src=hf-dataset
+modal,Modal,RTX PRO 6000,rtx-pro-6000,96,on-demand,,3.391,1,,,https://modal.com/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/modal?gpu=rtx-pro-6000&src=hf-dataset
+gcp,Google Cloud,RTX PRO 6000,rtx-pro-6000,96,on-demand,,4.007,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/gcp?gpu=rtx-pro-6000&src=hf-dataset
+oci,Oracle Cloud,RTX PRO 6000,rtx-pro-6000,96,on-demand,,4.5,8,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/oci?gpu=rtx-pro-6000&count=8&src=hf-dataset
+azure,Azure,RTX PRO 6000,rtx-pro-6000,96,on-demand,,5.5,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/azure?gpu=rtx-pro-6000&src=hf-dataset
+impossiblecloud,Impossible Cloud,Rubin,rubin,288,reserved,US,11.05,72,,,https://www.impossiblecloud.com/baremetal?utm_source=fastgpu&utm_medium=referral&utm_campaign=baremetal_listings,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/impossiblecloud?gpu=rubin&count=72&src=hf-dataset
+impossiblecloud,Impossible Cloud,Rubin,rubin,288,reserved,,12.11,72,,,https://www.impossiblecloud.com/baremetal?utm_source=fastgpu&utm_medium=referral&utm_campaign=baremetal_listings,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/impossiblecloud?gpu=rubin&count=72&src=hf-dataset
+aws,AWS,T4,t4,16,spot,,0.066,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/aws?gpu=t4&src=hf-dataset
+azure,Azure,T4,t4,16,spot,,0.068,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/azure?gpu=t4&src=hf-dataset
+vast,Vast.ai,T4,t4,16,on-demand,,0.11,1,5,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/vast?gpu=t4&src=hf-dataset
+gcp,Google Cloud,T4,t4,16,spot,,0.114,4,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/gcp?gpu=t4&count=4&src=hf-dataset
+theta,Theta EdgeCloud,T4,t4,16,on-demand,,0.2,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/theta?gpu=t4&src=hf-dataset
+gcp,Google Cloud,T4,t4,16,on-demand,,0.362,4,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/gcp?gpu=t4&count=4&src=hf-dataset
+aws,AWS,T4,t4,16,on-demand,,0.526,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/aws?gpu=t4&src=hf-dataset
+azure,Azure,T4,t4,16,on-demand,,0.526,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/azure?gpu=t4&src=hf-dataset
+modal,Modal,T4,t4,16,on-demand,,0.54,1,,,https://modal.com/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/modal?gpu=t4&src=hf-dataset
+baseten,Baseten,T4,t4,16,on-demand,,0.631,1,,,https://www.baseten.co/pricing/,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/baseten?gpu=t4&src=hf-dataset
+replicate,Replicate,T4,t4,16,on-demand,,0.81,1,,,https://replicate.com/pricing,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/replicate?gpu=t4&src=hf-dataset
+clore,Clore.ai,V100,v100,16,on-demand,,0.061,1,33,,https://clore.ai/marketplace?gpu=Tesla%20V100SXM216GB,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/clore?gpu=v100&to=https%3A%2F%2Fclore.ai%2Fmarketplace%3Fgpu%3DTesla%2520V100SXM216GB&src=hf-dataset
+vast,Vast.ai,V100,v100,16,on-demand,,0.11,1,16,nvlink,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/vast?gpu=v100&src=hf-dataset
+fluence,Fluence,V100,v100,16,on-demand,,0.112,6,,,https://fluence.ai/gpu-cloud,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/fluence?gpu=v100&count=6&src=hf-dataset
+verda,Verda,V100,v100,16,spot,,0.136,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/verda?gpu=v100&src=hf-dataset
+gcp,Google Cloud,V100,v100,16,spot,,0.225,8,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/gcp?gpu=v100&count=8&src=hf-dataset
+runpod,RunPod,V100,v100,16,community,,0.23,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/runpod?gpu=v100&src=hf-dataset
+verda,Verda,V100,v100,16,on-demand,,0.271,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/verda?gpu=v100&src=hf-dataset
+databasemart,Database Mart,V100,v100,16,reserved,,0.41,1,,,https://console.databasemart.com/check/gpu_v100_01/fb3f809cc18b43908e5824fa0b0f467e,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/databasemart?gpu=v100&to=https%3A%2F%2Fconsole.databasemart.com%2Fcheck%2Fgpu_v100_01%2Ffb3f809cc18b43908e5824fa0b0f467e&src=hf-dataset
+azure,Azure,V100,v100,32,spot,,0.509,8,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/azure?gpu=v100&count=8&src=hf-dataset
+ovhcloud,OVHcloud,V100,v100,16,on-demand,,0.77,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/ovhcloud?gpu=v100&src=hf-dataset
+lambdalabs,Lambda,V100,v100,16,on-demand,,0.79,8,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/lambdalabs?gpu=v100&count=8&src=hf-dataset
+theta,Theta EdgeCloud,V100,v100,16,on-demand,,0.99,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/theta?gpu=v100&src=hf-dataset
+exoscale,Exoscale,V100,v100,16,on-demand,,1.375,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/exoscale?gpu=v100&src=hf-dataset
+oci,Oracle Cloud,V100,v100,16,spot,,1.475,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/oci?gpu=v100&src=hf-dataset
+gcp,Google Cloud,V100,v100,16,on-demand,,2.486,8,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/gcp?gpu=v100&count=8&src=hf-dataset
+azure,Azure,V100,v100,32,on-demand,,2.754,8,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/azure?gpu=v100&count=8&src=hf-dataset
+oci,Oracle Cloud,V100,v100,16,on-demand,,2.95,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/oci?gpu=v100&src=hf-dataset
+ovhcloud,OVHcloud,V100S,v100s,32,on-demand,,0.88,1,,,,2026-12-08T22:53:11.364939+00:00,https://fastgpu.co/go/ovhcloud?gpu=v100s&src=hf-dataset
