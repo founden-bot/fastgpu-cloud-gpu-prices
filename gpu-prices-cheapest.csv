@@ -1,0 +1,72 @@
+gpu,gpu_slug,vram_gb,vendor,tier,cheapest_usd_hr,cheapest_provider,cheapest_min_gpu_count,cheapest_billed_separately,rent_url,other_offer_provider,other_offer_usd_hr,other_offer_rent_url,provider_count,offer_count,page_url
+MI350X,mi350x,288,AMD,flagship,4,CloudRift,1,,https://fastgpu.co/go/cloudrift?gpu=mi350x&src=hf-dataset,RunPod,5.49,https://fastgpu.co/go/runpod?gpu=mi350x&src=hf-dataset,5,6,https://fastgpu.co/gpus/mi350x
+MI355X,mi355x,288,AMD,flagship,2.85,TensorWave,1,,https://fastgpu.co/go/tensorwave?gpu=mi355x&src=hf-dataset,,,,6,7,https://fastgpu.co/gpus/mi355x
+Rubin,rubin,288,NVIDIA,flagship,,,,,,,,,1,2,https://fastgpu.co/gpus/rubin
+GB300,gb300,279,NVIDIA,flagship,15.79,Together AI,1,,https://fastgpu.co/go/together?gpu=gb300&src=hf-dataset,,,,3,4,https://fastgpu.co/gpus/gb300
+B300,b300,270,NVIDIA,flagship,5.89,DeepInfra,1,,https://fastgpu.co/go/deepinfra?gpu=b300&src=hf-dataset,RunPod,6.94,https://fastgpu.co/go/runpod?gpu=b300&src=hf-dataset,20,32,https://fastgpu.co/gpus/b300
+MI325X,mi325x,256,AMD,flagship,2.25,TensorWave,1,,https://fastgpu.co/go/tensorwave?gpu=mi325x&src=hf-dataset,,,,3,4,https://fastgpu.co/gpus/mi325x
+MI300X,mi300x,192,AMD,flagship,1.71,TensorWave,1,,https://fastgpu.co/go/tensorwave?gpu=mi300x&src=hf-dataset,RunPod,2.39,https://fastgpu.co/go/runpod?gpu=mi300x&src=hf-dataset,8,11,https://fastgpu.co/gpus/mi300x
+GB200,gb200,186,NVIDIA,flagship,8,GMI Cloud,1,,https://fastgpu.co/go/gmi?gpu=gb200&src=hf-dataset,,,,3,4,https://fastgpu.co/gpus/gb200
+B200,b200,180,NVIDIA,flagship,4.89,DeepInfra,1,,https://fastgpu.co/go/deepinfra?gpu=b200&src=hf-dataset,RunPod,5.98,https://fastgpu.co/go/runpod?gpu=b200&src=hf-dataset,23,32,https://fastgpu.co/gpus/b200
+H200,h200,141,NVIDIA,flagship,3.14,Northflank,8,,https://fastgpu.co/go/northflank?gpu=h200&src=hf-dataset,RunPod,3.59,https://fastgpu.co/go/runpod?gpu=h200&src=hf-dataset,27,37,https://fastgpu.co/gpus/h200
+GH200,gh200,96,NVIDIA,flagship,2.59,Lambda,1,,https://fastgpu.co/go/lambdalabs?gpu=gh200&src=hf-dataset,,,,2,2,https://fastgpu.co/gpus/gh200
+H100 NVL,h100-nvl,94,NVIDIA,flagship,0.984,Clore.ai,2,,https://fastgpu.co/go/clore?gpu=h100-nvl&src=hf-dataset,,,,5,8,https://fastgpu.co/gpus/h100-nvl
+H100 SXM,h100-sxm,80,NVIDIA,flagship,1.736,Vast.ai,1,,https://fastgpu.co/go/vast?gpu=h100-sxm&src=hf-dataset,,,,32,44,https://fastgpu.co/gpus/h100-sxm
+H100 PCIe,h100-pcie,80,NVIDIA,flagship,1.9,Lium,1,,https://fastgpu.co/go/lium?gpu=h100-pcie&src=hf-dataset,,,,10,13,https://fastgpu.co/gpus/h100-pcie
+RTX PRO 6000,rtx-pro-6000,96,NVIDIA,datacenter,1.045,OctaSpace,2,,https://fastgpu.co/go/octaspace?gpu=rtx-pro-6000&src=hf-dataset,Vast.ai,1.07,https://fastgpu.co/go/vast?gpu=rtx-pro-6000&src=hf-dataset,26,34,https://fastgpu.co/gpus/rtx-pro-6000
+A100 80GB,a100-80gb,80,NVIDIA,datacenter,0.8,Lium,1,,https://fastgpu.co/go/lium?gpu=a100-80gb&src=hf-dataset,,,,26,35,https://fastgpu.co/gpus/a100-80gb
+L40S,l40s,48,NVIDIA,datacenter,0.38,Lium,1,,https://fastgpu.co/go/lium?gpu=l40s&src=hf-dataset,,,,20,26,https://fastgpu.co/gpus/l40s
+L40,l40,48,NVIDIA,datacenter,0.33,Lium,2,,https://fastgpu.co/go/lium?gpu=l40&src=hf-dataset,,,,8,10,https://fastgpu.co/gpus/l40
+A40,a40,48,NVIDIA,datacenter,0.59,RunPod,1,,https://fastgpu.co/go/runpod?gpu=a40&src=hf-dataset,,,,5,6,https://fastgpu.co/gpus/a40
+A6000,a6000,48,NVIDIA,datacenter,0.33,RunPod,1,,https://fastgpu.co/go/runpod?gpu=a6000&src=hf-dataset,,,,12,16,https://fastgpu.co/gpus/a6000
+RTX PRO 5000,rtx-pro-5000,48,NVIDIA,datacenter,0.8,Lium,1,,https://fastgpu.co/go/lium?gpu=rtx-pro-5000&src=hf-dataset,,,,4,6,https://fastgpu.co/gpus/rtx-pro-5000
+RTX 6000 Ada,rtx-6000-ada,48,NVIDIA,datacenter,0.602,Vast.ai,1,,https://fastgpu.co/go/vast?gpu=rtx-6000-ada&src=hf-dataset,,,,8,12,https://fastgpu.co/gpus/rtx-6000-ada
+Quadro RTX 8000,quadro-rtx-8000,48,NVIDIA,datacenter,0.268,Vast.ai,1,,https://fastgpu.co/go/vast?gpu=quadro-rtx-8000&src=hf-dataset,,,,1,1,https://fastgpu.co/gpus/quadro-rtx-8000
+A100 40GB,a100-40gb,40,NVIDIA,datacenter,0.389,Vast.ai,1,,https://fastgpu.co/go/vast?gpu=a100-40gb&src=hf-dataset,,,,13,17,https://fastgpu.co/gpus/a100-40gb
+RTX PRO 4500,rtx-pro-4500,32,NVIDIA,datacenter,0.46,Lium,1,,https://fastgpu.co/go/lium?gpu=rtx-pro-4500&src=hf-dataset,,,,5,8,https://fastgpu.co/gpus/rtx-pro-4500
+V100S,v100s,32,NVIDIA,datacenter,0.88,OVHcloud,1,,https://fastgpu.co/go/ovhcloud?gpu=v100s&src=hf-dataset,,,,1,1,https://fastgpu.co/gpus/v100s
+RTX 5000 Ada,rtx-5000-ada,32,NVIDIA,datacenter,0.377,Vast.ai,1,,https://fastgpu.co/go/vast?gpu=rtx-5000-ada&src=hf-dataset,,,,2,3,https://fastgpu.co/gpus/rtx-5000-ada
+A10,a10,24,NVIDIA,datacenter,0.229,Vast.ai,1,,https://fastgpu.co/go/vast?gpu=a10&src=hf-dataset,,,,8,10,https://fastgpu.co/gpus/a10
+L4,l4,24,NVIDIA,datacenter,0.109,Clore.ai,1,,https://fastgpu.co/go/clore?gpu=l4&src=hf-dataset,,,,11,14,https://fastgpu.co/gpus/l4
+P40,p40,24,NVIDIA,datacenter,0.106,Clore.ai,1,,https://fastgpu.co/go/clore?gpu=p40&src=hf-dataset,,,,2,2,https://fastgpu.co/gpus/p40
+RTX PRO 4000,rtx-pro-4000,24,NVIDIA,datacenter,0.19,Clore.ai,1,,https://fastgpu.co/go/clore?gpu=rtx-pro-4000&src=hf-dataset,,,,4,5,https://fastgpu.co/gpus/rtx-pro-4000
+A5000,a5000,24,NVIDIA,datacenter,0.16,RunPod,1,,https://fastgpu.co/go/runpod?gpu=a5000&src=hf-dataset,,,,5,7,https://fastgpu.co/gpus/a5000
+A30,a30,24,NVIDIA,datacenter,1.226,Exoscale,1,,https://fastgpu.co/go/exoscale?gpu=a30&src=hf-dataset,,,,1,1,https://fastgpu.co/gpus/a30
+Quadro RTX 6000,quadro-rtx-6000,24,NVIDIA,datacenter,0.134,Vast.ai,2,,https://fastgpu.co/go/vast?gpu=quadro-rtx-6000&src=hf-dataset,,,,3,3,https://fastgpu.co/gpus/quadro-rtx-6000
+RTX A4500,rtx-a4500,20,NVIDIA,datacenter,0.18,Lium,1,,https://fastgpu.co/go/lium?gpu=rtx-a4500&src=hf-dataset,,,,4,6,https://fastgpu.co/gpus/rtx-a4500
+RTX 4000 Ada,rtx-4000-ada,20,NVIDIA,datacenter,0.2,RunPod,1,,https://fastgpu.co/go/runpod?gpu=rtx-4000-ada&src=hf-dataset,,,,3,5,https://fastgpu.co/gpus/rtx-4000-ada
+V100,v100,16,NVIDIA,datacenter,0.061,Clore.ai,1,,https://fastgpu.co/go/clore?gpu=v100&src=hf-dataset,,,,13,17,https://fastgpu.co/gpus/v100
+P100,p100,16,NVIDIA,datacenter,0.074,Vast.ai,2,,https://fastgpu.co/go/vast?gpu=p100&src=hf-dataset,,,,2,2,https://fastgpu.co/gpus/p100
+DGX Spark,dgx-spark,128,NVIDIA,prosumer,0.79,GPUwerk,1,,https://fastgpu.co/go/gpuwerk?gpu=dgx-spark&src=hf-dataset,,,,2,3,https://fastgpu.co/gpus/dgx-spark
+RTX 5090,rtx-5090,32,NVIDIA,prosumer,0.358,OctaSpace,1,,https://fastgpu.co/go/octaspace?gpu=rtx-5090&src=hf-dataset,Clore.ai,0.359,https://fastgpu.co/go/clore?gpu=rtx-5090&src=hf-dataset,13,19,https://fastgpu.co/gpus/rtx-5090
+RTX 3090,rtx-3090,24,NVIDIA,prosumer,0.101,Clore.ai,1,,https://fastgpu.co/go/clore?gpu=rtx-3090&src=hf-dataset,,,,8,12,https://fastgpu.co/gpus/rtx-3090
+RTX 3090 Ti,rtx-3090-ti,24,NVIDIA,prosumer,0.149,OctaSpace,1,,https://fastgpu.co/go/octaspace?gpu=rtx-3090-ti&src=hf-dataset,Clore.ai,0.201,https://fastgpu.co/go/clore?gpu=rtx-3090-ti&src=hf-dataset,4,5,https://fastgpu.co/gpus/rtx-3090-ti
+RTX 4090,rtx-4090,24,NVIDIA,prosumer,0.241,Clore.ai,1,,https://fastgpu.co/go/clore?gpu=rtx-4090&src=hf-dataset,,,,13,20,https://fastgpu.co/gpus/rtx-4090
+RTX 4060 Ti 16GB,rtx-4060-ti-16gb,16,NVIDIA,prosumer,0.116,Vast.ai,2,,https://fastgpu.co/go/vast?gpu=rtx-4060-ti-16gb&src=hf-dataset,,,,6,7,https://fastgpu.co/gpus/rtx-4060-ti-16gb
+RTX 4070 Ti Super,rtx-4070-ti-super,16,NVIDIA,prosumer,0.131,Clore.ai,1,,https://fastgpu.co/go/clore?gpu=rtx-4070-ti-super&src=hf-dataset,,,,6,7,https://fastgpu.co/gpus/rtx-4070-ti-super
+RTX 4080,rtx-4080,16,NVIDIA,prosumer,0.142,Clore.ai,1,,https://fastgpu.co/go/clore?gpu=rtx-4080&src=hf-dataset,,,,5,6,https://fastgpu.co/gpus/rtx-4080
+RTX 5060 Ti 16GB,rtx-5060-ti-16gb,16,NVIDIA,prosumer,0.092,Clore.ai,1,,https://fastgpu.co/go/clore?gpu=rtx-5060-ti-16gb&src=hf-dataset,,,,6,7,https://fastgpu.co/gpus/rtx-5060-ti-16gb
+RTX 5070 Ti,rtx-5070-ti,16,NVIDIA,prosumer,0.147,Clore.ai,1,,https://fastgpu.co/go/clore?gpu=rtx-5070-ti&src=hf-dataset,,,,5,7,https://fastgpu.co/gpus/rtx-5070-ti
+RTX 5080,rtx-5080,16,NVIDIA,prosumer,0.13,OctaSpace,1,,https://fastgpu.co/go/octaspace?gpu=rtx-5080&src=hf-dataset,Clore.ai,0.171,https://fastgpu.co/go/clore?gpu=rtx-5080&src=hf-dataset,7,8,https://fastgpu.co/gpus/rtx-5080
+RTX PRO 2000,rtx-pro-2000,16,NVIDIA,prosumer,0.102,Clore.ai,3,,https://fastgpu.co/go/clore?gpu=rtx-pro-2000&src=hf-dataset,,,,4,4,https://fastgpu.co/gpus/rtx-pro-2000
+RTX A4000,rtx-a4000,16,NVIDIA,prosumer,0.088,Vast.ai,1,,https://fastgpu.co/go/vast?gpu=rtx-a4000&src=hf-dataset,,,,7,10,https://fastgpu.co/gpus/rtx-a4000
+RTX 2000 Ada,rtx-2000-ada,16,NVIDIA,prosumer,0.24,RunPod,1,,https://fastgpu.co/go/runpod?gpu=rtx-2000-ada&src=hf-dataset,,,,1,2,https://fastgpu.co/gpus/rtx-2000-ada
+RTX 3060 12GB,rtx-3060-12gb,12,NVIDIA,prosumer,0.04,Clore.ai,1,,https://fastgpu.co/go/clore?gpu=rtx-3060-12gb&src=hf-dataset,,,,5,5,https://fastgpu.co/gpus/rtx-3060-12gb
+RTX 3080 Ti,rtx-3080-ti,12,NVIDIA,prosumer,0.09,Clore.ai,1,,https://fastgpu.co/go/clore?gpu=rtx-3080-ti&src=hf-dataset,,,,5,6,https://fastgpu.co/gpus/rtx-3080-ti
+RTX 4070,rtx-4070,12,NVIDIA,prosumer,0.085,Clore.ai,1,,https://fastgpu.co/go/clore?gpu=rtx-4070&src=hf-dataset,,,,5,6,https://fastgpu.co/gpus/rtx-4070
+RTX 4070 Super,rtx-4070-super,12,NVIDIA,prosumer,0.101,Clore.ai,1,,https://fastgpu.co/go/clore?gpu=rtx-4070-super&src=hf-dataset,,,,2,2,https://fastgpu.co/gpus/rtx-4070-super
+RTX 4070 Ti,rtx-4070-ti,12,NVIDIA,prosumer,0.1,OctaSpace,1,,https://fastgpu.co/go/octaspace?gpu=rtx-4070-ti&src=hf-dataset,Clore.ai,0.164,https://fastgpu.co/go/clore?gpu=rtx-4070-ti&src=hf-dataset,4,5,https://fastgpu.co/gpus/rtx-4070-ti
+RTX 5070,rtx-5070,12,NVIDIA,prosumer,0.096,Clore.ai,1,,https://fastgpu.co/go/clore?gpu=rtx-5070&src=hf-dataset,,,,6,7,https://fastgpu.co/gpus/rtx-5070
+RTX 2080 Ti,rtx-2080-ti,11,NVIDIA,prosumer,,,,,,,,,1,1,https://fastgpu.co/gpus/rtx-2080-ti
+RTX 3080,rtx-3080,10,NVIDIA,prosumer,0.072,Clore.ai,1,,https://fastgpu.co/go/clore?gpu=rtx-3080&src=hf-dataset,,,,5,6,https://fastgpu.co/gpus/rtx-3080
+RTX 3060 8GB,rtx-3060-8gb,8,NVIDIA,prosumer,0.08,Clore.ai,1,,https://fastgpu.co/go/clore?gpu=rtx-3060-8gb&src=hf-dataset,,,,1,1,https://fastgpu.co/gpus/rtx-3060-8gb
+RTX 3060 Ti,rtx-3060-ti,8,NVIDIA,prosumer,0.036,Clore.ai,1,,https://fastgpu.co/go/clore?gpu=rtx-3060-ti&src=hf-dataset,,,,3,3,https://fastgpu.co/gpus/rtx-3060-ti
+RTX 3070,rtx-3070,8,NVIDIA,prosumer,0.055,Clore.ai,1,,https://fastgpu.co/go/clore?gpu=rtx-3070&src=hf-dataset,,,,4,4,https://fastgpu.co/gpus/rtx-3070
+RTX 3070 Ti,rtx-3070-ti,8,NVIDIA,prosumer,0.053,Clore.ai,1,,https://fastgpu.co/go/clore?gpu=rtx-3070-ti&src=hf-dataset,,,,4,6,https://fastgpu.co/gpus/rtx-3070-ti
+RTX 5060,rtx-5060,8,NVIDIA,prosumer,0.053,Clore.ai,1,,https://fastgpu.co/go/clore?gpu=rtx-5060&src=hf-dataset,,,,6,7,https://fastgpu.co/gpus/rtx-5060
+RTX 5060 Ti 8GB,rtx-5060-ti-8gb,8,NVIDIA,prosumer,0.075,Clore.ai,1,,https://fastgpu.co/go/clore?gpu=rtx-5060-ti-8gb&src=hf-dataset,,,,4,5,https://fastgpu.co/gpus/rtx-5060-ti-8gb
+RTX 4060,rtx-4060,8,NVIDIA,prosumer,0.083,Vast.ai,1,,https://fastgpu.co/go/vast?gpu=rtx-4060&src=hf-dataset,,,,2,2,https://fastgpu.co/gpus/rtx-4060
+T4,t4,16,NVIDIA,entry,0.11,Vast.ai,1,,https://fastgpu.co/go/vast?gpu=t4&src=hf-dataset,,,,8,11,https://fastgpu.co/gpus/t4
+A16,a16,16,NVIDIA,entry,0.471,Vultr,1,,https://fastgpu.co/go/vultr?gpu=a16&src=hf-dataset,,,,1,1,https://fastgpu.co/gpus/a16
+RTX A2000 12GB,rtx-a2000-12gb,12,NVIDIA,entry,0.15,Lium,1,,https://fastgpu.co/go/lium?gpu=rtx-a2000-12gb&src=hf-dataset,,,,2,2,https://fastgpu.co/gpus/rtx-a2000-12gb
+RTX A2000 6GB,rtx-a2000-6gb,6,NVIDIA,entry,0.037,Clore.ai,1,,https://fastgpu.co/go/clore?gpu=rtx-a2000-6gb&src=hf-dataset,,,,2,2,https://fastgpu.co/gpus/rtx-a2000-6gb
