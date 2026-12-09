@@ -6,7 +6,9 @@ Live cloud GPU hourly rental rates across 50+ GPU clouds, neoclouds, marketplace
 - **Zenodo Version DOI (Dec 2026):** https://doi.org/10.5281/zenodo.24989503 (Concept DOI: https://doi.org/10.5281/zenodo.22842387)
 - **Hugging Face daily mirror:** https://huggingface.co/datasets/fastgpu/cloud-gpu-prices
 - **Open-Model VRAM dataset:** https://huggingface.co/datasets/fastgpu/open-model-vram-requirements
+- **Interactive LLM Training & Inference $/1M Tokens Calculator:** https://fastgpu.co/tools/llm-training-inference-cost-calculator
 - **Interactive LLM & Cloud Cost Calculator:** https://fastgpu.co/calculator
+- **Full Machine-Readable Reference:** https://fastgpu.co/llms-full.txt (concise: https://fastgpu.co/llms.txt)
 - **Remote MCP Server (Streamable HTTP, no auth):** `https://fastgpu.co/api/mcp` (docs: https://fastgpu.co/docs)
 
 ## Interactive Hugging Face Spaces
@@ -36,3 +38,22 @@ Live buyer benchmarks comparing hourly and dedicated monthly GPU cloud pricing a
 - [DeepSeek-R1 & DeepSeek-V3 Cloud GPU Hosting Cost (2027)](https://fastgpu.co/gpu-pricing/deepseek-r1-v3-cloud-gpu-hosting-cost-2027)
 - [Dedicated Monthly Bare-Metal GPU Server Pricing vs Hourly Cloud (2027)](https://fastgpu.co/gpu-pricing/dedicated-monthly-gpu-server-pricing-2027)
 - [European & GDPR-Compliant Cloud GPU Pricing Compared (2027)](https://fastgpu.co/gpu-pricing/eu-sovereign-cloud-gpu-pricing-2027)
+
+
+## GPU Workload & Cloud-Switching Guides (Live Pricing)
+
+Live workload benchmarks and cloud-switching playbooks powered by FastGPU's live price feed and exposed as MCP resources on `https://fastgpu.co/api/mcp`:
+
+- [All 12 GPU Workload & Cloud-Switching Guides](https://fastgpu.co/workloads)
+- [Fine-Tune 70B LLM on H100](https://fastgpu.co/workloads/fine-tune-70b-llm-on-h100)
+- [Production vLLM Inference Cost](https://fastgpu.co/workloads/production-vllm-inference-cost)
+- [ComfyUI, Flux & AI Video GPU Pricing](https://fastgpu.co/workloads/comfyui-flux-ai-video-gpu-pricing)
+- [RunPod Alternative Pricing](https://fastgpu.co/workloads/runpod-alternative-pricing)
+- [Vast.ai Reliability vs Managed GPU Clouds](https://fastgpu.co/workloads/vast-ai-reliability-vs-managed-gpu)
+- [Lambda Labs Availability Alternatives](https://fastgpu.co/workloads/lambda-labs-availability-alternatives)
+- [Vultr Cloud GPU Pricing Guide](https://fastgpu.co/workloads/vultr-cloud-gpu-guide)
+- [8x H200 Multi-Node Training Cost](https://fastgpu.co/workloads/8x-h200-multi-node-training)
+- [Reserved vs Spot GPU Break-Even](https://fastgpu.co/workloads/reserved-vs-spot-break-even)
+- [Serverless GPU Cold-Start Cost](https://fastgpu.co/workloads/serverless-gpu-cold-start-cost)
+- [Audio Whisper Batch GPU Cost](https://fastgpu.co/workloads/audio-whisper-batch-gpu-cost)
+- [Local 4x RTX 4090 vs Cloud Rental ROI](https://fastgpu.co/workloads/local-4x4090-vs-cloud-rental-roi)
