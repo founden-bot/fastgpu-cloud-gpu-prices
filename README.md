@@ -20,3 +20,19 @@ Live cloud GPU hourly rental rates across 50+ GPU clouds, neoclouds, marketplace
 
 ## License
 Released under **CC BY 4.0** (Attribution 4.0 International). Credit: `FastGPU (https://fastgpu.co/dataset)`.
+
+## 2027 Cloud GPU Pricing & Provider Comparison Hubs
+
+Live buyer benchmarks comparing hourly and dedicated monthly GPU cloud pricing across B200, H200, H100, L40S, A100 80GB, RTX 5090, and RTX 4090:
+
+- [All 2027 Cloud GPU Pricing Hubs](https://fastgpu.co/gpu-pricing)
+- [Vultr Cloud GPU Pricing & H100/L40S/A100 Benchmark (2027)](https://fastgpu.co/gpu-pricing/vultr-cloud-gpu-pricing-2027)
+- [RunPod vs Vast.ai vs Vultr: H100 & Cloud GPU Cost (2027)](https://fastgpu.co/gpu-pricing/runpod-vs-vast-vs-vultr-h100-cost-2027)
+- [Cheapest NVIDIA B200 & H200 Cloud GPUs Compared (2027)](https://fastgpu.co/gpu-pricing/cheapest-nvidia-b200-h200-cloud-gpus-2027)
+- [Best RTX 5090 & RTX 4090 Cloud GPU Rental Compared (2027)](https://fastgpu.co/gpu-pricing/best-rtx-5090-rtx-4090-cloud-rental-2027)
+- [NVIDIA L40S vs A100 80GB Cloud Cost Comparison (2027)](https://fastgpu.co/gpu-pricing/l40s-vs-a100-80gb-cost-comparison-2027)
+- [Cheapest Serverless & vLLM GPU Hosting Compared (2027)](https://fastgpu.co/gpu-pricing/cheapest-serverless-vllm-gpu-hosting-2027)
+- [Fine-Tuning Llama 3.3 & Qwen 2.5/3 Cloud GPU Cost Guide (2027)](https://fastgpu.co/gpu-pricing/fine-tuning-llama-qwen-cloud-gpu-cost-2027)
+- [DeepSeek-R1 & DeepSeek-V3 Cloud GPU Hosting Cost (2027)](https://fastgpu.co/gpu-pricing/deepseek-r1-v3-cloud-gpu-hosting-cost-2027)
+- [Dedicated Monthly Bare-Metal GPU Server Pricing vs Hourly Cloud (2027)](https://fastgpu.co/gpu-pricing/dedicated-monthly-gpu-server-pricing-2027)
+- [European & GDPR-Compliant Cloud GPU Pricing Compared (2027)](https://fastgpu.co/gpu-pricing/eu-sovereign-cloud-gpu-pricing-2027)
