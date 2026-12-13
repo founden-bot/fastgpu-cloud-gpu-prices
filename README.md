@@ -11,6 +11,29 @@ Live cloud GPU hourly rental rates across 50+ GPU clouds, neoclouds, marketplace
 - **Full Machine-Readable Reference:** https://fastgpu.co/llms-full.txt (concise: https://fastgpu.co/llms.txt)
 - **Remote MCP Server (Streamable HTTP, no auth):** `https://fastgpu.co/api/mcp` (docs: https://fastgpu.co/docs)
 
+
+## Live GPU Cloud Price Index & B2B Market Data
+
+- **Canonical Live GPU Cloud Price Index:** https://fastgpu.co/price-index (composite Jevons index + 30-day Spot, On-Demand, Reserved, and Hyperscaler medians across H100 SXM, H200, B200, A100 80GB, and RTX 4090)
+- **30-Day Flagship Sample Downloads (Keyless):** [CSV](https://fastgpu.co/api/for-providers/sample?format=csv&download=1) · [JSON](https://fastgpu.co/api/for-providers/sample?format=json&download=1) (also mirrored in this repo as `gpu-prices-30d-sample.csv` and `gpu-prices-30d-sample.json`)
+- **Market Data for GPU Clouds & AI-Infra Teams:** https://fastgpu.co/for-providers (daily competitor price files, undercut alerts, and renter demand benchmarks)
+
+## Connect the Zero-Auth Remote MCP Server
+
+Add FastGPU to Claude Desktop, Claude Code, Cursor, Windsurf, or Cline with zero install and no API key:
+
+```json
+{
+  "mcpServers": {
+    "fastgpu": {
+      "url": "https://fastgpu.co/api/mcp"
+    }
+  }
+}
+```
+
+Available MCP tools: `match_workload`, `list_gpu_prices`, `estimate_finetune_cost`, plus live GPU workload resources and REST endpoints documented at https://fastgpu.co/docs.
+
 ## Interactive Hugging Face Spaces
 - [VRAM & GPU Cost Calculator](https://huggingface.co/spaces/fastgpu/vram-and-gpu-cost-calculator)
 - [What Can My GPU Run?](https://huggingface.co/spaces/fastgpu/what-can-my-gpu-run)
