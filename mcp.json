@@ -1,8 +1,9 @@
 {
   "name": "FastGPU MCP Server",
-  "description": "Live GPU cloud price comparison across the whole market, as a REST API and MCP server. Connect over Streamable HTTP; no install.",
+  "description": "Live cloud GPU rental prices across 45+ clouds (H100, H200, B200, B300, A100, L40S, RTX 5090/4090), LLM VRAM workload matcher, fine-tuning estimator, and 30 Q1 2027 pricing & workload resources. Zero auth over Streamable HTTP.",
   "transport": "streamable-http",
   "url": "https://fastgpu.co/api/mcp",
+  "homepage": "https://fastgpu.co/gpu-pricing",
   "config": {
     "mcpServers": {
       "fastgpu": {
@@ -11,17 +12,40 @@
     }
   },
   "tools": [
-    {
-      "name": "list_gpu_prices",
-      "description": "One entry per GPU model with its cheapest live on-demand cloud rental price in USD per GPU-hour, the provider offering it, and how many providers rent it, from FastGPU's live price feed across marketplaces, neoclouds and hyperscalers (RunPod, Vast.ai, Lambda, AWS and more). Use it to compare GPU rental prices or to find where a named GPU is cheapest to rent. Each price is the provider's own per-GPU rate: cheapest_min_gpu_count says when it is only sold as a multi-GPU instance, and cheapest_billed_separately names what the provider bills on top of it (CPU, memory, storage), null when the rate includes CPU and memory. page_url links to the GPU's live price page with every offer. rent_url opens the cheapest offer on its provider's site, at its own price, through a FastGPU redirect that counts the click; other_offer, on some cards, is the cheapest offer of the card at another provider, with its own price and rent_url (null otherwise). When the user wants to rent, share the rent_url of the offer they pick. Rental prices only: it does not rent, reserve or launch GPUs. No key required."
-    },
-    {
-      "name": "match_workload",
-      "description": "Ranks up to eight GPU configurations that can run a job at the lowest live price. Describe the job in query (an open-weight model to serve or fine-tune, a model size, or a GPU need) or with the structured fields. Each match gives the GPU count, the USD per hour for the whole configuration and a one-line reason; the answer also states the VRAM the job needs and, for reference, the on-demand price of the same job at the large cloud providers. Use it to decide where to run a workload; use list_gpu_prices for the price of a named GPU. Open-weight models only: a model offered only through its maker's API returns no matches and a note. Ranked on price and fit; order=recommended returns FastGPU's own order, as on fastgpu.co. Hard limits (budget_usd_hr, max_total_usd with duration_hours, max_quote_age_minutes) drop every configuration that breaks them; limits reports what was dropped. Read-only: it does not rent, reserve or launch GPUs. No key required."
-    },
-    {
-      "name": "estimate_finetune_cost",
-      "description": "For a LoRA, QLoRA or full fine-tune of an open language model on a dataset: the GPU memory it needs, and for every GPU that can hold it, how many of that GPU, how long the run takes and what the whole job costs at that GPU's cheapest rentable live price, billed under its provider's meter, cheapest job first. Time = 8 (full) or 6 (LoRA) x active parameters x tokens / (GPUs x the card's dense 16-bit peak x mfu); mfu is an assumption the caller picks. Each row carries page_url (the GPU's live prices) and rent_url (opens the provider at its own price through a FastGPU redirect that counts the click; share it when the user wants to rent). own_it names the smallest machine a person could buy that holds the run. Use it to answer what a fine-tune costs and where it is cheapest to run. Read-only: it does not rent, reserve or launch GPUs. No key required."
-    }
+    "list_gpu_prices",
+    "match_workload",
+    "estimate_finetune_cost"
+  ],
+  "resources": [
+    "fastgpu://tools/llm-training-inference-cost-calculator",
+    "fastgpu://pricing/q1-2027-flagships",
+    "fastgpu://pricing/2027",
+    "fastgpu://pricing/2027/vultr-cloud-gpu-pricing-2027",
+    "fastgpu://pricing/2027/runpod-vs-vast-vs-vultr-h100-cost-2027",
+    "fastgpu://pricing/2027/cheapest-nvidia-b200-h200-cloud-gpus-2027",
+    "fastgpu://pricing/2027/best-rtx-5090-rtx-4090-cloud-rental-2027",
+    "fastgpu://pricing/2027/l40s-vs-a100-80gb-cost-comparison-2027",
+    "fastgpu://pricing/2027/cheapest-serverless-vllm-gpu-hosting-2027",
+    "fastgpu://pricing/2027/fine-tuning-llama-qwen-cloud-gpu-cost-2027",
+    "fastgpu://pricing/2027/deepseek-r1-v3-cloud-gpu-hosting-cost-2027",
+    "fastgpu://pricing/2027/dedicated-monthly-gpu-server-pricing-2027",
+    "fastgpu://pricing/2027/eu-sovereign-cloud-gpu-pricing-2027",
+    "fastgpu://pricing/2027/runpod-pricing-2027",
+    "fastgpu://pricing/2027/vast-ai-pricing-2027",
+    "fastgpu://pricing/2027/cheapest-gpu-for-huggingface-models-2027",
+    "fastgpu://pricing/2027/vultr-vs-runpod-vs-vast-free-credits-2027",
+    "fastgpu://workloads",
+    "fastgpu://workloads/fine-tune-70b-llm-on-h100",
+    "fastgpu://workloads/production-vllm-inference-cost",
+    "fastgpu://workloads/comfyui-flux-ai-video-gpu-pricing",
+    "fastgpu://workloads/runpod-alternative-pricing",
+    "fastgpu://workloads/vast-ai-reliability-vs-managed-gpu",
+    "fastgpu://workloads/lambda-labs-availability-alternatives",
+    "fastgpu://workloads/vultr-cloud-gpu-guide",
+    "fastgpu://workloads/8x-h200-multi-node-training",
+    "fastgpu://workloads/reserved-vs-spot-break-even",
+    "fastgpu://workloads/serverless-gpu-cold-start-cost",
+    "fastgpu://workloads/audio-whisper-batch-gpu-cost",
+    "fastgpu://workloads/local-4x4090-vs-cloud-rental-roi"
   ]
 }
