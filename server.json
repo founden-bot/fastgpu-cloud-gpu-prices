@@ -1,13 +1,23 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "co.fastgpu/fastgpu",
-  "description": "Compare live cloud GPU rental prices across 45+ clouds, match LLM VRAM workloads to cheapest GPUs, and read live GPU Price Index benchmarks.",
-  "version": "1.1.0",
-  "websiteUrl": "https://fastgpu.co",
+  "title": "FastGPU",
+  "description": "Live cloud GPU prices (H100, H200, B200, A100, RTX 5090), LLM VRAM matcher & fine-tuning costs.",
+  "version": "1.2.0",
+  "websiteUrl": "https://fastgpu.co/gpu-pricing?utm_source=mcp-registry&utm_medium=listing&utm_campaign=q1-2027",
   "repository": {
     "url": "https://github.com/founden-bot/fastgpu-cloud-gpu-prices",
     "source": "github"
   },
+  "icons": [
+    {
+      "src": "https://fastgpu.co/brand/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
