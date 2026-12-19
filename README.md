@@ -61,6 +61,16 @@ Add FastGPU to Claude Desktop, Claude Code, Cursor, Windsurf, or Cline with zero
 
 Available MCP tools: `match_workload`, `list_gpu_prices`, `estimate_finetune_cost`, plus 30 read-only MCP resources (`fastgpu://pricing/q1-2027-flagships`, `fastgpu://pricing/2027`, `fastgpu://workloads`, and the LLM cost calculator) and REST endpoints documented at https://fastgpu.co/docs. Also available in the [Claude Connectors Directory](https://claude.ai/directory/fastgpu) and Official MCP Registry (`co.fastgpu/fastgpu`).
 
+One-command installs:
+
+```bash
+# Claude Code
+/plugin install fastgpu --marketplace founden-bot/fastgpu-claude-plugin
+
+# Gemini CLI
+gemini extensions install https://github.com/founden-bot/fastgpu-gemini
+```
+
 ## Interactive Hugging Face Spaces
 - [VRAM & GPU Cost Calculator](https://huggingface.co/spaces/fastgpu/vram-and-gpu-cost-calculator)
 - [What Can My GPU Run?](https://huggingface.co/spaces/fastgpu/what-can-my-gpu-run)
