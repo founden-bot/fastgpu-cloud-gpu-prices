@@ -1,5 +1,7 @@
 # FastGPU Open Cloud GPU Pricing Dataset (CC BY 4.0)
 
+**Renting one GPU?** [Check a job against your budget in Colab](https://colab.research.google.com/github/founden-bot/fastgpu-cloud-gpu-prices/blob/main/notebooks/single_gpu_budget.ipynb) or [view the notebook here](notebooks/single_gpu_budget.ipynb). Compare the per-GPU rate with the minimum cost of a full node. Choose your GPU models, hours, and budget. No cloud account or GPU runtime needed.
+
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/founden-bot/fastgpu-cloud-gpu-prices/blob/main/notebooks/q1_2027_cloud_gpu_cost_benchmark.ipynb)  
 Run the live Q1 2027 H100/H200/B200/RTX 5090 pricing & LLM VRAM benchmark notebook directly in Google Colab, or see [`llms-install.md`](./llms-install.md) for 1-click Cline, Claude Code, Gemini CLI, and Cursor MCP setup.
 
