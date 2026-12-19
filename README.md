@@ -1,5 +1,10 @@
 # FastGPU Open Cloud GPU Pricing Dataset (CC BY 4.0)
 
+[![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=FastGPU&connectorUrl=https%3A%2F%2Ffastgpu.co%2Fapi%2Fmcp) [![Claude Directory](https://img.shields.io/badge/Claude-Directory-111827)](https://claude.ai/directory/fastgpu) [![Official MCP Registry](https://img.shields.io/badge/MCP_Registry-v1.2.0-0F62FE)](https://registry.modelcontextprotocol.io/v0/servers?search=co.fastgpu) [![Hugging Face Dataset](https://img.shields.io/badge/Hugging_Face-Dataset-FFD21E)](https://huggingface.co/datasets/fastgpu/cloud-gpu-prices)
+
+> **New (Dec 19, 2026):** [Trending Open Models VRAM & Live Cloud GPU Cost Benchmark](benchmarks/2026-12-19-trending-models-vram-gpu-cost.md) (DeepSeek-V4.1-Flash 763B, Kimi-K3.1-Pro 2.78T, Amazon-FMR/Ergo, Nemotron-Cascade-3-30B, Qwen4-35B, Llama 3.3 70B) + [All 26 Q1 2027 GPU Pricing & Fine-Tuning Guides](https://fastgpu.co/gpu-pricing?utm_source=github&utm_medium=readme&utm_campaign=q1-2027).
+
+
 Live cloud GPU hourly rental rates across 50+ GPU clouds, neoclouds, marketplaces, and hyperscalers (NVIDIA B300, B200, H200, H100 SXM/PCIe/NVL, A100 80GB, L40S, RTX PRO 6000, RTX 5090, RTX 4090, AMD MI300X/MI325X).
 
 - **Latest release:** 2026-12-09 (655 live offers, 34,555 daily price rows, 4,095 fixings, 6,413 availability rows)
