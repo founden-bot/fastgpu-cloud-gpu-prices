@@ -12,6 +12,28 @@ Live cloud GPU hourly rental rates across 50+ GPU clouds, neoclouds, marketplace
 - **Remote MCP Server (Streamable HTTP, no auth):** `https://fastgpu.co/api/mcp` (docs: https://fastgpu.co/docs)
 
 
+## Live Q1 2027 Cloud GPU Pricing Snapshot (as of 2026-12-19)
+
+Verified live on-demand cloud GPU rental floors across 65+ tracked GPU clouds (updated continuously at [fastgpu.co/gpu-pricing](https://fastgpu.co/gpu-pricing?utm_source=github&utm_medium=readme&utm_campaign=q1-2027-gpu-benchmark)):
+
+| GPU | VRAM | Live Floor / GPU-hr | Floor Provider | Tracked Clouds | Live Offers |
+|---|---|---|---|---|---|
+| **H100 SXM** | 80 GB | **$1.99/hr** | Voltage Park | 38 | [Compare live](https://fastgpu.co/gpus/h100-sxm?utm_source=github&utm_medium=readme&utm_campaign=q1-2027-gpu-benchmark) |
+| **H100 PCIe** | 80 GB | **$1.99/hr** | RunPod | 11 | [Compare live](https://fastgpu.co/gpus/h100-pcie?utm_source=github&utm_medium=readme&utm_campaign=q1-2027-gpu-benchmark) |
+| **H200** | 141 GB | **$2.75/hr** | Packet.ai | 36 | [Compare live](https://fastgpu.co/gpus/h200?utm_source=github&utm_medium=readme&utm_campaign=q1-2027-gpu-benchmark) |
+| **B200** | 180 GB | **$4.89/hr** | DeepInfra | 28 | [Compare live](https://fastgpu.co/gpus/b200?utm_source=github&utm_medium=readme&utm_campaign=q1-2027-gpu-benchmark) |
+| **A100 80GB** | 80 GB | **$0.35/hr** | Clore.ai | 33 | [Compare live](https://fastgpu.co/gpus/a100-80gb?utm_source=github&utm_medium=readme&utm_campaign=q1-2027-gpu-benchmark) |
+| **L40S** | 48 GB | **$0.35/hr** | Clore.ai | 27 | [Compare live](https://fastgpu.co/gpus/l40s?utm_source=github&utm_medium=readme&utm_campaign=q1-2027-gpu-benchmark) |
+| **RTX 5090** | 32 GB | **$0.28/hr** | Clore.ai | 19 | [Compare live](https://fastgpu.co/gpus/rtx-5090?utm_source=github&utm_medium=readme&utm_campaign=q1-2027-gpu-benchmark) |
+| **RTX 4090** | 24 GB | **$0.19/hr** | Packet.ai | 22 | [Compare live](https://fastgpu.co/gpus/rtx-4090?utm_source=github&utm_medium=readme&utm_campaign=q1-2027-gpu-benchmark) |
+
+### Q1 2027 Deep-Dive Benchmark Guides (Live Token Pricing)
+- [Cheapest NVIDIA H100 Cloud GPU Prices in 2027: SXM vs PCIe vs NVL](https://fastgpu.co/blog/cheapest-h100-cloud-gpu-prices-2027?utm_source=github&utm_medium=readme&utm_campaign=q1-2027-gpu-benchmark)
+- [Cheapest NVIDIA B200 Cloud GPU Prices in 2027: Hourly & 8x HGX Rates](https://fastgpu.co/blog/cheapest-b200-cloud-gpu-prices-2027?utm_source=github&utm_medium=readme&utm_campaign=q1-2027-gpu-benchmark)
+- [Cheapest NVIDIA A100 80GB Cloud GPU Prices in 2027: Live Provider Benchmark](https://fastgpu.co/blog/cheapest-a100-80gb-cloud-gpu-prices-2027?utm_source=github&utm_medium=readme&utm_campaign=q1-2027-gpu-benchmark)
+- [Cheapest RTX 5090 Cloud GPU Prices in 2027: 32GB Blackwell Rental Rates](https://fastgpu.co/blog/cheapest-rtx-5090-cloud-gpu-prices-2027?utm_source=github&utm_medium=readme&utm_campaign=q1-2027-gpu-benchmark)
+- [NVIDIA B200 vs H200 vs H100 Cloud Cost in 2027: Price per GB, Bandwidth & Token Math](https://fastgpu.co/blog/b200-vs-h200-vs-h100-cloud-cost-2027?utm_source=github&utm_medium=readme&utm_campaign=q1-2027-gpu-benchmark)
+
 ## Live GPU Cloud Price Index & B2B Market Data
 
 - **Canonical Live GPU Cloud Price Index:** https://fastgpu.co/price-index (composite Jevons index + 30-day Spot, On-Demand, Reserved, and Hyperscaler medians across H100 SXM, H200, B200, A100 80GB, and RTX 4090)
@@ -32,7 +54,7 @@ Add FastGPU to Claude Desktop, Claude Code, Cursor, Windsurf, or Cline with zero
 }
 ```
 
-Available MCP tools: `match_workload`, `list_gpu_prices`, `estimate_finetune_cost`, plus live GPU workload resources and REST endpoints documented at https://fastgpu.co/docs.
+Available MCP tools: `match_workload`, `list_gpu_prices`, `estimate_finetune_cost`, plus 30 read-only MCP resources (`fastgpu://pricing/q1-2027-flagships`, `fastgpu://pricing/2027`, `fastgpu://workloads`, and the LLM cost calculator) and REST endpoints documented at https://fastgpu.co/docs. Also available in the [Claude Connectors Directory](https://claude.ai/directory/fastgpu) and Official MCP Registry (`co.fastgpu/fastgpu`).
 
 ## Interactive Hugging Face Spaces
 - [VRAM & GPU Cost Calculator](https://huggingface.co/spaces/fastgpu/vram-and-gpu-cost-calculator)
@@ -61,6 +83,9 @@ Live buyer benchmarks comparing hourly and dedicated monthly GPU cloud pricing a
 - [DeepSeek-R1 & DeepSeek-V3 Cloud GPU Hosting Cost (2027)](https://fastgpu.co/gpu-pricing/deepseek-r1-v3-cloud-gpu-hosting-cost-2027)
 - [Dedicated Monthly Bare-Metal GPU Server Pricing vs Hourly Cloud (2027)](https://fastgpu.co/gpu-pricing/dedicated-monthly-gpu-server-pricing-2027)
 - [European & GDPR-Compliant Cloud GPU Pricing Compared (2027)](https://fastgpu.co/gpu-pricing/eu-sovereign-cloud-gpu-pricing-2027)
+- [Cloud GPU Deals & Starter Credits (2027)](https://fastgpu.co/gpu-deals)
+- [Vast.ai GPU Pricing & Verified Host Benchmark (2027)](https://fastgpu.co/gpu-pricing/vast-ai-pricing-2027)
+- [RunPod GPU Pricing & Community vs Secure Cloud Benchmark (2027)](https://fastgpu.co/gpu-pricing/runpod-pricing-2027)
 
 
 ## GPU Workload & Cloud-Switching Guides (Live Pricing)
@@ -80,3 +105,5 @@ Live workload benchmarks and cloud-switching playbooks powered by FastGPU's live
 - [Serverless GPU Cold-Start Cost](https://fastgpu.co/workloads/serverless-gpu-cold-start-cost)
 - [Audio Whisper Batch GPU Cost](https://fastgpu.co/workloads/audio-whisper-batch-gpu-cost)
 - [Local 4x RTX 4090 vs Cloud Rental ROI](https://fastgpu.co/workloads/local-4x4090-vs-cloud-rental-roi)
+
+*Some of the links are from our partners. We might earn a commission if you click one.*
