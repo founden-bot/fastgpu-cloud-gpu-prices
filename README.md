@@ -49,6 +49,7 @@ Verified live on-demand cloud GPU rental floors across 65+ tracked GPU clouds (u
 - **Canonical Live GPU Cloud Price Index:** https://fastgpu.co/price-index (composite Jevons index + 30-day Spot, On-Demand, Reserved, and Hyperscaler medians across H100 SXM, H200, B200, A100 80GB, and RTX 4090)
 - **30-Day Flagship Sample Downloads (Keyless):** [CSV](https://fastgpu.co/api/for-providers/sample?format=csv&download=1) · [JSON](https://fastgpu.co/api/for-providers/sample?format=json&download=1) (also mirrored in this repo as `gpu-prices-30d-sample.csv` and `gpu-prices-30d-sample.json`)
 - **Market Data for GPU Clouds & AI-Infra Teams:** https://fastgpu.co/for-providers (daily competitor price files, undercut alerts, and renter demand benchmarks)
+- **Reserved GPU Cluster Prices by Size and Term (weeks to months):** [all cards](https://fastgpu.co/gpu-clusters?utm_source=github&utm_medium=readme&utm_campaign=gpu-clusters) · [B200](https://fastgpu.co/gpu-clusters/b200?utm_source=github&utm_medium=readme&utm_campaign=gpu-clusters) · [H200](https://fastgpu.co/gpu-clusters/h200?utm_source=github&utm_medium=readme&utm_campaign=gpu-clusters) · [H100](https://fastgpu.co/gpu-clusters/h100-sxm?utm_source=github&utm_medium=readme&utm_campaign=gpu-clusters) · [GB200](https://fastgpu.co/gpu-clusters/gb200?utm_source=github&utm_medium=readme&utm_campaign=gpu-clusters) · [B300](https://fastgpu.co/gpu-clusters/b300?utm_source=github&utm_medium=readme&utm_campaign=gpu-clusters)
 
 ## Connect the Zero-Auth Remote MCP Server
 
