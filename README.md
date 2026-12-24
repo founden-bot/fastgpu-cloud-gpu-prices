@@ -1,5 +1,7 @@
 # FastGPU Open Cloud GPU Pricing Dataset (CC BY 4.0)
 
+**Writing a grant proposal or a budget?** [Price the GPU time you plan](https://fastgpu.co/gpu-cost-estimate?utm_source=github&utm_medium=readme&utm_campaign=cloud-gpu-prices&utm_content=estimate): describe the runs, and get a dated estimate with its sources, a paragraph for the budget justification, a BibTeX entry and an Excel sheet. The address keeps showing the same figures when a reviewer opens it later. No account needed. If you do not know your GPU-hours yet, [`published-gpu-hours.csv`](published-gpu-hours.csv) lists what 39 published runs report, each with a link to the paper or project page that states it ([Hugging Face](https://huggingface.co/datasets/fastgpu/published-gpu-hours), [DOI 10.5281/zenodo.25607037](https://doi.org/10.5281/zenodo.25607037)).
+
 **Renting one GPU?** [Check a job against your budget in Colab](https://colab.research.google.com/github/founden-bot/fastgpu-cloud-gpu-prices/blob/main/notebooks/single_gpu_budget.ipynb) or [view the notebook here](notebooks/single_gpu_budget.ipynb). Compare the per-GPU rate with the minimum cost of a full node. Choose your GPU models, hours, and budget. No cloud account or GPU runtime needed.
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/founden-bot/fastgpu-cloud-gpu-prices/blob/main/notebooks/q1_2027_cloud_gpu_cost_benchmark.ipynb)  
