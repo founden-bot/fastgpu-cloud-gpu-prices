@@ -123,3 +123,13 @@ Cursor, Windsurf, VS Code and Cline take the same address: see [`llms-install.md
 > FastGPU. Cloud GPU rental prices. https://doi.org/10.5281/zenodo.22842387
 
 Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit FastGPU with a link to https://fastgpu.co/dataset. Something wrong in a price? Open an issue with the row and we correct it.
+
+## January 2027 model & workload cost guides
+
+Interactive calculators and live-priced provider comparisons built directly on this feed:
+
+- [Audio Transcription Cost on a Rented GPU (Whisper & Parakeet)](https://fastgpu.co/transcription-cost?utm_source=github&utm_medium=readme&utm_campaign=fastgpu-cloud-gpu-prices) - live GPU hours & cost vs OpenAI, AssemblyAI, Mistral, and Deepgram
+- [OCR Cost per Page on a Rented GPU (PaddleOCR-VL)](https://fastgpu.co/ocr-cost?utm_source=github&utm_medium=readme&utm_campaign=fastgpu-cloud-gpu-prices) - live GPU hours & cost vs Google Document AI, Amazon Textract, and Mistral OCR
+- [Whisper, Parakeet & PaddleOCR on Rented GPUs vs Paid APIs](https://fastgpu.co/blog/whisper-parakeet-paddleocr-gpu-vs-api-cost-2027?utm_source=github&utm_medium=readme&utm_campaign=fastgpu-cloud-gpu-prices) - RunPod vs Vast.ai vs Vultr batch comparison and copy-paste scripts
+- [Self-Hosting gpt-oss-20b & gpt-oss-120b: RunPod vs Vast.ai vs Vultr](https://fastgpu.co/blog/self-hosting-gpt-oss-20b-120b-cloud-gpu-cost-2027?utm_source=github&utm_medium=readme&utm_campaign=fastgpu-cloud-gpu-prices) - vLLM throughput, KV-cache ceilings, and API break-even thresholds
+- [Self-Hosting Muse Glimmer 1.5 30B: RunPod vs Vast.ai vs Vultr](https://fastgpu.co/blog/self-hosting-muse-glimmer-1-5-30b-cloud-gpu-cost-2027?utm_source=github&utm_medium=readme&utm_campaign=fastgpu-cloud-gpu-prices) - live RTX 4090 / RTX 5090 / RTX PRO 6000 / H100 SXM serving costs
