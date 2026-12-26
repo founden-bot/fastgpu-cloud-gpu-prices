@@ -1,0 +1,27 @@
+name: Refresh live GPU costs in README
+
+on:
+  schedule:
+    - cron: "15 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-gpu-costs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Fetch FastGPU README updater and refresh table
+        run: |
+          curl -fsSL https://raw.githubusercontent.com/founden-bot/fastgpu-cloud-gpu-prices/main/embed-kit/update_readme_gpu_costs.py -o /tmp/update_readme_gpu_costs.py
+          python3 /tmp/update_readme_gpu_costs.py --readme README.md --gpus h100-sxm,h200,b200,a100-80gb,rtx-5090,rtx-4090
+      - name: Commit changes if updated
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git diff --quiet README.md || (git add README.md && git commit -m "chore: refresh live cloud GPU prices" && git push)
