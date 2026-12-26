@@ -86,6 +86,20 @@ All five run in Colab without a GPU and read live prices.
 - [Prices and memory needs](https://colab.research.google.com/github/founden-bot/fastgpu-cloud-gpu-prices/blob/main/notebooks/q1_2027_cloud_gpu_cost_benchmark.ipynb) of H100, H200, B200 and RTX 5090
 - [Images, video and LoRA](https://colab.research.google.com/github/founden-bot/fastgpu-cloud-gpu-prices/blob/main/notebooks/q1_2027_comfyui_video_lora_cost_benchmark.ipynb): cost per clip, image and training run
 
+## Embed live GPU prices, VRAM cards & SVG badges
+
+Add auto-updating cloud GPU rates to any GitHub README, Hugging Face model card, or ML engineering blog (no API key):
+
+[![H100 SXM live cloud price](https://fastgpu.co/badge/gpu/h100-sxm.svg)](https://fastgpu.co/gpus/h100-sxm?utm_source=github&utm_medium=readme&utm_campaign=cloud-gpu-prices)
+[![H200 live cloud price](https://fastgpu.co/badge/gpu/h200.svg)](https://fastgpu.co/gpus/h200?utm_source=github&utm_medium=readme&utm_campaign=cloud-gpu-prices)
+[![B200 live cloud price](https://fastgpu.co/badge/gpu/b200.svg)](https://fastgpu.co/gpus/b200?utm_source=github&utm_medium=readme&utm_campaign=cloud-gpu-prices)
+[![A100 80GB live cloud price](https://fastgpu.co/badge/gpu/a100-80gb.svg)](https://fastgpu.co/gpus/a100-80gb?utm_source=github&utm_medium=readme&utm_campaign=cloud-gpu-prices)
+[![RTX 5090 live cloud price](https://fastgpu.co/badge/gpu/rtx-5090.svg)](https://fastgpu.co/gpus/rtx-5090?utm_source=github&utm_medium=readme&utm_campaign=cloud-gpu-prices)
+
+- **Interactive iframe builder & Markdown badges:** [fastgpu.co/embed](https://fastgpu.co/embed?utm_source=github&utm_medium=readme&utm_campaign=cloud-gpu-prices) (supports live GPU price tables via `/embed/prices`, model VRAM cost cards via `/embed/vram?model=Qwen/Qwen4-35B-A3B`, and hourly SVG badges via `/badge/gpu/<slug>.svg` and `/badge/model/<org>/<name>.svg`)
+- **Automated GitHub README updater:** drop [`embed-kit/update-gpu-costs.yml`](embed-kit/update-gpu-costs.yml) into `.github/workflows/` (powered by [`embed-kit/update_readme_gpu_costs.py`](embed-kit/update_readme_gpu_costs.py)) to refresh your README GPU cost table daily
+- **Free Q1 2027 price-drop & availability alerts:** [fastgpu.co/alerts](https://fastgpu.co/alerts?utm_source=github&utm_medium=readme&utm_campaign=cloud-gpu-prices) (email alerts when H100, H200, B200, B300, A100 80GB, or RTX 5090 drop 5% to 20% or come back in stock)
+
 ## In your assistant or editor
 
 FastGPU runs a remote MCP server at `https://fastgpu.co/api/mcp`, with no key and nothing to install:
