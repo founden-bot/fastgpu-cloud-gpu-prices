@@ -1,72 +1,74 @@
-gpu,slug,arch,vram_gb,cheapest_usd_hr,cheapest_provider,offer_count,min_gpu_count,url
-"RTX A2000 6GB",rtx-a2000-6gb,Ampere,6,0.037,Clore.ai,2,1,https://fastgpu.co/gpus/rtx-a2000-6gb
-"RTX 3060 12GB",rtx-3060-12gb,Ampere,12,0.04,Clore.ai,7,1,https://fastgpu.co/gpus/rtx-3060-12gb
-"RTX 3060 Ti",rtx-3060-ti,Ampere,8,0.042,Clore.ai,3,1,https://fastgpu.co/gpus/rtx-3060-ti
-"RTX 5060",rtx-5060,Blackwell,8,0.053,Clore.ai,7,1,https://fastgpu.co/gpus/rtx-5060
-"RTX 3070",rtx-3070,Ampere,8,0.055,Clore.ai,6,1,https://fastgpu.co/gpus/rtx-3070
-"V100",v100,Volta,16,0.057,Clore.ai,20,1,https://fastgpu.co/gpus/v100
-"RTX PRO 2000",rtx-pro-2000,Blackwell,16,0.058,Clore.ai,4,3,https://fastgpu.co/gpus/rtx-pro-2000
-"RTX A4000",rtx-a4000,Ampere,16,0.068,Clore.ai,15,1,https://fastgpu.co/gpus/rtx-a4000
-"RTX 5060 Ti 16GB",rtx-5060-ti-16gb,Blackwell,16,0.074,Clore.ai,9,1,https://fastgpu.co/gpus/rtx-5060-ti-16gb
-"RTX 3080",rtx-3080,Ampere,10,0.079,Clore.ai,10,1,https://fastgpu.co/gpus/rtx-3080
-"RTX 5060 Ti 8GB",rtx-5060-ti-8gb,Blackwell,8,0.079,Clore.ai,6,1,https://fastgpu.co/gpus/rtx-5060-ti-8gb
-"RTX 3060 8GB",rtx-3060-8gb,Ampere,8,0.08,Clore.ai,1,1,https://fastgpu.co/gpus/rtx-3060-8gb
-"RTX 3070 Ti",rtx-3070-ti,Ampere,8,0.08,Lium,4,1,https://fastgpu.co/gpus/rtx-3070-ti
-"RTX 4070",rtx-4070,Ada Lovelace,12,0.085,Clore.ai,7,1,https://fastgpu.co/gpus/rtx-4070
-"P100",p100,Pascal,16,0.096,Vast.ai,2,1,https://fastgpu.co/gpus/p100
-"RTX 4060 Ti 8GB",rtx-4060-ti-8gb,Ada Lovelace,8,0.1,OctaSpace,2,1,https://fastgpu.co/gpus/rtx-4060-ti-8gb
-"RTX 4060 Ti 16GB",rtx-4060-ti-16gb,Ada Lovelace,16,0.105,Clore.ai,7,1,https://fastgpu.co/gpus/rtx-4060-ti-16gb
-"RTX 3080 Ti",rtx-3080-ti,Ampere,12,0.105,Clore.ai,5,1,https://fastgpu.co/gpus/rtx-3080-ti
-"RTX 4070 Ti",rtx-4070-ti,Ada Lovelace,12,0.105,Clore.ai,5,1,https://fastgpu.co/gpus/rtx-4070-ti
-"RTX 5070",rtx-5070,Blackwell,12,0.105,Clore.ai,9,1,https://fastgpu.co/gpus/rtx-5070
-"P40",p40,Pascal,24,0.106,Clore.ai,2,1,https://fastgpu.co/gpus/p40
-"RTX 3090",rtx-3090,Ampere,24,0.109,Clore.ai,20,1,https://fastgpu.co/gpus/rtx-3090
-"RTX 2080 Ti",rtx-2080-ti,Turing,11,0.109,Clore.ai,4,1,https://fastgpu.co/gpus/rtx-2080-ti
-"A16",a16,Ampere,16,0.135,Vast.ai,2,1,https://fastgpu.co/gpus/a16
-"T4",t4,Turing,16,0.136,Vast.ai,12,1,https://fastgpu.co/gpus/t4
-"RTX 4070 Ti Super",rtx-4070-ti-super,Ada Lovelace,16,0.14,OctaSpace,9,1,https://fastgpu.co/gpus/rtx-4070-ti-super
-"RTX 4080",rtx-4080,Ada Lovelace,16,0.14,Clore.ai,11,1,https://fastgpu.co/gpus/rtx-4080
-"RTX 3090 Ti",rtx-3090-ti,Ampere,24,0.149,OctaSpace,9,1,https://fastgpu.co/gpus/rtx-3090-ti
-"RTX A2000 12GB",rtx-a2000-12gb,Ampere,12,0.15,Lium,2,1,https://fastgpu.co/gpus/rtx-a2000-12gb
-"A5000",a5000,Ampere,24,0.153,Clore.ai,13,1,https://fastgpu.co/gpus/a5000
-"RTX 5070 Ti",rtx-5070-ti,Blackwell,16,0.153,Clore.ai,9,1,https://fastgpu.co/gpus/rtx-5070-ti
-"RTX 5080",rtx-5080,Blackwell,16,0.17,OctaSpace,9,1,https://fastgpu.co/gpus/rtx-5080
-"RTX 4070 Super",rtx-4070-super,Ada Lovelace,12,0.175,Clore.ai,2,1,https://fastgpu.co/gpus/rtx-4070-super
-"RTX PRO 4000",rtx-pro-4000,Blackwell,24,0.19,Clore.ai,9,1,https://fastgpu.co/gpus/rtx-pro-4000
-"RTX A4500",rtx-a4500,Ampere,20,0.19,RunPod,4,1,https://fastgpu.co/gpus/rtx-a4500
-"RTX 4090",rtx-4090,Ada Lovelace,24,0.19,Packet.ai,30,1,https://fastgpu.co/gpus/rtx-4090
-"RTX 4000 Ada",rtx-4000-ada,Ada Lovelace,20,0.2,RunPod,7,1,https://fastgpu.co/gpus/rtx-4000-ada
-"L4",l4,Ada Lovelace,24,0.215,Vast.ai,20,1,https://fastgpu.co/gpus/l4
-"RTX 2000 Ada",rtx-2000-ada,Ada Lovelace,16,0.24,RunPod,3,1,https://fastgpu.co/gpus/rtx-2000-ada
-"A10",a10,Ampere,24,0.243,Vast.ai,14,1,https://fastgpu.co/gpus/a10
-"RTX 5090",rtx-5090,Blackwell,32,0.289,Clore.ai,28,1,https://fastgpu.co/gpus/rtx-5090
-"DGX Spark",dgx-spark,Grace Blackwell,128,0.3,Lium,6,1,https://fastgpu.co/gpus/dgx-spark
-"A6000",a6000,Ampere,48,0.33,RunPod,22,1,https://fastgpu.co/gpus/a6000
-"A100 80GB",a100-80gb,Ampere,80,0.35,Clore.ai,43,1,https://fastgpu.co/gpus/a100-80gb
-"L40S",l40s,Ada Lovelace,48,0.35,Clore.ai,34,1,https://fastgpu.co/gpus/l40s
-"RTX 5000 Ada",rtx-5000-ada,Ada Lovelace,32,0.35,Vast.ai,3,1,https://fastgpu.co/gpus/rtx-5000-ada
-"A30",a30,Ampere,24,0.36,Massed Compute,2,1,https://fastgpu.co/gpus/a30
-"A100 40GB",a100-40gb,Ampere,40,0.41,Vast.ai,19,1,https://fastgpu.co/gpus/a100-40gb
-"P4",p4,Pascal,8,0.446,Cherry Servers,2,1,https://fastgpu.co/gpus/p4
-"RTX PRO 4500",rtx-pro-4500,Blackwell,32,0.45,Lium,10,1,https://fastgpu.co/gpus/rtx-pro-4500
-"A40",a40,Ampere,48,0.482,Vast.ai,10,1,https://fastgpu.co/gpus/a40
-"A2",a2,Ampere,16,0.509,Cherry Servers,3,1,https://fastgpu.co/gpus/a2
-"RTX 6000 Ada",rtx-6000-ada,Ada Lovelace,48,0.529,Vast.ai,15,1,https://fastgpu.co/gpus/rtx-6000-ada
-"L40",l40,Ada Lovelace,48,0.69,RunPod,10,1,https://fastgpu.co/gpus/l40
-"RTX PRO 6000",rtx-pro-6000,Blackwell,96,0.73,Hostinger,49,1,https://fastgpu.co/gpus/rtx-pro-6000
-"Quadro RTX 6000",quadro-rtx-6000,Turing,24,0.759,Fluence,3,1,https://fastgpu.co/gpus/quadro-rtx-6000
-"RTX PRO 5000",rtx-pro-5000,Blackwell,48,0.8,Lium,7,1,https://fastgpu.co/gpus/rtx-pro-5000
-"V100S",v100s,Volta,32,0.88,OVHcloud,1,1,https://fastgpu.co/gpus/v100s
-"H100 NVL",h100-nvl,Hopper,94,0.919,Clore.ai,11,2,https://fastgpu.co/gpus/h100-nvl
-"H100 SXM",h100-sxm,Hopper,80,1.99,Voltage Park,50,8,https://fastgpu.co/gpus/h100-sxm
-"H100 PCIe",h100-pcie,Hopper,80,1.99,RunPod,14,1,https://fastgpu.co/gpus/h100-pcie
-"MI300X",mi300x,CDNA3,192,2.39,RunPod,11,1,https://fastgpu.co/gpus/mi300x
-"GH200",gh200,Grace Hopper,96,2.59,Lambda,3,1,https://fastgpu.co/gpus/gh200
-"H200",h200,Hopper,141,2.75,Packet.ai,46,1,https://fastgpu.co/gpus/h200
-"MI325X",mi325x,CDNA3,256,3.8,Paperspace,4,1,https://fastgpu.co/gpus/mi325x
-"B200",b200,Blackwell,180,4.89,DeepInfra,37,1,https://fastgpu.co/gpus/b200
-"MI350X",mi350x,CDNA4,288,5.49,RunPod,5,1,https://fastgpu.co/gpus/mi350x
-"B300",b300,Blackwell Ultra,270,5.89,DeepInfra,36,1,https://fastgpu.co/gpus/b300
-"MI355X",mi355x,CDNA4,288,6.2,Daytona,7,1,https://fastgpu.co/gpus/mi355x
-"GB200",gb200,Blackwell,186,8,GMI Cloud,5,1,https://fastgpu.co/gpus/gb200
-"GB300",gb300,Blackwell Ultra,279,15.79,Together AI,7,1,https://fastgpu.co/gpus/gb300
+gpu,slug,arch,vram_gb,cheapest_usd_hr,cheapest_provider,min_gpu_count,provider_count,offer_count,url
+RTX A2000 12GB,rtx-a2000-12gb,Ampere,12,0.025,OctaSpace,4,1,1,https://fastgpu.co/gpus/rtx-a2000-12gb
+RTX A2000 6GB,rtx-a2000-6gb,Ampere,6,0.037,Clore.ai,1,4,4,https://fastgpu.co/gpus/rtx-a2000-6gb
+RTX 3060 12GB,rtx-3060-12gb,Ampere,12,0.04,Clore.ai,1,8,10,https://fastgpu.co/gpus/rtx-3060-12gb
+RTX 3060 Ti,rtx-3060-ti,Ampere,8,0.042,Clore.ai,1,3,3,https://fastgpu.co/gpus/rtx-3060-ti
+RTX 3070,rtx-3070,Ampere,8,0.047,Clore.ai,1,7,7,https://fastgpu.co/gpus/rtx-3070
+V100,v100,Volta,16,0.061,Clore.ai,1,16,21,https://fastgpu.co/gpus/v100
+RTX 3070 Ti,rtx-3070-ti,Ampere,8,0.066,Clore.ai,1,4,4,https://fastgpu.co/gpus/rtx-3070-ti
+RTX 5060,rtx-5060,Blackwell,8,0.066,Clore.ai,1,4,5,https://fastgpu.co/gpus/rtx-5060
+RTX 5060 Ti 8GB,rtx-5060-ti-8gb,Blackwell,8,0.07,Clore.ai,1,5,6,https://fastgpu.co/gpus/rtx-5060-ti-8gb
+RTX A4000,rtx-a4000,Ampere,16,0.071,Clore.ai,8,13,15,https://fastgpu.co/gpus/rtx-a4000
+RTX 5060 Ti 16GB,rtx-5060-ti-16gb,Blackwell,16,0.074,Clore.ai,1,8,9,https://fastgpu.co/gpus/rtx-5060-ti-16gb
+RTX 3080,rtx-3080,Ampere,10,0.079,OctaSpace,1,7,8,https://fastgpu.co/gpus/rtx-3080
+RTX 3060 8GB,rtx-3060-8gb,Ampere,8,0.08,Clore.ai,1,1,1,https://fastgpu.co/gpus/rtx-3060-8gb
+RTX 5070,rtx-5070,Blackwell,12,0.083,OctaSpace,1,7,8,https://fastgpu.co/gpus/rtx-5070
+RTX 4060,rtx-4060,Ada Lovelace,8,0.084,Vast.ai,1,3,3,https://fastgpu.co/gpus/rtx-4060
+P100,p100,Pascal,16,0.086,Vast.ai,1,2,2,https://fastgpu.co/gpus/p100
+RTX 4070,rtx-4070,Ada Lovelace,12,0.087,Clore.ai,1,8,9,https://fastgpu.co/gpus/rtx-4070
+RTX 3080 Ti,rtx-3080-ti,Ampere,12,0.088,Clore.ai,1,7,8,https://fastgpu.co/gpus/rtx-3080-ti
+RTX 3090,rtx-3090,Ampere,24,0.088,Clore.ai,1,15,22,https://fastgpu.co/gpus/rtx-3090
+RTX 4000 Ada,rtx-4000-ada,Ada Lovelace,20,0.088,Clore.ai,1,5,6,https://fastgpu.co/gpus/rtx-4000-ada
+RTX 4070 Super,rtx-4070-super,Ada Lovelace,12,0.103,Vast.ai,1,3,3,https://fastgpu.co/gpus/rtx-4070-super
+RTX 4060 Ti 16GB,rtx-4060-ti-16gb,Ada Lovelace,16,0.105,Clore.ai,1,7,8,https://fastgpu.co/gpus/rtx-4060-ti-16gb
+P40,p40,Pascal,24,0.106,Clore.ai,1,2,2,https://fastgpu.co/gpus/p40
+RTX 2080 Ti,rtx-2080-ti,Turing,11,0.109,Clore.ai,1,5,5,https://fastgpu.co/gpus/rtx-2080-ti
+Quadro RTX 8000,quadro-rtx-8000,Turing,48,0.112,Clore.ai,1,2,2,https://fastgpu.co/gpus/quadro-rtx-8000
+RTX 4070 Ti Super,rtx-4070-ti-super,Ada Lovelace,16,0.117,Clore.ai,1,7,8,https://fastgpu.co/gpus/rtx-4070-ti-super
+RTX 3090 Ti,rtx-3090-ti,Ampere,24,0.129,OctaSpace,1,7,8,https://fastgpu.co/gpus/rtx-3090-ti
+RTX A4500,rtx-a4500,Ampere,20,0.131,Clore.ai,1,4,5,https://fastgpu.co/gpus/rtx-a4500
+A16,a16,Ampere,16,0.135,Vast.ai,1,2,2,https://fastgpu.co/gpus/a16
+RTX 4070 Ti,rtx-4070-ti,Ada Lovelace,12,0.136,Clore.ai,1,6,7,https://fastgpu.co/gpus/rtx-4070-ti
+RTX 4080,rtx-4080,Ada Lovelace,16,0.145,OctaSpace,2,8,9,https://fastgpu.co/gpus/rtx-4080
+RTX 5070 Ti,rtx-5070-ti,Blackwell,16,0.149,Vast.ai,1,7,9,https://fastgpu.co/gpus/rtx-5070-ti
+A5000,a5000,Ampere,24,0.158,Clore.ai,1,9,10,https://fastgpu.co/gpus/a5000
+RTX 4090,rtx-4090,Ada Lovelace,24,0.17,Packet.ai,1,23,32,https://fastgpu.co/gpus/rtx-4090
+RTX PRO 2000,rtx-pro-2000,Blackwell,16,0.17,Lium,1,3,3,https://fastgpu.co/gpus/rtx-pro-2000
+RTX PRO 4000,rtx-pro-4000,Blackwell,24,0.175,Clore.ai,1,7,7,https://fastgpu.co/gpus/rtx-pro-4000
+RTX 5080,rtx-5080,Blackwell,16,0.182,Clore.ai,1,8,11,https://fastgpu.co/gpus/rtx-5080
+T4,t4,Turing,16,0.2,Theta EdgeCloud,1,10,13,https://fastgpu.co/gpus/t4
+L4,l4,Ada Lovelace,24,0.215,Vast.ai,1,14,19,https://fastgpu.co/gpus/l4
+A10,a10,Ampere,24,0.229,Vast.ai,1,12,14,https://fastgpu.co/gpus/a10
+RTX 2000 Ada,rtx-2000-ada,Ada Lovelace,16,0.24,RunPod,1,1,1,https://fastgpu.co/gpus/rtx-2000-ada
+RTX 5090,rtx-5090,Blackwell,32,0.27,Packet.ai,1,20,29,https://fastgpu.co/gpus/rtx-5090
+DGX Spark,dgx-spark,Grace Blackwell,128,0.3,Lium,1,6,8,https://fastgpu.co/gpus/dgx-spark
+A100 80GB,a100-80gb,Ampere,80,0.35,Clore.ai,1,33,45,https://fastgpu.co/gpus/a100-80gb
+A6000,a6000,Ampere,48,0.35,Thunder Compute,1,19,25,https://fastgpu.co/gpus/a6000
+A30,a30,Ampere,24,0.36,Massed Compute,1,2,2,https://fastgpu.co/gpus/a30
+RTX 5000 Ada,rtx-5000-ada,Ada Lovelace,32,0.364,Vast.ai,1,2,2,https://fastgpu.co/gpus/rtx-5000-ada
+A100 40GB,a100-40gb,Ampere,40,0.369,Vast.ai,1,17,24,https://fastgpu.co/gpus/a100-40gb
+RTX 4090 D,rtx-4090-d,Ada Lovelace,24,0.39,Lium,1,2,2,https://fastgpu.co/gpus/rtx-4090-d
+P4,p4,Pascal,8,0.446,Cherry Servers,1,2,2,https://fastgpu.co/gpus/p4
+RTX PRO 4500,rtx-pro-4500,Blackwell,32,0.46,Lium,1,7,9,https://fastgpu.co/gpus/rtx-pro-4500
+L40,l40,Ada Lovelace,48,0.47,Vast.ai,1,9,12,https://fastgpu.co/gpus/l40
+A40,a40,Ampere,48,0.498,Vast.ai,1,9,10,https://fastgpu.co/gpus/a40
+A2,a2,Ampere,16,0.509,Cherry Servers,1,2,3,https://fastgpu.co/gpus/a2
+RTX PRO 5000,rtx-pro-5000,Blackwell,48,0.525,Clore.ai,1,5,7,https://fastgpu.co/gpus/rtx-pro-5000
+RTX 6000 Ada,rtx-6000-ada,Ada Lovelace,48,0.566,Vast.ai,1,11,15,https://fastgpu.co/gpus/rtx-6000-ada
+L40S,l40s,Ada Lovelace,48,0.575,Vast.ai,1,27,36,https://fastgpu.co/gpus/l40s
+RTX PRO 6000,rtx-pro-6000,Blackwell,96,0.73,Hostinger,1,40,55,https://fastgpu.co/gpus/rtx-pro-6000
+V100S,v100s,Volta,32,0.88,OVHcloud,1,1,1,https://fastgpu.co/gpus/v100s
+H100 NVL,h100-nvl,Hopper,94,1.313,Clore.ai,2,7,9,https://fastgpu.co/gpus/h100-nvl
+H100 SXM,h100-sxm,Hopper,80,1.48,OctaSpace,1,39,51,https://fastgpu.co/gpus/h100-sxm
+Quadro RTX 6000,quadro-rtx-6000,Turing,24,1.5,Akamai Cloud,1,1,1,https://fastgpu.co/gpus/quadro-rtx-6000
+H100 PCIe,h100-pcie,Hopper,80,2.277,Vast.ai,1,11,16,https://fastgpu.co/gpus/h100-pcie
+GH200,gh200,Grace Hopper,96,2.59,Lambda,1,4,4,https://fastgpu.co/gpus/gh200
+MI300X,mi300x,CDNA3,192,2.59,Paperspace,1,9,11,https://fastgpu.co/gpus/mi300x
+H200,h200,Hopper,141,2.75,Packet.ai,1,35,47,https://fastgpu.co/gpus/h200
+MI325X,mi325x,CDNA3,256,3.8,Paperspace,1,3,4,https://fastgpu.co/gpus/mi325x
+B200,b200,Blackwell,180,3.99,Packet.ai,1,28,39,https://fastgpu.co/gpus/b200
+MI350X,mi350x,CDNA4,288,4,CloudRift,1,5,7,https://fastgpu.co/gpus/mi350x
+B300,b300,Blackwell Ultra,270,5.89,DeepInfra,1,25,37,https://fastgpu.co/gpus/b300
+MI355X,mi355x,CDNA4,288,6.2,Daytona,1,6,7,https://fastgpu.co/gpus/mi355x
+GB200,gb200,Blackwell,186,8,GMI Cloud,1,4,5,https://fastgpu.co/gpus/gb200
+GB300,gb300,Blackwell Ultra,279,15.79,Together AI,1,6,7,https://fastgpu.co/gpus/gb300

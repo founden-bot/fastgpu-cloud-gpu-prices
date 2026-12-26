@@ -1,15 +1,17 @@
-# Cloud GPU Pricing Benchmark (Q1 2027 Preview - Dec 19, 2026 Snapshot)
+# GPU prices on 19 December 2026
 
-Live snapshot of cloud GPU rental pricing across **76 GPU models** and 45+ tracked clouds, pulled from the open CC BY 4.0 [FastGPU Cloud GPU Prices dataset](https://huggingface.co/datasets/fastgpu/cloud-gpu-prices) (archived on Zenodo under DOI `10.5281/zenodo.24989503`) as of **2026-12-19 09:27 UTC**.
+**Kept for the record. Today's prices are in the [README](README.md#cloud-gpu-prices-refreshed-four-times-a-day), refreshed four times a day.**
+
+Cloud GPU rental prices across **76 GPU models** and 45+ tracked clouds, pulled from the open CC BY 4.0 [FastGPU Cloud GPU Prices dataset](https://huggingface.co/datasets/fastgpu/cloud-gpu-prices) (archived on Zenodo under DOI `10.5281/zenodo.24989503`) as of **2026-12-19 09:27 UTC**.
 
 - Live comparison & filters: **[fastgpu.co/gpu-pricing](https://fastgpu.co/gpu-pricing?utm_source=github&utm_medium=benchmarks&utm_campaign=q1-2027)**
 - Interactive LLM VRAM & monthly cost calculator: **[fastgpu.co/calculator](https://fastgpu.co/calculator?utm_source=github&utm_medium=benchmarks&utm_campaign=q1-2027)**
 - Fine-tuning cost estimator (QLoRA / LoRA / Full SFT): **[fastgpu.co/fine-tuning-cost-calculator](https://fastgpu.co/fine-tuning-cost-calculator?utm_source=github&utm_medium=benchmarks&utm_campaign=q1-2027)**
 - Zero-auth Remote MCP Server (Claude Desktop, Claude Code, Cursor): `https://fastgpu.co/api/mcp`
 
-## Live Flagship GPU Rental Floors (Dec 19, 2026)
+## Lowest price per GPU on 19 December 2026
 
-| GPU Model | VRAM | Live Floor / hr | Floor Provider | 1x Monthly (730h) | 8x Node / hr | Live Offers |
+| GPU Model | VRAM | Lowest price / hr | Floor Provider | 1x Monthly (730h) | 8x Node / hr | Live Offers |
 |---|---|---|---|---|---|---|
 | [NVIDIA H100 SXM](https://fastgpu.co/gpus/h100-sxm?utm_source=github&utm_medium=benchmarks&utm_campaign=q1-2027) | 80 GB | $1.99/hr | Voltage Park | $1,453/mo | $15.92/hr | 50 |
 | [NVIDIA H100 PCIe](https://fastgpu.co/gpus/h100-pcie?utm_source=github&utm_medium=benchmarks&utm_campaign=q1-2027) | 80 GB | $1.99/hr | RunPod | $1,453/mo | $15.92/hr | 14 |
