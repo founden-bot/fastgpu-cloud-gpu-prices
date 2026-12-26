@@ -71,14 +71,16 @@ git log -p --since="2 weeks ago" -- gpu-prices-cheapest.csv
 
 Speeds we timed ourselves, the raw runs included:
 
+- [LLM serving speed (vLLM)](benchmarks/2026-12-26-llm-serving-gpu-benchmarks.csv): 95 timed runs on 5 GPUs (H100 SXM, RTX PRO 6000, A100 80GB, RTX 5090, RTX 4090) for 1 to 256 concurrent users ([Zenodo DOI 10.5281/zenodo.25646179](https://doi.org/10.5281/zenodo.25646179)). [Live $/1M tokens today](https://fastgpu.co/llm-tokens-per-second?utm_source=github&utm_medium=readme&utm_campaign=cloud-gpu-prices) · [Hugging Face dataset](https://huggingface.co/datasets/fastgpu/llm-serving-gpu-benchmarks)
 - [Fine-tuning speed](benchmarks/2026-12-25-llm-finetune-gpu-benchmarks.csv): tokens per second for LoRA, QLoRA and full fine-tunes on 8 GPUs. [What a run costs today](https://fastgpu.co/fine-tuning-cost-calculator?utm_source=github&utm_medium=readme&utm_campaign=cloud-gpu-prices)
 - [Images and video in ComfyUI](benchmarks/2026-12-24-comfyui-video-image-benchmarks.csv): seconds per image and per clip on 9 GPUs. [What a clip costs today](https://fastgpu.co/ai-video-cost?utm_source=github&utm_medium=readme&utm_campaign=cloud-gpu-prices)
 - [LoRA training for image models](benchmarks/2026-12-24-lora-training-benchmarks.csv) on 6 GPUs. [What a LoRA costs today](https://fastgpu.co/lora-training-cost?utm_source=github&utm_medium=readme&utm_campaign=cloud-gpu-prices)
 
 ## Notebooks
 
-All four run in Colab without a GPU and read live prices.
+All five run in Colab without a GPU and read live prices.
 
+- [Measured vLLM tokens/sec and $/1M tokens](https://colab.research.google.com/github/founden-bot/fastgpu-cloud-gpu-prices/blob/main/notebooks/q1_2027_llm_serving_speeds_benchmark.ipynb): 95 hardware-timed runs across 5 GPUs with live hourly rates and KV-cache cliff analysis
 - [One GPU within a budget](https://colab.research.google.com/github/founden-bot/fastgpu-cloud-gpu-prices/blob/main/notebooks/single_gpu_budget.ipynb): your hours and budget against today's offers, and against the minimum bill for a whole node
 - [Models against GPUs](https://colab.research.google.com/github/founden-bot/fastgpu-cloud-gpu-prices/blob/main/notebooks/q1_2027_model_gpu_matrix.ipynb): what 15 open models cost to run on five GPUs
 - [Prices and memory needs](https://colab.research.google.com/github/founden-bot/fastgpu-cloud-gpu-prices/blob/main/notebooks/q1_2027_cloud_gpu_cost_benchmark.ipynb) of H100, H200, B200 and RTX 5090
