@@ -22,6 +22,8 @@ What it costs to rent a GPU by the hour, across the clouds and marketplaces that
 | [MI300X](https://fastgpu.co/gpus/mi300x?utm_source=github&utm_medium=readme&utm_campaign=cloud-gpu-prices) | 192 GB | [$2.59/hr](https://fastgpu.co/gpus/mi300x?utm_source=github&utm_medium=readme&utm_campaign=cloud-gpu-prices) | Paperspace | [9](https://fastgpu.co/gpus/mi300x?utm_source=github&utm_medium=readme&utm_campaign=cloud-gpu-prices) |
 <!-- /live:prices -->
 
+**Start with your app installed:** ComfyUI, vLLM, Open WebUI, InvokeAI, AI Toolkit and Blender, [each on a rented GPU at today's price](https://fastgpu.co/one-click-gpu-setups?utm_source=github&utm_medium=readme&utm_campaign=gpu-prices).
+
 Some of the links are from our partners. We might earn a commission if you click one.
 
 A [GitHub Action](.github/workflows/refresh.yml) rewrites this table and the CSV files from FastGPU's open API at 01:23, 07:23, 13:23 and 19:23 UTC. The live pages behind the links refresh every few minutes. If the API has nothing fresh, the job changes nothing, so the time above is always the time of the prices.
