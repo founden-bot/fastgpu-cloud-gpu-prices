@@ -1,0 +1,30 @@
+name: Check the GPU budget example
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Validate workloads and generate an example with a high test cap
+        run: |
+          node --test workload-budget/scripts/test.mjs
+          node workload-budget/cli.mjs --example | jq '.cap = 1000000' > gpu-budget.json
+      - name: Check the example against current stock
+        id: gpu
+        uses: ./workload-budget
+        with:
+          plan: gpu-budget.json
+      - name: Check totals and show how to try another schedule
+        env:
+          COST: ${{ steps.gpu.outputs.total_cents }}
+          LEFT: ${{ steps.gpu.outputs.headroom_cents }}
+        run: |
+          test "$COST" -gt 0
+          test "$((COST + LEFT))" -eq 100000000
+          echo "[Reprice the example and download a different plan](https://fastgpu-gpu-workload-budget.static.hf.space/#from=github&compare=$COST)" >> "$GITHUB_STEP_SUMMARY"

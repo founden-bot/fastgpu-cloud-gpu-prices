@@ -1,0 +1,21 @@
+name: FastGPU workload budget
+description: Check the estimated cost of a Q1 2027 GPU schedule against a USD limit before a job.
+inputs:
+  plan:
+    description: Relative path to the downloaded JSON plan in the checked-out project. A positive cap is required.
+    required: true
+outputs:
+  total_cents:
+    description: Estimated total in US cents if all workloads have current quotes.
+    value: ${{ steps.budget.outputs.total_cents }}
+  headroom_cents:
+    description: Budget less estimated total in US cents.
+    value: ${{ steps.budget.outputs.headroom_cents }}
+runs:
+  using: composite
+  steps:
+    - id: budget
+      shell: bash
+      env:
+        PLAN_FILE: ${{ inputs.plan }}
+      run: node "$GITHUB_ACTION_PATH/check.mjs"

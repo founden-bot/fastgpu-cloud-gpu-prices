@@ -87,3 +87,34 @@ test("a snapshot is a reference amount, never an input to live quotes",()=>{
   assert.equal(saved.previous,9000);
   assert.equal(price(saved.plan,data()).best.total-saved.previous,420);
 });
+test("monthly server bills every month and attached disk even while idle",()=>{
+  const d=data(),row=d.serve.configurations[0];
+  row.flat_monthly_server={...offer("unihost",1),term_label:"Monthly",gpu_count:1,server_monthly_usd:10,monthly_usd:10};
+  const v=price({...p,costs:{unihost:{disk:0.01}}},d);
+  const monthly=v.best.selected[1];
+  assert.equal(monthly.mode,"monthly");
+  assert.equal(monthly.months,3);
+  assert.equal(monthly.compute,3000);
+  assert.equal(monthly.disk,2160);
+  assert.ok(monthly.rent.includes("rate=month"));
+  assert.equal(price({...p,monthly:"no"},d).best.total,9420);
+  assert.equal(restore("#v=1&hours=2").plan.monthly,"no");
+  for(const field of [{term_label:"12-month term"},{gpu_count:2},{monthly_usd:20},{availability:"unknown"}]) {
+    const current=data();
+    current.serve.configurations[0].flat_monthly_server={...row.flat_monthly_server,...field};
+    assert.equal(price(p,current).best.total,9420);
+  }
+});
+test("funding and alert links are for the actual chosen provider and GPU",()=>{
+  const r=price(p,data(),{from:"claude"});
+  for(const q of r.best.selected) {
+    const guide=new URL(q.guide), alert=new URL(q.alert);
+    assert.equal(guide.pathname,"/providers/"+q.provider);
+    assert.equal(guide.hash,"#start");
+    assert.equal(guide.searchParams.get("utm_source"),"claude");
+    assert.equal(alert.pathname,"/gpus/"+q.slug);
+    assert.equal(alert.hash,"#price-alert");
+    assert.equal(alert.searchParams.get("utm_content"),"alert-"+q.kind);
+  }
+  assert.throws(()=>inputs({...p,cap:.001}));
+});
