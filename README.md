@@ -84,7 +84,9 @@ Speeds we timed ourselves, the raw runs included:
 
 ## Notebooks
 
-All five run in Colab without a GPU and read live prices.
+These run in Colab without a GPU and read live prices.
+
+- [Rent a GPU or keep paying per token?](https://colab.research.google.com/github/founden-bot/llm-serving-gpu-benchmarks/blob/main/notebooks/vllm_rent_or_api.ipynb) Enter daily traffic, API rates and idle hours. Check what fits on one card and price recurring fine-tunes.
 
 - [Measured vLLM tokens/sec and $/1M tokens](https://colab.research.google.com/github/founden-bot/fastgpu-cloud-gpu-prices/blob/main/notebooks/q1_2027_llm_serving_speeds_benchmark.ipynb): 95 hardware-timed runs across 5 GPUs with live hourly rates and KV-cache cliff analysis
 - [One GPU within a budget](https://colab.research.google.com/github/founden-bot/fastgpu-cloud-gpu-prices/blob/main/notebooks/single_gpu_budget.ipynb): your hours and budget against today's offers, and against the minimum bill for a whole node
