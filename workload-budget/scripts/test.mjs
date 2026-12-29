@@ -96,7 +96,8 @@ test("monthly server bills every month and attached disk even while idle",()=>{
   assert.equal(monthly.months,3);
   assert.equal(monthly.compute,3000);
   assert.equal(monthly.disk,2160);
-  assert.ok(monthly.rent.includes("rate=month"));
+  assert.ok(monthly.rent.includes("review-serve-unihost-1-monthly"));
+  assert.ok(price(p,d,{onSpace:true,from:"hf"}).best.selected[1].rent.includes("rate=month"));
   assert.equal(price({...p,monthly:"no"},d).best.total,9420);
   assert.equal(restore("#v=1&hours=2").plan.monthly,"no");
   for(const field of [{term_label:"12-month term"},{gpu_count:2},{monthly_usd:20},{availability:"unknown"}]) {
@@ -117,4 +118,16 @@ test("funding and alert links are for the actual chosen provider and GPU",()=>{
     assert.equal(alert.searchParams.get("utm_content"),"alert-"+q.kind);
   }
   assert.throws(()=>inputs({...p,cap:.001}));
+});
+test("an assistant opens the correct live offers without a tracked redirect",()=>{
+  for(const from of ["claude","github","gemini","cursor"]) {
+    for(const job of price(p,data(),{from}).jobs) for(const row of job.rows) {
+      const review=new URL(row.rent);
+      assert.equal(review.pathname,"/providers/"+row.provider+"/"+row.slug);
+      assert.equal(review.hash,"#offers");
+      assert.equal(review.searchParams.get("utm_content"),["review",job.kind,row.provider,row.count,row.mode].join("-"));
+      assert.equal(review.searchParams.get("utm_source"),from);
+      assert.equal(review.searchParams.get("utm_medium"),"workload-budget");
+    }
+  }
 });
