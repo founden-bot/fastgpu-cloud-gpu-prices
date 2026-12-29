@@ -6,6 +6,10 @@ What it costs to rent a GPU by the hour, across the clouds and marketplaces that
 **Budget a quarter of fine-tuning, serving and batch inference.** [Compare live rentals](https://fastgpu-gpu-workload-budget.static.hf.space/#from=github) for one dense model. Include startup time, spot interruptions, disk and transfer charges. Reopen the link before renting to see how the total changed. [Run the same check in your terminal](workload-budget/) or enforce a limit before a job.
 <!-- /workload-budget -->
 
+<!-- q1-api-vs-gpu -->
+**Q1 2027 GPU rental vs. LLM API break-even:** Compare 24/7 hourly and [flat monthly bare-metal GPU servers](https://fastgpu.co/bare-metal-gpu?utm_source=github&utm_medium=readme&utm_campaign=cloud-gpu-prices) against per-token API rates in the [interactive GPU vs. API break-even calculator](https://huggingface.co/spaces/fastgpu/llm-inference-cost-calculator), or check [Vultr $300 starter credit](https://fastgpu.co/free-gpu-credits/vultr?utm_source=github&utm_medium=readme&utm_campaign=cloud-gpu-prices) and [Database Mart 10% lifetime off (FASTGPU10)](https://fastgpu.co/free-gpu-credits/databasemart?utm_source=github&utm_medium=readme&utm_campaign=cloud-gpu-prices).
+<!-- /q1-api-vs-gpu -->
+
 <!-- live:prices -->
 **Prices of 28 December 2026, 23:11 UTC** (907 offers, 75 GPU models, 68 clouds). Every price links to the page with all offers for that GPU.
 
