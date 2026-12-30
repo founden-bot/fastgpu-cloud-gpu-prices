@@ -32,6 +32,18 @@ Some of the links are from our partners. We might earn a commission if you click
 
 A [GitHub Action](.github/workflows/refresh.yml) rewrites this table and the CSV files from FastGPU's open API at 01:23, 07:23, 13:23 and 19:23 UTC. The live pages behind the links refresh every few minutes. If the API has nothing fresh, the job changes nothing, so the time above is always the time of the prices.
 
+
+## Q1 2027 Hyperscaler-to-GPU-Cloud Migration TCO CLI
+
+Locking in Q1 2027 inference, fine-tuning, or video-generation budgets? Run the zero-dependency CLI [`q1-migration/q1_migration_tco.py`](q1-migration/q1_migration_tco.py) against FastGPU's live feed to compute exact 90-day compute + outbound egress savings moving off AWS, GCP, or Azure:
+
+```bash
+python3 q1-migration/q1_migration_tco.py --gpu "H200" --gpus 8 --hours 730 --egress-tb 5
+```
+
+- Interactive 90-day TCO planner: [fastgpu.co/q1-gpu-migration](https://fastgpu.co/q1-gpu-migration?utm_source=github&utm_medium=readme&utm_campaign=q1-2027-migration)
+- Engineering migration playbook: [fastgpu.co/blog/migrate-aws-gcp-azure-gpu-q1-2027-tco](https://fastgpu.co/blog/migrate-aws-gcp-azure-gpu-q1-2027-tco?utm_source=github&utm_medium=readme&utm_campaign=q1-2027-migration)
+
 ## Files
 
 | File | What one row is |
