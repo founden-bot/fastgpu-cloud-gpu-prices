@@ -1,0 +1,341 @@
+{
+  "verified": "August to December 2026",
+  "meters": {
+    "runpod": {
+      "increment": "per-second",
+      "minimumSeconds": 0,
+      "minimum": null,
+      "rounding": "up",
+      "sourceUrl": "https://docs.runpod.io/pods/pricing",
+      "verified": "2026-12-30"
+    },
+    "vast": {
+      "increment": "per-second",
+      "minimumSeconds": 0,
+      "minimum": null,
+      "rounding": "up",
+      "sourceUrl": "https://docs.vast.ai/documentation/instances/pricing",
+      "verified": "2026-12-28"
+    },
+    "lium": {
+      "increment": "per-second",
+      "minimumSeconds": 0,
+      "minimum": null,
+      "rounding": "up",
+      "sourceUrl": "https://docs.lium.io/pod-users/billing",
+      "verified": "2026-12-27"
+    },
+    "hetzner": {
+      "increment": "per-hour",
+      "minimumSeconds": 3600,
+      "minimum": "1-hour minimum, plus a one-time setup fee",
+      "rounding": "up",
+      "sourceUrl": "https://docs.hetzner.com/general/billing-and-account-management/billing-at-hetzner/billing-system-hetzner/",
+      "verified": "2026-12-23"
+    },
+    "cherryservers": {
+      "increment": "per-hour",
+      "minimumSeconds": 0,
+      "minimum": null,
+      "rounding": "up",
+      "sourceUrl": "https://www.cherryservers.com/dedicated-gpu-servers",
+      "verified": "2026-12-23"
+    },
+    "linode": {
+      "increment": "per-hour",
+      "minimumSeconds": 0,
+      "minimum": null,
+      "rounding": "up",
+      "sourceUrl": "https://techdocs.akamai.com/cloud-computing/docs/understanding-how-billing-works",
+      "verified": "2026-12-23"
+    },
+    "ovhcloud": {
+      "increment": "per-second",
+      "minimumSeconds": 60,
+      "minimum": "1-minute minimum",
+      "rounding": "up",
+      "sourceUrl": "https://docs.ovhcloud.com/en/guides/public-cloud/cross-functional/analyze-billing",
+      "verified": "2026-12-23"
+    },
+    "koyeb": {
+      "increment": "per-second",
+      "minimumSeconds": 0,
+      "minimum": null,
+      "rounding": "up",
+      "sourceUrl": "https://www.koyeb.com/pricing",
+      "verified": "2026-12-23"
+    },
+    "northflank": {
+      "increment": "per-second",
+      "minimumSeconds": 0,
+      "minimum": null,
+      "rounding": "up",
+      "sourceUrl": "https://northflank.com/docs/v1/application/billing/pricing-on-northflank",
+      "verified": "2026-12-23"
+    },
+    "salad": {
+      "increment": "per-second",
+      "minimumSeconds": 0,
+      "minimum": null,
+      "rounding": "up",
+      "sourceUrl": "https://salad.com/pricing/",
+      "verified": "2026-12-23"
+    },
+    "octaspace": {
+      "increment": "per-minute",
+      "minimumSeconds": 0,
+      "minimum": null,
+      "rounding": "up",
+      "sourceUrl": "https://docs.octa.space/pricing-and-billing",
+      "verified": "2026-12-23"
+    },
+    "quickpod": {
+      "increment": "per-second",
+      "minimumSeconds": 0,
+      "minimum": null,
+      "rounding": "up",
+      "sourceUrl": "https://docs.quickpod.io/console/billing",
+      "verified": "2026-12-30"
+    },
+    "runcomfy": {
+      "increment": "per-second",
+      "minimumSeconds": 0,
+      "minimum": null,
+      "rounding": "up",
+      "sourceUrl": "https://www.runcomfy.com/pricing",
+      "verified": "2026-12-23"
+    },
+    "enverge": {
+      "increment": "per-minute",
+      "minimumSeconds": 0,
+      "minimum": null,
+      "rounding": "up",
+      "sourceUrl": "https://enverge.ai/",
+      "verified": "2026-12-23"
+    },
+    "runcrate": {
+      "increment": "per-second",
+      "minimumSeconds": 0,
+      "minimum": null,
+      "rounding": "up",
+      "sourceUrl": "https://www.runcrate.ai/docs/faq/billing",
+      "verified": "2026-12-23"
+    },
+    "simplepod": {
+      "increment": "per-second",
+      "minimumSeconds": 0,
+      "minimum": null,
+      "rounding": "up",
+      "sourceUrl": "https://simplepod.ai/docker-gpu",
+      "verified": "2026-12-24"
+    },
+    "clore": {
+      "increment": "per-minute",
+      "minimumSeconds": 0,
+      "minimum": null,
+      "rounding": "up",
+      "sourceUrl": "https://docs.clore.ai/for-renters/order-management",
+      "verified": "2026-12-23"
+    },
+    "modal": {
+      "increment": "per-second",
+      "minimumSeconds": 0,
+      "minimum": null,
+      "rounding": "up",
+      "sourceUrl": "https://modal.com/pricing",
+      "verified": "2026-12-23"
+    },
+    "daytona": {
+      "increment": "per-second",
+      "minimumSeconds": 0,
+      "minimum": null,
+      "rounding": "up",
+      "sourceUrl": "https://billing.app.daytona.io/gpu-pricing",
+      "verified": "2026-12-23"
+    },
+    "quantacloud": {
+      "increment": "per-second",
+      "minimumSeconds": 0,
+      "minimum": null,
+      "rounding": "up",
+      "sourceUrl": "https://docs.quantacloud.net/platform/billing",
+      "verified": "2026-12-23"
+    },
+    "replicate": {
+      "increment": "per-second",
+      "minimumSeconds": 0,
+      "minimum": null,
+      "rounding": "up",
+      "sourceUrl": "https://replicate.com/docs/topics/billing",
+      "verified": "2026-12-23"
+    },
+    "fal": {
+      "increment": "per-second",
+      "minimumSeconds": 0,
+      "minimum": null,
+      "rounding": "up",
+      "sourceUrl": "https://fal.ai/docs/documentation/serverless/faq",
+      "verified": "2026-12-23"
+    },
+    "nebius": {
+      "increment": "per-second",
+      "minimumSeconds": 0,
+      "minimum": null,
+      "rounding": "up",
+      "sourceUrl": "https://docs.nebius.com/compute/resources/pricing",
+      "verified": "2026-12-23"
+    },
+    "paperspace": {
+      "increment": "per-second",
+      "minimumSeconds": 300,
+      "minimum": "5-minute minimum",
+      "rounding": "up",
+      "sourceUrl": "https://www.digitalocean.com/pricing/gpu-droplets",
+      "verified": "2026-12-23"
+    },
+    "aws": {
+      "increment": "per-second",
+      "minimumSeconds": 60,
+      "minimum": "60-second minimum",
+      "rounding": "up",
+      "sourceUrl": "https://aws.amazon.com/ec2/pricing/on-demand/",
+      "verified": "2026-12-23"
+    },
+    "gcp": {
+      "increment": "per-second",
+      "minimumSeconds": 60,
+      "minimum": "1-minute minimum",
+      "rounding": "up",
+      "sourceUrl": "https://cloud.google.com/compute/vm-instance-pricing",
+      "verified": "2026-12-23"
+    },
+    "oci": {
+      "increment": "per-second",
+      "minimumSeconds": 0,
+      "minimum": "1-hour minimum on bare metal",
+      "rounding": "up",
+      "sourceUrl": "https://docs.oracle.com/iaas/releasenotes/changes/20facdce-34bf-4648-a0a7-de5db73657ce/index.htm",
+      "verified": "2026-12-23"
+    },
+    "lambdalabs": {
+      "increment": "per-minute",
+      "minimumSeconds": 0,
+      "minimum": null,
+      "rounding": "up",
+      "sourceUrl": "https://docs.lambda.ai/public-cloud/billing/",
+      "verified": "2026-12-23"
+    },
+    "baseten": {
+      "increment": "per-minute",
+      "minimumSeconds": 0,
+      "minimum": null,
+      "rounding": "up",
+      "sourceUrl": "https://docs.baseten.co/organization/billing",
+      "verified": "2026-12-23"
+    },
+    "azure": {
+      "increment": "per-minute",
+      "minimumSeconds": 0,
+      "minimum": null,
+      "rounding": "down",
+      "sourceUrl": "https://azure.microsoft.com/en-us/pricing/details/virtual-machines/linux/",
+      "verified": "2026-12-23"
+    },
+    "voltagegpu": {
+      "increment": "per-second",
+      "minimumSeconds": 0,
+      "minimum": null,
+      "rounding": "up",
+      "sourceUrl": "https://voltagegpu.com/pricing",
+      "verified": "2026-12-31"
+    },
+    "vultr": {
+      "increment": "per-hour",
+      "minimumSeconds": 3600,
+      "minimum": "1-hour minimum",
+      "rounding": "up",
+      "sourceUrl": "https://docs.vultr.com/support/platform/billing/how-am-i-billed-for-my-servers",
+      "verified": "2026-12-28"
+    },
+    "together": {
+      "increment": "per-hour",
+      "minimumSeconds": 0,
+      "minimum": null,
+      "rounding": "up",
+      "sourceUrl": "https://docs.together.ai/docs/gpu-clusters-billing",
+      "verified": "2026-10-29"
+    },
+    "everxcloud": {
+      "increment": "per-second",
+      "minimumSeconds": 0,
+      "minimum": null,
+      "rounding": "up",
+      "sourceUrl": "https://everxcloud.ai/en/legal/terms",
+      "verified": "2026-12-23"
+    },
+    "cloudrift": {
+      "increment": "per-second",
+      "minimumSeconds": 0,
+      "minimum": null,
+      "rounding": "up",
+      "sourceUrl": "https://www.cloudrift.ai/pricing",
+      "verified": "2026-12-23"
+    },
+    "exoscale": {
+      "increment": "per-second",
+      "minimumSeconds": 0,
+      "minimum": null,
+      "rounding": "up",
+      "sourceUrl": "https://www.exoscale.com/pricing/",
+      "verified": "2026-12-23"
+    },
+    "gmi": {
+      "increment": "per-hour",
+      "minimumSeconds": 0,
+      "minimum": null,
+      "rounding": "up",
+      "sourceUrl": "https://www.gmicloud.ai/en/pricing",
+      "verified": "2026-10-29"
+    },
+    "jarvislabs": {
+      "increment": "per-second",
+      "minimumSeconds": 0,
+      "minimum": null,
+      "rounding": "up",
+      "sourceUrl": "https://docs.jarvislabs.ai/faqs",
+      "verified": "2026-12-23"
+    },
+    "hyperstack": {
+      "increment": "per-minute",
+      "minimumSeconds": 0,
+      "minimum": null,
+      "rounding": "up",
+      "sourceUrl": "https://www.hyperstack.cloud/gpu-pricing",
+      "verified": "2026-12-23"
+    },
+    "thundercompute": {
+      "increment": "per-minute",
+      "minimumSeconds": 0,
+      "minimum": null,
+      "rounding": "up",
+      "sourceUrl": "https://www.thundercompute.com/docs/billing",
+      "verified": "2026-12-23"
+    },
+    "gpuwerk": {
+      "increment": "per-minute",
+      "minimumSeconds": 0,
+      "minimum": null,
+      "rounding": "up",
+      "sourceUrl": "https://gpuwerk.com/pricing/",
+      "verified": "2026-12-23"
+    },
+    "packet": {
+      "increment": "per-minute",
+      "minimumSeconds": 0,
+      "minimum": null,
+      "rounding": "up",
+      "sourceUrl": "https://packet.ai/pricing",
+      "verified": "2026-12-23"
+    }
+  }
+}

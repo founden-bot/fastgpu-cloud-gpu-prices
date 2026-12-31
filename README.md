@@ -153,3 +153,9 @@ Interactive calculators and live-priced provider comparisons built directly on t
 - [Whisper, Parakeet & PaddleOCR on Rented GPUs vs Paid APIs](https://fastgpu.co/blog/whisper-parakeet-paddleocr-gpu-vs-api-cost-2027?utm_source=github&utm_medium=readme&utm_campaign=fastgpu-cloud-gpu-prices) - RunPod vs Vast.ai vs Vultr batch comparison and copy-paste scripts
 - [Self-Hosting gpt-oss-20b & gpt-oss-120b: RunPod vs Vast.ai vs Vultr](https://fastgpu.co/blog/self-hosting-gpt-oss-20b-120b-cloud-gpu-cost-2027?utm_source=github&utm_medium=readme&utm_campaign=fastgpu-cloud-gpu-prices) - vLLM throughput, KV-cache ceilings, and API break-even thresholds
 - [Self-Hosting Muse Glimmer 1.5 30B: RunPod vs Vast.ai vs Vultr](https://fastgpu.co/blog/self-hosting-muse-glimmer-1-5-30b-cloud-gpu-cost-2027?utm_source=github&utm_medium=readme&utm_campaign=fastgpu-cloud-gpu-prices) - live RTX 4090 / RTX 5090 / RTX PRO 6000 / H100 SXM serving costs
+
+<!-- short-job-bill -->
+## Short & Repeated GPU Job Bill Verifier
+
+For short repeated GPU runs (CI CUDA tests, Whisper batches, ComfyUI clip bursts, document OCR), per-start minimum charges can reverse the hourly price ranking. Run the zero-dependency verifier in [`short-job-bill/`](./short-job-bill) (`node short-job-bill/check.mjs --preset ci-cuda-eval` or `python3 short-job-bill/check.py --preset whisper-short-batches`), open the live [Hugging Face Short-Job Bill Space](https://huggingface.co/spaces/fastgpu/short-gpu-job-bill), or compare interactively on [fastgpu.co/gpu-cost-calculator](https://fastgpu.co/gpu-cost-calculator?utm_source=github&utm_medium=readme&utm_campaign=short-gpu-jobs).
+<!-- /short-job-bill -->
