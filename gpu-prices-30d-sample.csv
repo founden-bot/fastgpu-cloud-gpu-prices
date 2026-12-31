@@ -1,243 +1,489 @@
 day_utc,gpu_model,provider,provider_label,offer_type,region,min_price_usd_hr,avg_price_usd_hr,max_price_usd_hr,observations,source_url
-2026-12-30,A100 80GB,runpod,RunPod,community,,1.19,1.38,1.39,31,https://fastgpu.co/gpus/a100-80gb
-2026-12-30,A100 80GB,clore,Clore.ai,on-demand,,0.35,0.35,0.35,15,https://fastgpu.co/gpus/a100-80gb
-2026-12-30,A100 80GB,vast,Vast.ai,on-demand,,0.65,0.73,0.74,31,https://fastgpu.co/gpus/a100-80gb
-2026-12-30,A100 80GB,packet,Packet.ai,on-demand,,0.79,0.79,0.79,4,https://fastgpu.co/gpus/a100-80gb
-2026-12-30,A100 80GB,packet,Packet.ai,on-demand,"Reading, United Kingdom",0.79,0.79,0.79,27,https://fastgpu.co/gpus/a100-80gb
-2026-12-30,A100 80GB,lium,Lium,on-demand,,0.8,0.8,0.81,31,https://fastgpu.co/gpus/a100-80gb
-2026-12-30,A100 80GB,fluence,Fluence,on-demand,,0.88,0.99,1.49,31,https://fastgpu.co/gpus/a100-80gb
-2026-12-30,A100 80GB,thundercompute,Thunder Compute,on-demand,,1.09,1.09,1.09,31,https://fastgpu.co/gpus/a100-80gb
-2026-12-30,A100 80GB,openrelay,OpenRelay,on-demand,,1.1,1.1,1.1,31,https://fastgpu.co/gpus/a100-80gb
-2026-12-30,A100 80GB,runcrate,Runcrate,on-demand,"San Antonio, TX, United States",1.16,1.16,1.16,11,https://fastgpu.co/gpus/a100-80gb
-2026-12-30,A100 80GB,runcrate,Runcrate,on-demand,"Las Vegas, NV, United States",1.25,1.25,1.25,5,https://fastgpu.co/gpus/a100-80gb
-2026-12-30,A100 80GB,gpuwerk,GPUwerk,on-demand,EU-Central,1.39,1.39,1.39,31,https://fastgpu.co/gpus/a100-80gb
-2026-12-30,A100 80GB,massedcompute,Massed Compute,on-demand,,1.39,1.39,1.39,31,https://fastgpu.co/gpus/a100-80gb
-2026-12-30,A100 80GB,quantacloud,QuantaCloud,on-demand,,1.39,1.44,1.55,31,https://fastgpu.co/gpus/a100-80gb
-2026-12-30,A100 80GB,hyperstack,Hyperstack,on-demand,,1.4,1.4,1.4,31,https://fastgpu.co/gpus/a100-80gb
-2026-12-30,A100 80GB,deepinfra,DeepInfra,on-demand,,1.49,1.49,1.49,31,https://fastgpu.co/gpus/a100-80gb
-2026-12-30,A100 80GB,jarvislabs,Jarvis Labs,on-demand,,1.49,1.49,1.49,1,https://fastgpu.co/gpus/a100-80gb
-2026-12-30,A100 80GB,everxcloud,EverXCloud,on-demand,,1.54,1.54,1.58,31,https://fastgpu.co/gpus/a100-80gb
-2026-12-30,A100 80GB,runcrate,Runcrate,on-demand,Global,1.58,1.58,1.58,15,https://fastgpu.co/gpus/a100-80gb
-2026-12-30,A100 80GB,hostinger,Hostinger,on-demand,,1.61,1.61,1.61,31,https://fastgpu.co/gpus/a100-80gb
-2026-12-30,A100 80GB,northflank,Northflank,on-demand,,1.76,1.76,1.76,31,https://fastgpu.co/gpus/a100-80gb
-2026-12-30,A100 80GB,verda,Verda,on-demand,,1.98,1.98,1.98,31,https://fastgpu.co/gpus/a100-80gb
-2026-12-30,A100 80GB,theta,Theta EdgeCloud,on-demand,,1.99,1.99,1.99,31,https://fastgpu.co/gpus/a100-80gb
-2026-12-30,A100 80GB,crusoe,Crusoe,on-demand,,2,2,2,31,https://fastgpu.co/gpus/a100-80gb
-2026-12-30,A100 80GB,runpod,RunPod,on-demand,,2.09,2.1,2.19,31,https://fastgpu.co/gpus/a100-80gb
-2026-12-30,A100 80GB,vultr,Vultr,on-demand,,2.4,2.4,2.4,29,https://fastgpu.co/gpus/a100-80gb
-2026-12-30,A100 80GB,vultr,Vultr,on-demand,ewr,2.4,2.4,2.4,2,https://fastgpu.co/gpus/a100-80gb
-2026-12-30,A100 80GB,cherryservers,Cherry Servers,on-demand,"Lithuania, LT",2.45,2.45,2.45,31,https://fastgpu.co/gpus/a100-80gb
-2026-12-30,A100 80GB,modal,Modal,on-demand,,2.69,2.69,2.69,31,https://fastgpu.co/gpus/a100-80gb
-2026-12-30,A100 80GB,ovhcloud,OVHcloud,on-demand,,3.07,3.07,3.07,31,https://fastgpu.co/gpus/a100-80gb
-2026-12-30,A100 80GB,lambdalabs,Lambda,on-demand,,3.19,3.19,3.19,31,https://fastgpu.co/gpus/a100-80gb
-2026-12-30,A100 80GB,aws,AWS,on-demand,,3.43,3.43,3.43,31,https://fastgpu.co/gpus/a100-80gb
-2026-12-30,A100 80GB,azure,Azure,on-demand,,3.67,3.67,3.67,31,https://fastgpu.co/gpus/a100-80gb
-2026-12-30,A100 80GB,oci,Oracle Cloud,on-demand,,4,4,4,31,https://fastgpu.co/gpus/a100-80gb
-2026-12-30,A100 80GB,runcomfy,RunComfy,on-demand,,4.99,4.99,4.99,31,https://fastgpu.co/gpus/a100-80gb
-2026-12-30,A100 80GB,replicate,Replicate,on-demand,,5.04,5.04,5.04,31,https://fastgpu.co/gpus/a100-80gb
-2026-12-30,A100 80GB,gcp,Google Cloud,on-demand,,5.07,5.07,5.07,31,https://fastgpu.co/gpus/a100-80gb
-2026-12-30,A100 80GB,hyperstack,Hyperstack,reserved,,0.95,0.95,0.95,31,https://fastgpu.co/gpus/a100-80gb
-2026-12-30,A100 80GB,packet,Packet.ai,reserved,,1.29,1.29,1.29,4,https://fastgpu.co/gpus/a100-80gb
-2026-12-30,A100 80GB,packet,Packet.ai,reserved,"Reading, United Kingdom",1.29,1.29,1.29,27,https://fastgpu.co/gpus/a100-80gb
-2026-12-30,A100 80GB,databasemart,Database Mart,reserved,,2.33,2.33,2.33,31,https://fastgpu.co/gpus/a100-80gb
-2026-12-30,A100 80GB,vast,Vast.ai,spot,,0.14,0.14,0.15,31,https://fastgpu.co/gpus/a100-80gb
-2026-12-30,A100 80GB,lium,Lium,spot,,0.5,0.56,0.6,31,https://fastgpu.co/gpus/a100-80gb
-2026-12-30,A100 80GB,fluence,Fluence,spot,,0.55,0.61,0.66,31,https://fastgpu.co/gpus/a100-80gb
-2026-12-30,A100 80GB,azure,Azure,spot,,0.68,0.68,0.68,31,https://fastgpu.co/gpus/a100-80gb
-2026-12-30,A100 80GB,verda,Verda,spot,,0.79,0.79,0.79,31,https://fastgpu.co/gpus/a100-80gb
-2026-12-30,A100 80GB,jarvislabs,Jarvis Labs,spot,,0.89,0.89,0.89,1,https://fastgpu.co/gpus/a100-80gb
-2026-12-30,A100 80GB,hyperstack,Hyperstack,spot,,1.08,1.08,1.08,31,https://fastgpu.co/gpus/a100-80gb
-2026-12-30,A100 80GB,everxcloud,EverXCloud,spot,,1.17,1.17,1.17,31,https://fastgpu.co/gpus/a100-80gb
-2026-12-30,A100 80GB,coreweave,CoreWeave,spot,,1.38,1.38,1.38,31,https://fastgpu.co/gpus/a100-80gb
-2026-12-30,A100 80GB,vultr,Vultr,spot,,1.49,1.49,1.49,31,https://fastgpu.co/gpus/a100-80gb
-2026-12-30,A100 80GB,gcp,Google Cloud,spot,,1.81,1.81,1.81,31,https://fastgpu.co/gpus/a100-80gb
-2026-12-30,A100 80GB,aws,AWS,spot,,1.83,1.83,1.83,31,https://fastgpu.co/gpus/a100-80gb
-2026-12-30,B200,runpod,RunPod,community,,5.98,5.98,5.98,31,https://fastgpu.co/gpus/b200
-2026-12-30,B200,packet,Packet.ai,on-demand,"Los Angeles, United States",3.99,3.99,3.99,31,https://fastgpu.co/gpus/b200
-2026-12-30,B200,deepinfra,DeepInfra,on-demand,,4.89,4.89,4.89,31,https://fastgpu.co/gpus/b200
-2026-12-30,B200,gmi,GMI Cloud,on-demand,,5,5,5,31,https://fastgpu.co/gpus/b200
-2026-12-30,B200,gpuwerk,GPUwerk,on-demand,EU-Central,5.49,5.49,5.49,31,https://fastgpu.co/gpus/b200
-2026-12-30,B200,northflank,Northflank,on-demand,,5.87,5.87,5.87,31,https://fastgpu.co/gpus/b200
-2026-12-30,B200,vast,Vast.ai,on-demand,,6.24,6.24,6.24,31,https://fastgpu.co/gpus/b200
-2026-12-30,B200,upcloud,UpCloud,on-demand,"Helsinki, FI",6.99,6.99,6.99,31,https://fastgpu.co/gpus/b200
-2026-12-30,B200,hyperstack,Hyperstack,on-demand,,7,7,7,31,https://fastgpu.co/gpus/b200
-2026-12-30,B200,fluence,Fluence,on-demand,,7.36,7.73,7.84,31,https://fastgpu.co/gpus/b200
-2026-12-30,B200,modal,Modal,on-demand,,7.49,7.49,7.49,31,https://fastgpu.co/gpus/b200
-2026-12-30,B200,openrelay,OpenRelay,on-demand,,7.5,7.5,7.5,31,https://fastgpu.co/gpus/b200
-2026-12-30,B200,lambdalabs,Lambda,on-demand,,7.69,7.69,7.69,31,https://fastgpu.co/gpus/b200
-2026-12-30,B200,hostinger,Hostinger,on-demand,,7.97,7.97,7.97,31,https://fastgpu.co/gpus/b200
-2026-12-30,B200,jarvislabs,Jarvis Labs,on-demand,,7.99,7.99,7.99,1,https://fastgpu.co/gpus/b200
-2026-12-30,B200,vultr,Vultr,on-demand,,8.49,8.49,8.49,31,https://fastgpu.co/gpus/b200
-2026-12-30,B200,crusoe,Crusoe,on-demand,,8.5,8.5,8.5,31,https://fastgpu.co/gpus/b200
-2026-12-30,B200,nebius,Nebius,on-demand,,8.5,8.5,8.5,31,https://fastgpu.co/gpus/b200
-2026-12-30,B200,runpod,RunPod,on-demand,,8.99,8.99,8.99,31,https://fastgpu.co/gpus/b200
-2026-12-30,B200,verda,Verda,on-demand,,9.03,9.03,9.03,31,https://fastgpu.co/gpus/b200
-2026-12-30,B200,quantacloud,QuantaCloud,on-demand,,9.06,9.06,9.06,31,https://fastgpu.co/gpus/b200
-2026-12-30,B200,together,Together AI,on-demand,,9.29,9.29,9.29,31,https://fastgpu.co/gpus/b200
-2026-12-30,B200,lium,Lium,on-demand,,9.75,9.75,9.75,6,https://fastgpu.co/gpus/b200
-2026-12-30,B200,baseten,Baseten,on-demand,,9.98,9.98,9.98,31,https://fastgpu.co/gpus/b200
-2026-12-30,B200,comfycloud,Comfy Cloud,on-demand,,11.23,11.23,11.23,31,https://fastgpu.co/gpus/b200
-2026-12-30,B200,everxcloud,EverXCloud,on-demand,,12.1,12.1,12.1,31,https://fastgpu.co/gpus/b200
-2026-12-30,B200,oci,Oracle Cloud,on-demand,,14,14,14,31,https://fastgpu.co/gpus/b200
-2026-12-30,B200,runcrate,Runcrate,on-demand,"Helsinki, Finland",14,14,14,31,https://fastgpu.co/gpus/b200
-2026-12-30,B200,aws,AWS,on-demand,,14.24,14.24,14.24,31,https://fastgpu.co/gpus/b200
-2026-12-30,B200,packet,Packet.ai,reserved,"Los Angeles, United States",3.75,3.75,3.75,31,https://fastgpu.co/gpus/b200
-2026-12-30,B200,impossiblecloud,Impossible Cloud,reserved,North America,4.78,4.78,4.78,31,https://fastgpu.co/gpus/b200
-2026-12-30,B200,hyperstack,Hyperstack,reserved,,5.1,5.1,5.1,31,https://fastgpu.co/gpus/b200
-2026-12-30,B200,gcp,Google Cloud,reserved,,14.25,14.25,14.25,31,https://fastgpu.co/gpus/b200
-2026-12-30,B200,gcp,Google Cloud,spot,,1.74,1.74,1.74,31,https://fastgpu.co/gpus/b200
-2026-12-30,B200,upcloud,UpCloud,spot,"Piteå, SE",2.99,2.99,2.99,31,https://fastgpu.co/gpus/b200
-2026-12-30,B200,vultr,Vultr,spot,,3.2,3.2,3.2,31,https://fastgpu.co/gpus/b200
-2026-12-30,B200,verda,Verda,spot,,3.61,3.61,3.61,31,https://fastgpu.co/gpus/b200
-2026-12-30,B200,jarvislabs,Jarvis Labs,spot,,3.99,3.99,3.99,1,https://fastgpu.co/gpus/b200
-2026-12-30,B200,vast,Vast.ai,spot,,4.38,4.54,5.94,31,https://fastgpu.co/gpus/b200
-2026-12-30,B200,together,Together AI,spot,,4.65,4.65,4.65,31,https://fastgpu.co/gpus/b200
-2026-12-30,B200,fluence,Fluence,spot,,4.8,4.93,4.98,31,https://fastgpu.co/gpus/b200
-2026-12-30,B200,everxcloud,EverXCloud,spot,,4.98,5.05,5.05,31,https://fastgpu.co/gpus/b200
-2026-12-30,B200,coreweave,CoreWeave,spot,,5.01,5.01,5.01,31,https://fastgpu.co/gpus/b200
-2026-12-30,B200,aws,AWS,spot,,5.1,5.13,5.13,31,https://fastgpu.co/gpus/b200
-2026-12-30,H100 SXM,runpod,RunPod,community,,2.69,2.69,2.69,31,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H100 SXM,octaspace,OctaSpace,on-demand,,1.48,1.48,1.48,26,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H100 SXM,vast,Vast.ai,on-demand,,1.6,2.54,3.9,26,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H100 SXM,voltagepark,Voltage Park,on-demand,,1.99,1.99,1.99,31,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H100 SXM,fluence,Fluence,on-demand,,2.23,2.63,4.48,31,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H100 SXM,theta,Theta EdgeCloud,on-demand,,2.29,2.29,2.29,31,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H100 SXM,lium,Lium,on-demand,,2.4,2.62,3.75,31,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H100 SXM,kilawatt,Kilawatt Cloud,on-demand,,2.45,2.45,2.45,31,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H100 SXM,gmi,GMI Cloud,on-demand,,2.6,2.6,2.6,31,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H100 SXM,openrelay,OpenRelay,on-demand,,2.6,2.6,2.6,31,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H100 SXM,gpuwerk,GPUwerk,on-demand,EU-Central,2.69,2.69,2.69,31,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H100 SXM,northflank,Northflank,on-demand,,2.74,2.74,2.74,31,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H100 SXM,runcrate,Runcrate,on-demand,"Des Moines, IA, United States",2.89,3.01,3.04,18,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H100 SXM,deepinfra,DeepInfra,on-demand,,2.9,2.9,2.9,31,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H100 SXM,upcloud,UpCloud,on-demand,"Helsinki, FI",2.99,2.99,2.99,31,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H100 SXM,thundercompute,Thunder Compute,on-demand,,3.2,3.2,3.2,31,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H100 SXM,massedcompute,Massed Compute,on-demand,,3.43,3.43,3.43,31,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H100 SXM,runcrate,Runcrate,on-demand,"Stockholm, Sweden",3.44,3.44,3.44,10,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H100 SXM,jarvislabs,Jarvis Labs,on-demand,,3.49,3.49,3.49,1,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H100 SXM,hyperstack,Hyperstack,on-demand,,3.84,3.84,3.84,31,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H100 SXM,together,Together AI,on-demand,,3.99,3.99,3.99,31,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H100 SXM,daytona,Daytona,on-demand,,4.29,4.29,4.29,31,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H100 SXM,modal,Modal,on-demand,,4.29,4.29,4.29,31,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H100 SXM,runpod,RunPod,on-demand,,4.39,4.39,4.39,31,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H100 SXM,paperspace,Paperspace,on-demand,,4.41,4.41,4.41,31,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H100 SXM,vultr,Vultr,on-demand,,4.45,4.45,4.45,31,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H100 SXM,crusoe,Crusoe,on-demand,,4.5,4.5,4.5,31,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H100 SXM,nebius,Nebius,on-demand,,4.5,4.5,4.5,31,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H100 SXM,lambdalabs,Lambda,on-demand,,4.59,4.59,4.59,31,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H100 SXM,everxcloud,EverXCloud,on-demand,,4.8,5.68,6.51,31,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H100 SXM,replicate,Replicate,on-demand,,5.49,5.49,5.49,31,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H100 SXM,verda,Verda,on-demand,,5.68,5.68,5.68,31,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H100 SXM,quantacloud,QuantaCloud,on-demand,,5.71,5.71,5.71,31,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H100 SXM,comfycloud,Comfy Cloud,on-demand,,6.23,6.23,6.23,31,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H100 SXM,runcrate,Runcrate,on-demand,"Atlanta, GA, United States",6.24,6.24,6.24,3,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H100 SXM,baseten,Baseten,on-demand,,6.5,6.5,6.5,31,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H100 SXM,aws,AWS,on-demand,,6.88,6.88,6.88,31,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H100 SXM,runcomfy,RunComfy,on-demand,,7.49,7.49,7.49,31,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H100 SXM,oci,Oracle Cloud,on-demand,,10,10,10,31,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H100 SXM,gcp,Google Cloud,on-demand,,11.06,11.06,11.06,31,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H100 SXM,azure,Azure,on-demand,,12.29,12.29,12.29,28,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H100 SXM,impossiblecloud,Impossible Cloud,reserved,Europe,1.99,1.99,1.99,31,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H100 SXM,hyperstack,Hyperstack,reserved,,2.72,2.72,2.72,31,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H100 SXM,paperspace,Paperspace,reserved,,3.26,3.26,3.26,31,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H100 SXM,vast,Vast.ai,spot,,0.35,0.53,1,26,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H100 SXM,gcp,Google Cloud,spot,,1.3,1.3,1.3,31,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H100 SXM,upcloud,UpCloud,spot,"Helsinki, FI",1.5,1.5,1.5,31,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H100 SXM,jarvislabs,Jarvis Labs,spot,,1.54,1.54,1.54,1,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H100 SXM,lium,Lium,spot,,1.75,1.88,1.9,29,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H100 SXM,fluence,Fluence,spot,,1.86,2.02,2.2,31,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H100 SXM,together,Together AI,spot,,2,2,2,31,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H100 SXM,azure,Azure,spot,,2.27,2.27,2.27,28,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H100 SXM,verda,Verda,spot,,2.27,2.27,2.27,31,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H100 SXM,daytona,Daytona,spot,,2.47,2.47,2.47,31,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H100 SXM,aws,AWS,spot,,2.5,2.5,2.5,31,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H100 SXM,coreweave,CoreWeave,spot,,2.78,2.78,2.78,31,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H100 SXM,everxcloud,EverXCloud,spot,,3.2,3.2,3.2,31,https://fastgpu.co/gpus/h100-sxm
-2026-12-30,H200,runpod,RunPod,community,,3.59,3.59,3.59,31,https://fastgpu.co/gpus/h200
-2026-12-30,H200,everxcloud,EverXCloud,on-demand,,2.75,2.75,2.75,31,https://fastgpu.co/gpus/h200
-2026-12-30,H200,packet,Packet.ai,on-demand,"Longmont, United States",2.75,2.75,2.75,31,https://fastgpu.co/gpus/h200
-2026-12-30,H200,vast,Vast.ai,on-demand,,3.07,3.18,3.2,31,https://fastgpu.co/gpus/h200
-2026-12-30,H200,northflank,Northflank,on-demand,,3.14,3.14,3.14,31,https://fastgpu.co/gpus/h200
-2026-12-30,H200,gmi,GMI Cloud,on-demand,,3.2,3.2,3.2,31,https://fastgpu.co/gpus/h200
-2026-12-30,H200,lium,Lium,on-demand,,3.4,3.4,3.4,31,https://fastgpu.co/gpus/h200
-2026-12-30,H200,deepinfra,DeepInfra,on-demand,,3.49,3.49,3.49,31,https://fastgpu.co/gpus/h200
-2026-12-30,H200,gpuwerk,GPUwerk,on-demand,EU-Central,3.49,3.49,3.49,31,https://fastgpu.co/gpus/h200
-2026-12-30,H200,cloudrift,CloudRift,on-demand,,3.5,3.5,3.5,1,https://fastgpu.co/gpus/h200
-2026-12-30,H200,hostinger,Hostinger,on-demand,,3.58,3.58,3.58,31,https://fastgpu.co/gpus/h200
-2026-12-30,H200,fluence,Fluence,on-demand,,3.59,3.59,3.59,31,https://fastgpu.co/gpus/h200
-2026-12-30,H200,theta,Theta EdgeCloud,on-demand,,3.69,3.69,3.69,31,https://fastgpu.co/gpus/h200
-2026-12-30,H200,runpod,RunPod,on-demand,,3.79,5.19,5.29,31,https://fastgpu.co/gpus/h200
-2026-12-30,H200,massedcompute,Massed Compute,on-demand,,3.95,3.95,3.95,31,https://fastgpu.co/gpus/h200
-2026-12-30,H200,paperspace,Paperspace,on-demand,,4.47,4.47,4.47,31,https://fastgpu.co/gpus/h200
-2026-12-30,H200,jarvislabs,Jarvis Labs,on-demand,,4.59,4.59,4.59,1,https://fastgpu.co/gpus/h200
-2026-12-30,H200,runcrate,Runcrate,on-demand,"Frankfurt, Germany",4.67,4.67,4.67,31,https://fastgpu.co/gpus/h200
-2026-12-30,H200,daytona,Daytona,on-demand,,4.99,4.99,4.99,31,https://fastgpu.co/gpus/h200
-2026-12-30,H200,modal,Modal,on-demand,,4.99,4.99,4.99,31,https://fastgpu.co/gpus/h200
-2026-12-30,H200,hyperstack,Hyperstack,on-demand,,5,5,5,31,https://fastgpu.co/gpus/h200
-2026-12-30,H200,kilawatt,Kilawatt Cloud,on-demand,,5.2,5.2,5.2,31,https://fastgpu.co/gpus/h200
-2026-12-30,H200,crusoe,Crusoe,on-demand,,5.4,5.4,5.4,31,https://fastgpu.co/gpus/h200
-2026-12-30,H200,nebius,Nebius,on-demand,,5.4,5.4,5.4,31,https://fastgpu.co/gpus/h200
-2026-12-30,H200,replicate,Replicate,on-demand,,5.49,5.49,5.49,31,https://fastgpu.co/gpus/h200
-2026-12-30,H200,together,Together AI,on-demand,,5.99,5.99,5.99,31,https://fastgpu.co/gpus/h200
-2026-12-30,H200,ovhcloud,OVHcloud,on-demand,,6.2,6.2,6.2,31,https://fastgpu.co/gpus/h200
-2026-12-30,H200,comfycloud,Comfy Cloud,on-demand,,7.71,7.71,7.71,31,https://fastgpu.co/gpus/h200
-2026-12-30,H200,aws,AWS,on-demand,,7.91,7.91,7.91,31,https://fastgpu.co/gpus/h200
-2026-12-30,H200,verda,Verda,on-demand,,7.98,7.98,7.98,31,https://fastgpu.co/gpus/h200
-2026-12-30,H200,quantacloud,QuantaCloud,on-demand,,8.01,8.01,8.01,31,https://fastgpu.co/gpus/h200
-2026-12-30,H200,runcomfy,RunComfy,on-demand,,9.59,9.59,9.59,31,https://fastgpu.co/gpus/h200
-2026-12-30,H200,oci,Oracle Cloud,on-demand,,10,10,10,31,https://fastgpu.co/gpus/h200
-2026-12-30,H200,azure,Azure,on-demand,,10.6,10.6,10.6,31,https://fastgpu.co/gpus/h200
-2026-12-30,H200,hyperstack,Hyperstack,reserved,,2.79,2.79,2.79,31,https://fastgpu.co/gpus/h200
-2026-12-30,H200,cloudrift,CloudRift,reserved,,2.98,2.98,2.98,1,https://fastgpu.co/gpus/h200
-2026-12-30,H200,impossiblecloud,Impossible Cloud,reserved,Europe,3.05,3.05,3.05,31,https://fastgpu.co/gpus/h200
-2026-12-30,H200,paperspace,Paperspace,reserved,,3.4,3.4,3.4,31,https://fastgpu.co/gpus/h200
-2026-12-30,H200,liquidweb,Liquid Web,reserved,,4.38,4.38,4.38,31,https://fastgpu.co/gpus/h200
-2026-12-30,H200,vast,Vast.ai,spot,,1.32,1.95,3.78,31,https://fastgpu.co/gpus/h200
-2026-12-30,H200,fluence,Fluence,spot,,1.5,2.74,2.78,31,https://fastgpu.co/gpus/h200
-2026-12-30,H200,aws,AWS,spot,,2,2.01,2.01,31,https://fastgpu.co/gpus/h200
-2026-12-30,H200,jarvislabs,Jarvis Labs,spot,,2.29,2.29,2.29,1,https://fastgpu.co/gpus/h200
-2026-12-30,H200,daytona,Daytona,spot,,2.87,2.87,2.87,31,https://fastgpu.co/gpus/h200
-2026-12-30,H200,coreweave,CoreWeave,spot,,2.96,2.96,2.96,31,https://fastgpu.co/gpus/h200
-2026-12-30,H200,together,Together AI,spot,,3,3,3,31,https://fastgpu.co/gpus/h200
-2026-12-30,H200,lium,Lium,spot,,3.16,4.18,4.25,31,https://fastgpu.co/gpus/h200
-2026-12-30,H200,verda,Verda,spot,,3.19,3.19,3.19,31,https://fastgpu.co/gpus/h200
-2026-12-30,H200,azure,Azure,spot,,10.6,10.6,10.6,31,https://fastgpu.co/gpus/h200
-2026-12-30,RTX 4090,runpod,RunPod,community,,0.34,0.34,0.34,31,https://fastgpu.co/gpus/rtx-4090
-2026-12-30,RTX 4090,salad,SaladCloud,community,,0.44,0.44,0.44,31,https://fastgpu.co/gpus/rtx-4090
-2026-12-30,RTX 4090,packet,Packet.ai,on-demand,"Amsterdam, Netherlands",0.17,0.17,0.17,31,https://fastgpu.co/gpus/rtx-4090
-2026-12-30,RTX 4090,octaspace,OctaSpace,on-demand,,0.23,0.23,0.24,31,https://fastgpu.co/gpus/rtx-4090
-2026-12-30,RTX 4090,clore,Clore.ai,on-demand,,0.24,0.24,0.24,29,https://fastgpu.co/gpus/rtx-4090
-2026-12-30,RTX 4090,lium,Lium,on-demand,,0.3,0.3,0.31,31,https://fastgpu.co/gpus/rtx-4090
-2026-12-30,RTX 4090,vast,Vast.ai,on-demand,,0.32,0.34,0.4,31,https://fastgpu.co/gpus/rtx-4090
-2026-12-30,RTX 4090,fluence,Fluence,on-demand,,0.33,0.35,0.39,31,https://fastgpu.co/gpus/rtx-4090
-2026-12-30,RTX 4090,openrelay,OpenRelay,on-demand,,0.35,0.35,0.35,31,https://fastgpu.co/gpus/rtx-4090
-2026-12-30,RTX 4090,simplepod,SimplePod.ai,on-demand,,0.38,0.39,0.43,31,https://fastgpu.co/gpus/rtx-4090
-2026-12-30,RTX 4090,cloudrift,CloudRift,on-demand,,0.39,0.39,0.39,1,https://fastgpu.co/gpus/rtx-4090
-2026-12-30,RTX 4090,hostinger,Hostinger,on-demand,,0.42,0.42,0.42,31,https://fastgpu.co/gpus/rtx-4090
-2026-12-30,RTX 4090,runcrate,Runcrate,on-demand,"Athens, Greece",0.43,0.44,0.51,11,https://fastgpu.co/gpus/rtx-4090
-2026-12-30,RTX 4090,runcrate,Runcrate,on-demand,"Lisbon, Portugal",0.43,0.43,0.43,2,https://fastgpu.co/gpus/rtx-4090
-2026-12-30,RTX 4090,runcrate,Runcrate,on-demand,"Vancouver, Canada",0.46,0.46,0.46,1,https://fastgpu.co/gpus/rtx-4090
-2026-12-30,RTX 4090,everxcloud,EverXCloud,on-demand,,0.48,0.67,0.76,31,https://fastgpu.co/gpus/rtx-4090
-2026-12-30,RTX 4090,gpuwerk,GPUwerk,on-demand,EU-Central,0.49,0.49,0.49,31,https://fastgpu.co/gpus/rtx-4090
-2026-12-30,RTX 4090,runcrate,Runcrate,on-demand,"Seoul, South Korea",0.51,0.51,0.51,7,https://fastgpu.co/gpus/rtx-4090
-2026-12-30,RTX 4090,runcrate,Runcrate,on-demand,"Denver, CO, United States",0.61,0.61,0.61,2,https://fastgpu.co/gpus/rtx-4090
-2026-12-30,RTX 4090,runcrate,Runcrate,on-demand,"Bratislava, Slovakia",0.72,0.72,0.72,1,https://fastgpu.co/gpus/rtx-4090
+2026-12-31,A100 80GB,runpod,RunPod,community,,1.39,1.39,1.39,38,https://fastgpu.co/gpus/a100-80gb
+2026-12-31,A100 80GB,clore,Clore.ai,on-demand,,0.35,0.35,0.35,30,https://fastgpu.co/gpus/a100-80gb
+2026-12-31,A100 80GB,vast,Vast.ai,on-demand,,0.74,0.74,0.83,38,https://fastgpu.co/gpus/a100-80gb
+2026-12-31,A100 80GB,packet,Packet.ai,on-demand,,0.79,0.79,0.79,2,https://fastgpu.co/gpus/a100-80gb
+2026-12-31,A100 80GB,packet,Packet.ai,on-demand,"Reading, United Kingdom",0.79,0.79,0.79,36,https://fastgpu.co/gpus/a100-80gb
+2026-12-31,A100 80GB,lium,Lium,on-demand,,0.8,0.8,0.8,38,https://fastgpu.co/gpus/a100-80gb
+2026-12-31,A100 80GB,fluence,Fluence,on-demand,,0.88,0.88,0.88,38,https://fastgpu.co/gpus/a100-80gb
+2026-12-31,A100 80GB,thundercompute,Thunder Compute,on-demand,,1.09,1.09,1.09,38,https://fastgpu.co/gpus/a100-80gb
+2026-12-31,A100 80GB,openrelay,OpenRelay,on-demand,,1.1,1.1,1.1,38,https://fastgpu.co/gpus/a100-80gb
+2026-12-31,A100 80GB,runcrate,Runcrate,on-demand,"San Antonio, TX, United States",1.15,1.15,1.16,13,https://fastgpu.co/gpus/a100-80gb
+2026-12-31,A100 80GB,gpuwerk,GPUwerk,on-demand,EU-Central,1.39,1.39,1.39,38,https://fastgpu.co/gpus/a100-80gb
+2026-12-31,A100 80GB,massedcompute,Massed Compute,on-demand,,1.39,1.39,1.39,38,https://fastgpu.co/gpus/a100-80gb
+2026-12-31,A100 80GB,quantacloud,QuantaCloud,on-demand,,1.39,1.4,1.51,38,https://fastgpu.co/gpus/a100-80gb
+2026-12-31,A100 80GB,hyperstack,Hyperstack,on-demand,,1.4,1.4,1.4,38,https://fastgpu.co/gpus/a100-80gb
+2026-12-31,A100 80GB,deepinfra,DeepInfra,on-demand,,1.49,1.49,1.49,38,https://fastgpu.co/gpus/a100-80gb
+2026-12-31,A100 80GB,jarvislabs,Jarvis Labs,on-demand,,1.49,1.49,1.49,38,https://fastgpu.co/gpus/a100-80gb
+2026-12-31,A100 80GB,everxcloud,EverXCloud,on-demand,,1.54,1.54,1.58,38,https://fastgpu.co/gpus/a100-80gb
+2026-12-31,A100 80GB,runcrate,Runcrate,on-demand,Global,1.58,1.58,1.58,25,https://fastgpu.co/gpus/a100-80gb
+2026-12-31,A100 80GB,hostinger,Hostinger,on-demand,,1.61,1.61,1.61,38,https://fastgpu.co/gpus/a100-80gb
+2026-12-31,A100 80GB,northflank,Northflank,on-demand,,1.76,1.76,1.76,38,https://fastgpu.co/gpus/a100-80gb
+2026-12-31,A100 80GB,verda,Verda,on-demand,,1.91,1.91,1.91,38,https://fastgpu.co/gpus/a100-80gb
+2026-12-31,A100 80GB,theta,Theta EdgeCloud,on-demand,,1.99,1.99,1.99,38,https://fastgpu.co/gpus/a100-80gb
+2026-12-31,A100 80GB,crusoe,Crusoe,on-demand,,2,2,2,38,https://fastgpu.co/gpus/a100-80gb
+2026-12-31,A100 80GB,runpod,RunPod,on-demand,,2.09,2.11,2.19,38,https://fastgpu.co/gpus/a100-80gb
+2026-12-31,A100 80GB,vultr,Vultr,on-demand,,2.4,2.4,2.4,19,https://fastgpu.co/gpus/a100-80gb
+2026-12-31,A100 80GB,vultr,Vultr,on-demand,ewr,2.4,2.4,2.4,19,https://fastgpu.co/gpus/a100-80gb
+2026-12-31,A100 80GB,cherryservers,Cherry Servers,on-demand,"Lithuania, LT",2.45,2.45,2.45,38,https://fastgpu.co/gpus/a100-80gb
+2026-12-31,A100 80GB,modal,Modal,on-demand,,2.69,2.69,2.69,38,https://fastgpu.co/gpus/a100-80gb
+2026-12-31,A100 80GB,ovhcloud,OVHcloud,on-demand,,3.07,3.07,3.07,38,https://fastgpu.co/gpus/a100-80gb
+2026-12-31,A100 80GB,lambdalabs,Lambda,on-demand,,3.19,3.19,3.19,38,https://fastgpu.co/gpus/a100-80gb
+2026-12-31,A100 80GB,aws,AWS,on-demand,,3.43,3.43,3.43,38,https://fastgpu.co/gpus/a100-80gb
+2026-12-31,A100 80GB,azure,Azure,on-demand,,3.67,3.67,3.67,38,https://fastgpu.co/gpus/a100-80gb
+2026-12-31,A100 80GB,oci,Oracle Cloud,on-demand,,4,4,4,38,https://fastgpu.co/gpus/a100-80gb
+2026-12-31,A100 80GB,runcomfy,RunComfy,on-demand,,4.99,4.99,4.99,38,https://fastgpu.co/gpus/a100-80gb
+2026-12-31,A100 80GB,replicate,Replicate,on-demand,,5.04,5.04,5.04,38,https://fastgpu.co/gpus/a100-80gb
+2026-12-31,A100 80GB,gcp,Google Cloud,on-demand,,5.07,5.07,5.07,38,https://fastgpu.co/gpus/a100-80gb
+2026-12-31,A100 80GB,hyperstack,Hyperstack,reserved,,0.95,0.95,0.95,38,https://fastgpu.co/gpus/a100-80gb
+2026-12-31,A100 80GB,packet,Packet.ai,reserved,,1.29,1.29,1.29,21,https://fastgpu.co/gpus/a100-80gb
+2026-12-31,A100 80GB,packet,Packet.ai,reserved,"Reading, United Kingdom",1.29,1.29,1.29,17,https://fastgpu.co/gpus/a100-80gb
+2026-12-31,A100 80GB,databasemart,Database Mart,reserved,,2.33,2.33,2.33,38,https://fastgpu.co/gpus/a100-80gb
+2026-12-31,A100 80GB,vast,Vast.ai,spot,,0.14,0.14,0.15,38,https://fastgpu.co/gpus/a100-80gb
+2026-12-31,A100 80GB,lium,Lium,spot,,0.5,0.76,1.4,38,https://fastgpu.co/gpus/a100-80gb
+2026-12-31,A100 80GB,fluence,Fluence,spot,,0.55,0.63,0.77,30,https://fastgpu.co/gpus/a100-80gb
+2026-12-31,A100 80GB,azure,Azure,spot,,0.68,0.68,0.68,38,https://fastgpu.co/gpus/a100-80gb
+2026-12-31,A100 80GB,verda,Verda,spot,,0.76,0.76,0.76,38,https://fastgpu.co/gpus/a100-80gb
+2026-12-31,A100 80GB,jarvislabs,Jarvis Labs,spot,,0.89,0.89,0.89,38,https://fastgpu.co/gpus/a100-80gb
+2026-12-31,A100 80GB,hyperstack,Hyperstack,spot,,1.08,1.08,1.08,38,https://fastgpu.co/gpus/a100-80gb
+2026-12-31,A100 80GB,everxcloud,EverXCloud,spot,,1.09,1.13,1.13,38,https://fastgpu.co/gpus/a100-80gb
+2026-12-31,A100 80GB,coreweave,CoreWeave,spot,,1.38,1.38,1.38,38,https://fastgpu.co/gpus/a100-80gb
+2026-12-31,A100 80GB,vultr,Vultr,spot,,1.49,1.49,1.49,38,https://fastgpu.co/gpus/a100-80gb
+2026-12-31,A100 80GB,gcp,Google Cloud,spot,,1.81,1.81,1.81,38,https://fastgpu.co/gpus/a100-80gb
+2026-12-31,A100 80GB,aws,AWS,spot,,1.84,1.84,1.84,38,https://fastgpu.co/gpus/a100-80gb
+2026-12-31,B200,runpod,RunPod,community,,5.98,5.98,5.98,38,https://fastgpu.co/gpus/b200
+2026-12-31,B200,packet,Packet.ai,on-demand,"Los Angeles, United States",3.99,3.99,3.99,38,https://fastgpu.co/gpus/b200
+2026-12-31,B200,deepinfra,DeepInfra,on-demand,,4.89,4.89,4.89,38,https://fastgpu.co/gpus/b200
+2026-12-31,B200,gmi,GMI Cloud,on-demand,,5,5,5,38,https://fastgpu.co/gpus/b200
+2026-12-31,B200,gpuwerk,GPUwerk,on-demand,EU-Central,5.49,5.49,5.49,38,https://fastgpu.co/gpus/b200
+2026-12-31,B200,northflank,Northflank,on-demand,,5.87,5.87,5.87,38,https://fastgpu.co/gpus/b200
+2026-12-31,B200,vast,Vast.ai,on-demand,,6.24,6.24,6.24,38,https://fastgpu.co/gpus/b200
+2026-12-31,B200,lium,Lium,on-demand,,6.7,6.7,6.7,6,https://fastgpu.co/gpus/b200
+2026-12-31,B200,upcloud,UpCloud,on-demand,"Helsinki, FI",6.99,6.99,6.99,38,https://fastgpu.co/gpus/b200
+2026-12-31,B200,hyperstack,Hyperstack,on-demand,,7,7,7,38,https://fastgpu.co/gpus/b200
+2026-12-31,B200,fluence,Fluence,on-demand,,7.36,7.71,7.84,38,https://fastgpu.co/gpus/b200
+2026-12-31,B200,daytona,Daytona,on-demand,,7.49,7.49,7.49,38,https://fastgpu.co/gpus/b200
+2026-12-31,B200,modal,Modal,on-demand,,7.49,7.49,7.49,38,https://fastgpu.co/gpus/b200
+2026-12-31,B200,openrelay,OpenRelay,on-demand,,7.5,7.5,7.5,38,https://fastgpu.co/gpus/b200
+2026-12-31,B200,lambdalabs,Lambda,on-demand,,7.69,7.69,7.69,38,https://fastgpu.co/gpus/b200
+2026-12-31,B200,hostinger,Hostinger,on-demand,,7.97,7.97,7.97,38,https://fastgpu.co/gpus/b200
+2026-12-31,B200,jarvislabs,Jarvis Labs,on-demand,,7.99,7.99,7.99,38,https://fastgpu.co/gpus/b200
+2026-12-31,B200,vultr,Vultr,on-demand,,8.49,8.49,8.49,38,https://fastgpu.co/gpus/b200
+2026-12-31,B200,crusoe,Crusoe,on-demand,,8.5,8.5,8.5,38,https://fastgpu.co/gpus/b200
+2026-12-31,B200,nebius,Nebius,on-demand,,8.5,8.5,8.5,38,https://fastgpu.co/gpus/b200
+2026-12-31,B200,verda,Verda,on-demand,,8.67,8.67,8.67,38,https://fastgpu.co/gpus/b200
+2026-12-31,B200,quantacloud,QuantaCloud,on-demand,,8.7,8.7,8.7,38,https://fastgpu.co/gpus/b200
+2026-12-31,B200,runpod,RunPod,on-demand,,8.99,8.99,8.99,38,https://fastgpu.co/gpus/b200
+2026-12-31,B200,together,Together AI,on-demand,,9.29,9.29,9.29,38,https://fastgpu.co/gpus/b200
+2026-12-31,B200,baseten,Baseten,on-demand,,9.98,9.98,9.98,38,https://fastgpu.co/gpus/b200
+2026-12-31,B200,comfycloud,Comfy Cloud,on-demand,,11.23,11.23,11.23,38,https://fastgpu.co/gpus/b200
+2026-12-31,B200,everxcloud,EverXCloud,on-demand,,11.63,11.63,11.63,38,https://fastgpu.co/gpus/b200
+2026-12-31,B200,runcrate,Runcrate,on-demand,"Helsinki, Finland",13.44,13.44,13.44,38,https://fastgpu.co/gpus/b200
+2026-12-31,B200,oci,Oracle Cloud,on-demand,,14,14,14,38,https://fastgpu.co/gpus/b200
+2026-12-31,B200,aws,AWS,on-demand,,14.24,14.24,14.24,38,https://fastgpu.co/gpus/b200
+2026-12-31,B200,packet,Packet.ai,reserved,"Los Angeles, United States",3.75,3.75,3.75,38,https://fastgpu.co/gpus/b200
+2026-12-31,B200,impossiblecloud,Impossible Cloud,reserved,North America,4.78,4.78,4.78,38,https://fastgpu.co/gpus/b200
+2026-12-31,B200,hyperstack,Hyperstack,reserved,,5.1,5.1,5.1,38,https://fastgpu.co/gpus/b200
+2026-12-31,B200,gcp,Google Cloud,reserved,,14.25,14.25,14.25,38,https://fastgpu.co/gpus/b200
+2026-12-31,B200,gcp,Google Cloud,spot,,1.74,1.74,1.74,38,https://fastgpu.co/gpus/b200
+2026-12-31,B200,upcloud,UpCloud,spot,"Piteå, SE",2.99,2.99,2.99,38,https://fastgpu.co/gpus/b200
+2026-12-31,B200,vultr,Vultr,spot,,3.2,3.2,3.2,38,https://fastgpu.co/gpus/b200
+2026-12-31,B200,verda,Verda,spot,,3.47,3.47,3.47,38,https://fastgpu.co/gpus/b200
+2026-12-31,B200,jarvislabs,Jarvis Labs,spot,,3.99,3.99,3.99,38,https://fastgpu.co/gpus/b200
+2026-12-31,B200,daytona,Daytona,spot,,4.3,4.3,4.3,38,https://fastgpu.co/gpus/b200
+2026-12-31,B200,vast,Vast.ai,spot,,4.38,4.72,6.27,38,https://fastgpu.co/gpus/b200
+2026-12-31,B200,together,Together AI,spot,,4.65,4.65,4.65,38,https://fastgpu.co/gpus/b200
+2026-12-31,B200,fluence,Fluence,spot,,4.78,4.78,4.78,38,https://fastgpu.co/gpus/b200
+2026-12-31,B200,everxcloud,EverXCloud,spot,,4.85,4.85,4.85,38,https://fastgpu.co/gpus/b200
+2026-12-31,B200,coreweave,CoreWeave,spot,,5.01,5.01,5.01,38,https://fastgpu.co/gpus/b200
+2026-12-31,B200,aws,AWS,spot,,5.21,5.21,5.24,38,https://fastgpu.co/gpus/b200
+2026-12-31,H100 SXM,runpod,RunPod,community,,2.69,2.69,2.69,38,https://fastgpu.co/gpus/h100-sxm
+2026-12-31,H100 SXM,octaspace,OctaSpace,on-demand,,1.48,1.48,1.48,35,https://fastgpu.co/gpus/h100-sxm
+2026-12-31,H100 SXM,voltagepark,Voltage Park,on-demand,,1.99,1.99,1.99,38,https://fastgpu.co/gpus/h100-sxm
+2026-12-31,H100 SXM,vast,Vast.ai,on-demand,,2.16,2.19,2.79,38,https://fastgpu.co/gpus/h100-sxm
+2026-12-31,H100 SXM,theta,Theta EdgeCloud,on-demand,,2.29,2.29,2.29,38,https://fastgpu.co/gpus/h100-sxm
+2026-12-31,H100 SXM,lium,Lium,on-demand,,2.4,2.4,2.4,38,https://fastgpu.co/gpus/h100-sxm
+2026-12-31,H100 SXM,kilawatt,Kilawatt Cloud,on-demand,,2.45,2.45,2.45,38,https://fastgpu.co/gpus/h100-sxm
+2026-12-31,H100 SXM,gmi,GMI Cloud,on-demand,,2.6,2.6,2.6,38,https://fastgpu.co/gpus/h100-sxm
+2026-12-31,H100 SXM,openrelay,OpenRelay,on-demand,,2.6,2.6,2.6,38,https://fastgpu.co/gpus/h100-sxm
+2026-12-31,H100 SXM,fluence,Fluence,on-demand,,2.64,2.64,2.64,38,https://fastgpu.co/gpus/h100-sxm
+2026-12-31,H100 SXM,gpuwerk,GPUwerk,on-demand,EU-Central,2.69,2.69,2.69,38,https://fastgpu.co/gpus/h100-sxm
+2026-12-31,H100 SXM,northflank,Northflank,on-demand,,2.74,2.74,2.74,38,https://fastgpu.co/gpus/h100-sxm
+2026-12-31,H100 SXM,deepinfra,DeepInfra,on-demand,,2.9,2.9,2.9,38,https://fastgpu.co/gpus/h100-sxm
+2026-12-31,H100 SXM,upcloud,UpCloud,on-demand,"Helsinki, FI",2.99,2.99,2.99,38,https://fastgpu.co/gpus/h100-sxm
+2026-12-31,H100 SXM,thundercompute,Thunder Compute,on-demand,,3.2,3.2,3.2,38,https://fastgpu.co/gpus/h100-sxm
+2026-12-31,H100 SXM,massedcompute,Massed Compute,on-demand,,3.43,3.43,3.43,38,https://fastgpu.co/gpus/h100-sxm
+2026-12-31,H100 SXM,runcrate,Runcrate,on-demand,"Stockholm, Sweden",3.44,3.44,3.44,38,https://fastgpu.co/gpus/h100-sxm
+2026-12-31,H100 SXM,jarvislabs,Jarvis Labs,on-demand,,3.49,3.49,3.49,38,https://fastgpu.co/gpus/h100-sxm
+2026-12-31,H100 SXM,hyperstack,Hyperstack,on-demand,,3.84,3.84,3.84,38,https://fastgpu.co/gpus/h100-sxm
+2026-12-31,H100 SXM,together,Together AI,on-demand,,3.99,3.99,3.99,38,https://fastgpu.co/gpus/h100-sxm
+2026-12-31,H100 SXM,daytona,Daytona,on-demand,,4.29,4.29,4.29,38,https://fastgpu.co/gpus/h100-sxm
+2026-12-31,H100 SXM,modal,Modal,on-demand,,4.29,4.29,4.29,38,https://fastgpu.co/gpus/h100-sxm
+2026-12-31,H100 SXM,runpod,RunPod,on-demand,,4.39,4.39,4.39,38,https://fastgpu.co/gpus/h100-sxm
+2026-12-31,H100 SXM,paperspace,Paperspace,on-demand,,4.41,4.41,4.41,38,https://fastgpu.co/gpus/h100-sxm
+2026-12-31,H100 SXM,vultr,Vultr,on-demand,,4.45,4.45,4.45,38,https://fastgpu.co/gpus/h100-sxm
+2026-12-31,H100 SXM,crusoe,Crusoe,on-demand,,4.5,4.5,4.5,38,https://fastgpu.co/gpus/h100-sxm
+2026-12-31,H100 SXM,nebius,Nebius,on-demand,,4.5,4.5,4.5,38,https://fastgpu.co/gpus/h100-sxm
+2026-12-31,H100 SXM,lambdalabs,Lambda,on-demand,,4.59,4.59,4.59,38,https://fastgpu.co/gpus/h100-sxm
+2026-12-31,H100 SXM,everxcloud,EverXCloud,on-demand,,4.8,6.42,6.51,38,https://fastgpu.co/gpus/h100-sxm
+2026-12-31,H100 SXM,replicate,Replicate,on-demand,,5.49,5.49,5.49,38,https://fastgpu.co/gpus/h100-sxm
+2026-12-31,H100 SXM,verda,Verda,on-demand,,5.68,5.68,5.68,38,https://fastgpu.co/gpus/h100-sxm
+2026-12-31,H100 SXM,quantacloud,QuantaCloud,on-demand,,5.71,5.71,5.71,38,https://fastgpu.co/gpus/h100-sxm
+2026-12-31,H100 SXM,comfycloud,Comfy Cloud,on-demand,,6.23,6.23,6.23,38,https://fastgpu.co/gpus/h100-sxm
+2026-12-31,H100 SXM,baseten,Baseten,on-demand,,6.5,6.5,6.5,38,https://fastgpu.co/gpus/h100-sxm
+2026-12-31,H100 SXM,aws,AWS,on-demand,,6.88,6.88,6.88,38,https://fastgpu.co/gpus/h100-sxm
+2026-12-31,H100 SXM,runcomfy,RunComfy,on-demand,,7.49,7.49,7.49,38,https://fastgpu.co/gpus/h100-sxm
+2026-12-31,H100 SXM,oci,Oracle Cloud,on-demand,,10,10,10,38,https://fastgpu.co/gpus/h100-sxm
+2026-12-31,H100 SXM,gcp,Google Cloud,on-demand,,11.06,11.06,11.06,38,https://fastgpu.co/gpus/h100-sxm
+2026-12-31,H100 SXM,azure,Azure,on-demand,,12.29,12.29,12.29,38,https://fastgpu.co/gpus/h100-sxm
+2026-12-31,H100 SXM,impossiblecloud,Impossible Cloud,reserved,Europe,1.99,1.99,1.99,38,https://fastgpu.co/gpus/h100-sxm
+2026-12-31,H100 SXM,hyperstack,Hyperstack,reserved,,2.72,2.72,2.72,38,https://fastgpu.co/gpus/h100-sxm
+2026-12-31,H100 SXM,paperspace,Paperspace,reserved,,3.26,3.26,3.26,38,https://fastgpu.co/gpus/h100-sxm
+2026-12-31,H100 SXM,vast,Vast.ai,spot,,0.46,0.55,1.2,38,https://fastgpu.co/gpus/h100-sxm
+2026-12-31,H100 SXM,gcp,Google Cloud,spot,,1.3,1.3,1.3,38,https://fastgpu.co/gpus/h100-sxm
+2026-12-31,H100 SXM,upcloud,UpCloud,spot,"Helsinki, FI",1.5,1.5,1.5,38,https://fastgpu.co/gpus/h100-sxm
+2026-12-31,H100 SXM,jarvislabs,Jarvis Labs,spot,,1.54,1.54,1.54,38,https://fastgpu.co/gpus/h100-sxm
+2026-12-31,H100 SXM,lium,Lium,spot,,1.79,1.82,1.94,38,https://fastgpu.co/gpus/h100-sxm
+2026-12-31,H100 SXM,fluence,Fluence,spot,,1.93,1.96,1.98,38,https://fastgpu.co/gpus/h100-sxm
+2026-12-31,H100 SXM,together,Together AI,spot,,2,2,2,38,https://fastgpu.co/gpus/h100-sxm
+2026-12-31,H100 SXM,azure,Azure,spot,,2.27,2.27,2.27,38,https://fastgpu.co/gpus/h100-sxm
+2026-12-31,H100 SXM,verda,Verda,spot,,2.27,2.27,2.27,38,https://fastgpu.co/gpus/h100-sxm
+2026-12-31,H100 SXM,daytona,Daytona,spot,,2.47,2.47,2.47,38,https://fastgpu.co/gpus/h100-sxm
+2026-12-31,H100 SXM,aws,AWS,spot,,2.5,2.5,2.5,38,https://fastgpu.co/gpus/h100-sxm
+2026-12-31,H100 SXM,coreweave,CoreWeave,spot,,2.78,2.78,2.78,38,https://fastgpu.co/gpus/h100-sxm
+2026-12-31,H100 SXM,everxcloud,EverXCloud,spot,,3.2,3.2,3.2,38,https://fastgpu.co/gpus/h100-sxm
+2026-12-31,H200,runpod,RunPod,community,,3.59,3.59,3.59,38,https://fastgpu.co/gpus/h200
+2026-12-31,H200,everxcloud,EverXCloud,on-demand,,2.75,2.75,2.75,38,https://fastgpu.co/gpus/h200
+2026-12-31,H200,packet,Packet.ai,on-demand,"Longmont, United States",2.75,2.75,2.75,38,https://fastgpu.co/gpus/h200
+2026-12-31,H200,lium,Lium,on-demand,,2.79,3.35,3.4,38,https://fastgpu.co/gpus/h200
+2026-12-31,H200,vast,Vast.ai,on-demand,,3.07,3.17,3.34,38,https://fastgpu.co/gpus/h200
+2026-12-31,H200,northflank,Northflank,on-demand,,3.14,3.14,3.14,38,https://fastgpu.co/gpus/h200
+2026-12-31,H200,gmi,GMI Cloud,on-demand,,3.2,3.2,3.2,38,https://fastgpu.co/gpus/h200
+2026-12-31,H200,deepinfra,DeepInfra,on-demand,,3.49,3.49,3.49,38,https://fastgpu.co/gpus/h200
+2026-12-31,H200,gpuwerk,GPUwerk,on-demand,EU-Central,3.49,3.49,3.49,38,https://fastgpu.co/gpus/h200
+2026-12-31,H200,cloudrift,CloudRift,on-demand,,3.5,3.5,3.5,38,https://fastgpu.co/gpus/h200
+2026-12-31,H200,hostinger,Hostinger,on-demand,,3.58,3.58,3.58,38,https://fastgpu.co/gpus/h200
+2026-12-31,H200,fluence,Fluence,on-demand,,3.59,3.59,3.59,38,https://fastgpu.co/gpus/h200
+2026-12-31,H200,theta,Theta EdgeCloud,on-demand,,3.69,3.69,3.69,38,https://fastgpu.co/gpus/h200
+2026-12-31,H200,quantacloud,QuantaCloud,on-demand,,3.91,3.91,3.91,38,https://fastgpu.co/gpus/h200
+2026-12-31,H200,massedcompute,Massed Compute,on-demand,,3.95,3.95,3.95,38,https://fastgpu.co/gpus/h200
+2026-12-31,H200,paperspace,Paperspace,on-demand,,4.47,4.47,4.47,38,https://fastgpu.co/gpus/h200
+2026-12-31,H200,jarvislabs,Jarvis Labs,on-demand,,4.59,4.59,4.59,38,https://fastgpu.co/gpus/h200
+2026-12-31,H200,runcrate,Runcrate,on-demand,"Frankfurt, Germany",4.67,4.67,4.67,38,https://fastgpu.co/gpus/h200
+2026-12-31,H200,daytona,Daytona,on-demand,,4.99,4.99,4.99,38,https://fastgpu.co/gpus/h200
+2026-12-31,H200,modal,Modal,on-demand,,4.99,4.99,4.99,38,https://fastgpu.co/gpus/h200
+2026-12-31,H200,hyperstack,Hyperstack,on-demand,,5,5,5,38,https://fastgpu.co/gpus/h200
+2026-12-31,H200,kilawatt,Kilawatt Cloud,on-demand,,5.2,5.2,5.2,38,https://fastgpu.co/gpus/h200
+2026-12-31,H200,runpod,RunPod,on-demand,,5.29,5.29,5.29,38,https://fastgpu.co/gpus/h200
+2026-12-31,H200,crusoe,Crusoe,on-demand,,5.4,5.4,5.4,38,https://fastgpu.co/gpus/h200
+2026-12-31,H200,nebius,Nebius,on-demand,,5.4,5.4,5.4,38,https://fastgpu.co/gpus/h200
+2026-12-31,H200,replicate,Replicate,on-demand,,5.49,5.49,5.49,38,https://fastgpu.co/gpus/h200
+2026-12-31,H200,together,Together AI,on-demand,,5.99,5.99,5.99,38,https://fastgpu.co/gpus/h200
+2026-12-31,H200,ovhcloud,OVHcloud,on-demand,,6.2,6.2,6.2,38,https://fastgpu.co/gpus/h200
+2026-12-31,H200,comfycloud,Comfy Cloud,on-demand,,7.71,7.71,7.71,38,https://fastgpu.co/gpus/h200
+2026-12-31,H200,aws,AWS,on-demand,,7.91,7.91,7.91,38,https://fastgpu.co/gpus/h200
+2026-12-31,H200,verda,Verda,on-demand,,7.98,7.98,7.98,38,https://fastgpu.co/gpus/h200
+2026-12-31,H200,runcomfy,RunComfy,on-demand,,9.59,9.59,9.59,38,https://fastgpu.co/gpus/h200
+2026-12-31,H200,oci,Oracle Cloud,on-demand,,10,10,10,38,https://fastgpu.co/gpus/h200
+2026-12-31,H200,azure,Azure,on-demand,,10.6,10.6,10.6,38,https://fastgpu.co/gpus/h200
+2026-12-31,H200,hyperstack,Hyperstack,reserved,,2.79,2.79,2.79,38,https://fastgpu.co/gpus/h200
+2026-12-31,H200,cloudrift,CloudRift,reserved,,2.98,2.98,2.98,38,https://fastgpu.co/gpus/h200
+2026-12-31,H200,impossiblecloud,Impossible Cloud,reserved,Europe,3.05,3.05,3.05,38,https://fastgpu.co/gpus/h200
+2026-12-31,H200,paperspace,Paperspace,reserved,,3.4,3.4,3.4,38,https://fastgpu.co/gpus/h200
+2026-12-31,H200,liquidweb,Liquid Web,reserved,,4.38,4.38,4.38,38,https://fastgpu.co/gpus/h200
+2026-12-31,H200,unihost,Unihost,reserved,NL,5.23,5.24,5.26,38,https://fastgpu.co/gpus/h200
+2026-12-31,H200,vast,Vast.ai,spot,,0.66,0.73,1.43,38,https://fastgpu.co/gpus/h200
+2026-12-31,H200,aws,AWS,spot,,2.03,2.05,2.06,38,https://fastgpu.co/gpus/h200
+2026-12-31,H200,fluence,Fluence,spot,,2.15,2.68,2.78,38,https://fastgpu.co/gpus/h200
+2026-12-31,H200,jarvislabs,Jarvis Labs,spot,,2.29,2.29,2.29,38,https://fastgpu.co/gpus/h200
+2026-12-31,H200,daytona,Daytona,spot,,2.87,2.87,2.87,38,https://fastgpu.co/gpus/h200
+2026-12-31,H200,coreweave,CoreWeave,spot,,2.96,2.96,2.96,38,https://fastgpu.co/gpus/h200
+2026-12-31,H200,together,Together AI,spot,,3,3,3,38,https://fastgpu.co/gpus/h200
+2026-12-31,H200,verda,Verda,spot,,3.19,3.19,3.19,38,https://fastgpu.co/gpus/h200
+2026-12-31,H200,lium,Lium,spot,,4.25,4.25,4.25,38,https://fastgpu.co/gpus/h200
+2026-12-31,H200,azure,Azure,spot,,10.6,10.6,10.6,38,https://fastgpu.co/gpus/h200
+2026-12-31,RTX 4090,runpod,RunPod,community,,0.34,0.34,0.34,38,https://fastgpu.co/gpus/rtx-4090
+2026-12-31,RTX 4090,salad,SaladCloud,community,,0.44,0.44,0.44,38,https://fastgpu.co/gpus/rtx-4090
+2026-12-31,RTX 4090,packet,Packet.ai,on-demand,"Amsterdam, Netherlands",0.17,0.17,0.17,38,https://fastgpu.co/gpus/rtx-4090
+2026-12-31,RTX 4090,clore,Clore.ai,on-demand,,0.24,0.24,0.24,37,https://fastgpu.co/gpus/rtx-4090
+2026-12-31,RTX 4090,octaspace,OctaSpace,on-demand,,0.25,0.25,0.25,38,https://fastgpu.co/gpus/rtx-4090
+2026-12-31,RTX 4090,lium,Lium,on-demand,,0.27,0.3,0.31,38,https://fastgpu.co/gpus/rtx-4090
+2026-12-31,RTX 4090,fluence,Fluence,on-demand,,0.3,0.33,0.42,38,https://fastgpu.co/gpus/rtx-4090
+2026-12-31,RTX 4090,vast,Vast.ai,on-demand,,0.31,0.33,0.38,38,https://fastgpu.co/gpus/rtx-4090
+2026-12-31,RTX 4090,openrelay,OpenRelay,on-demand,,0.35,0.35,0.35,38,https://fastgpu.co/gpus/rtx-4090
+2026-12-31,RTX 4090,cloudrift,CloudRift,on-demand,,0.36,0.38,0.39,38,https://fastgpu.co/gpus/rtx-4090
+2026-12-31,RTX 4090,simplepod,SimplePod.ai,on-demand,,0.38,0.38,0.4,38,https://fastgpu.co/gpus/rtx-4090
+2026-12-31,RTX 4090,hostinger,Hostinger,on-demand,,0.42,0.42,0.42,38,https://fastgpu.co/gpus/rtx-4090
+2026-12-31,RTX 4090,runcrate,Runcrate,on-demand,,0.43,0.43,0.43,7,https://fastgpu.co/gpus/rtx-4090
+2026-12-31,RTX 4090,runcrate,Runcrate,on-demand,"Athens, Greece",0.43,0.43,0.43,21,https://fastgpu.co/gpus/rtx-4090
+2026-12-31,RTX 4090,runcrate,Runcrate,on-demand,"Lisbon, Portugal",0.43,0.43,0.43,5,https://fastgpu.co/gpus/rtx-4090
+2026-12-31,RTX 4090,everxcloud,EverXCloud,on-demand,,0.48,0.63,0.66,35,https://fastgpu.co/gpus/rtx-4090
+2026-12-31,RTX 4090,gpuwerk,GPUwerk,on-demand,EU-Central,0.49,0.49,0.49,38,https://fastgpu.co/gpus/rtx-4090
+2026-12-31,RTX 4090,runcrate,Runcrate,on-demand,"Seoul, South Korea",0.51,0.51,0.51,1,https://fastgpu.co/gpus/rtx-4090
+2026-12-31,RTX 4090,runcrate,Runcrate,on-demand,"Bratislava, Slovakia",0.72,0.72,0.72,4,https://fastgpu.co/gpus/rtx-4090
+2026-12-31,RTX 4090,runpod,RunPod,on-demand,,0.89,0.89,0.89,38,https://fastgpu.co/gpus/rtx-4090
+2026-12-31,RTX 4090,daytona,Daytona,on-demand,,0.99,0.99,0.99,38,https://fastgpu.co/gpus/rtx-4090
+2026-12-31,RTX 4090,packet,Packet.ai,reserved,"Amsterdam, Netherlands",0.16,0.16,0.16,38,https://fastgpu.co/gpus/rtx-4090
+2026-12-31,RTX 4090,cloudrift,CloudRift,reserved,,0.31,0.31,0.31,38,https://fastgpu.co/gpus/rtx-4090
+2026-12-31,RTX 4090,hostkey,HOSTKEY,reserved,,0.45,0.45,0.45,38,https://fastgpu.co/gpus/rtx-4090
+2026-12-31,RTX 4090,maxcloudon,MaxCloudON,reserved,,0.55,0.55,0.55,38,https://fastgpu.co/gpus/rtx-4090
+2026-12-31,RTX 4090,hostease,Hostease,reserved,"Dallas, US",0.69,0.69,0.69,38,https://fastgpu.co/gpus/rtx-4090
+2026-12-31,RTX 4090,unihost,Unihost,reserved,NL,0.71,0.71,0.71,38,https://fastgpu.co/gpus/rtx-4090
+2026-12-31,RTX 4090,databasemart,Database Mart,reserved,,0.75,0.75,0.75,38,https://fastgpu.co/gpus/rtx-4090
+2026-12-31,RTX 4090,vast,Vast.ai,spot,,0.14,0.18,0.22,38,https://fastgpu.co/gpus/rtx-4090
+2026-12-31,RTX 4090,salad,SaladCloud,spot,,0.16,0.16,0.16,38,https://fastgpu.co/gpus/rtx-4090
+2026-12-31,RTX 4090,lium,Lium,spot,,0.3,0.3,0.3,38,https://fastgpu.co/gpus/rtx-4090
+2026-12-31,RTX 4090,fluence,Fluence,spot,,0.33,0.33,0.33,5,https://fastgpu.co/gpus/rtx-4090
+2026-12-31,RTX 4090,daytona,Daytona,spot,,0.57,0.57,0.57,38,https://fastgpu.co/gpus/rtx-4090
+2026-12-30,A100 80GB,runpod,RunPod,community,,1.19,1.39,1.39,90,https://fastgpu.co/gpus/a100-80gb
+2026-12-30,A100 80GB,clore,Clore.ai,on-demand,,0.35,0.35,0.35,40,https://fastgpu.co/gpus/a100-80gb
+2026-12-30,A100 80GB,vast,Vast.ai,on-demand,,0.65,0.76,0.87,90,https://fastgpu.co/gpus/a100-80gb
+2026-12-30,A100 80GB,packet,Packet.ai,on-demand,,0.79,0.79,0.79,19,https://fastgpu.co/gpus/a100-80gb
+2026-12-30,A100 80GB,packet,Packet.ai,on-demand,"Reading, United Kingdom",0.79,0.81,1.43,71,https://fastgpu.co/gpus/a100-80gb
+2026-12-30,A100 80GB,lium,Lium,on-demand,,0.8,0.8,0.81,90,https://fastgpu.co/gpus/a100-80gb
+2026-12-30,A100 80GB,fluence,Fluence,on-demand,,0.88,0.95,1.49,90,https://fastgpu.co/gpus/a100-80gb
+2026-12-30,A100 80GB,thundercompute,Thunder Compute,on-demand,,1.09,1.09,1.09,90,https://fastgpu.co/gpus/a100-80gb
+2026-12-30,A100 80GB,openrelay,OpenRelay,on-demand,,1.1,1.1,1.1,90,https://fastgpu.co/gpus/a100-80gb
+2026-12-30,A100 80GB,runcrate,Runcrate,on-demand,"San Antonio, TX, United States",1.15,1.15,1.16,28,https://fastgpu.co/gpus/a100-80gb
+2026-12-30,A100 80GB,runcrate,Runcrate,on-demand,"Las Vegas, NV, United States",1.25,1.25,1.25,6,https://fastgpu.co/gpus/a100-80gb
+2026-12-30,A100 80GB,gpuwerk,GPUwerk,on-demand,EU-Central,1.39,1.39,1.39,90,https://fastgpu.co/gpus/a100-80gb
+2026-12-30,A100 80GB,massedcompute,Massed Compute,on-demand,,1.39,1.39,1.39,90,https://fastgpu.co/gpus/a100-80gb
+2026-12-30,A100 80GB,quantacloud,QuantaCloud,on-demand,,1.39,1.45,1.55,90,https://fastgpu.co/gpus/a100-80gb
+2026-12-30,A100 80GB,hyperstack,Hyperstack,on-demand,,1.4,1.4,1.4,90,https://fastgpu.co/gpus/a100-80gb
+2026-12-30,A100 80GB,deepinfra,DeepInfra,on-demand,,1.49,1.49,1.49,90,https://fastgpu.co/gpus/a100-80gb
+2026-12-30,A100 80GB,jarvislabs,Jarvis Labs,on-demand,,1.49,1.49,1.49,57,https://fastgpu.co/gpus/a100-80gb
+2026-12-30,A100 80GB,everxcloud,EverXCloud,on-demand,,1.54,1.54,1.58,90,https://fastgpu.co/gpus/a100-80gb
+2026-12-30,A100 80GB,runcrate,Runcrate,on-demand,Global,1.58,1.58,1.58,49,https://fastgpu.co/gpus/a100-80gb
+2026-12-30,A100 80GB,hostinger,Hostinger,on-demand,,1.61,1.61,1.61,90,https://fastgpu.co/gpus/a100-80gb
+2026-12-30,A100 80GB,northflank,Northflank,on-demand,,1.76,1.76,1.76,90,https://fastgpu.co/gpus/a100-80gb
+2026-12-30,A100 80GB,verda,Verda,on-demand,,1.91,1.93,1.98,90,https://fastgpu.co/gpus/a100-80gb
+2026-12-30,A100 80GB,theta,Theta EdgeCloud,on-demand,,1.99,1.99,1.99,90,https://fastgpu.co/gpus/a100-80gb
+2026-12-30,A100 80GB,crusoe,Crusoe,on-demand,,2,2,2,90,https://fastgpu.co/gpus/a100-80gb
+2026-12-30,A100 80GB,runcrate,Runcrate,on-demand,"Denver, CO, United States",2.05,2.05,2.05,7,https://fastgpu.co/gpus/a100-80gb
+2026-12-30,A100 80GB,runpod,RunPod,on-demand,,2.09,2.12,2.19,90,https://fastgpu.co/gpus/a100-80gb
+2026-12-30,A100 80GB,vultr,Vultr,on-demand,,2.4,2.4,2.4,80,https://fastgpu.co/gpus/a100-80gb
+2026-12-30,A100 80GB,vultr,Vultr,on-demand,ewr,2.4,2.4,2.4,10,https://fastgpu.co/gpus/a100-80gb
+2026-12-30,A100 80GB,cherryservers,Cherry Servers,on-demand,"Lithuania, LT",2.45,2.45,2.45,90,https://fastgpu.co/gpus/a100-80gb
+2026-12-30,A100 80GB,modal,Modal,on-demand,,2.69,2.69,2.69,90,https://fastgpu.co/gpus/a100-80gb
+2026-12-30,A100 80GB,ovhcloud,OVHcloud,on-demand,,3.07,3.07,3.07,90,https://fastgpu.co/gpus/a100-80gb
+2026-12-30,A100 80GB,lambdalabs,Lambda,on-demand,,3.19,3.19,3.19,90,https://fastgpu.co/gpus/a100-80gb
+2026-12-30,A100 80GB,aws,AWS,on-demand,,3.43,3.43,3.43,90,https://fastgpu.co/gpus/a100-80gb
+2026-12-30,A100 80GB,azure,Azure,on-demand,,3.67,3.67,3.67,90,https://fastgpu.co/gpus/a100-80gb
+2026-12-30,A100 80GB,oci,Oracle Cloud,on-demand,,4,4,4,90,https://fastgpu.co/gpus/a100-80gb
+2026-12-30,A100 80GB,runcomfy,RunComfy,on-demand,,4.99,4.99,4.99,90,https://fastgpu.co/gpus/a100-80gb
+2026-12-30,A100 80GB,replicate,Replicate,on-demand,,5.04,5.04,5.04,90,https://fastgpu.co/gpus/a100-80gb
+2026-12-30,A100 80GB,gcp,Google Cloud,on-demand,,5.07,5.07,5.07,90,https://fastgpu.co/gpus/a100-80gb
+2026-12-30,A100 80GB,hyperstack,Hyperstack,reserved,,0.95,0.95,0.95,90,https://fastgpu.co/gpus/a100-80gb
+2026-12-30,A100 80GB,packet,Packet.ai,reserved,,1.29,1.29,1.29,19,https://fastgpu.co/gpus/a100-80gb
+2026-12-30,A100 80GB,packet,Packet.ai,reserved,"Reading, United Kingdom",1.29,1.29,1.29,71,https://fastgpu.co/gpus/a100-80gb
+2026-12-30,A100 80GB,databasemart,Database Mart,reserved,,2.33,2.33,2.33,90,https://fastgpu.co/gpus/a100-80gb
+2026-12-30,A100 80GB,vast,Vast.ai,spot,,0.14,0.14,0.15,90,https://fastgpu.co/gpus/a100-80gb
+2026-12-30,A100 80GB,lium,Lium,spot,,0.5,0.54,0.7,90,https://fastgpu.co/gpus/a100-80gb
+2026-12-30,A100 80GB,fluence,Fluence,spot,,0.55,0.58,0.72,90,https://fastgpu.co/gpus/a100-80gb
+2026-12-30,A100 80GB,azure,Azure,spot,,0.68,0.68,0.68,90,https://fastgpu.co/gpus/a100-80gb
+2026-12-30,A100 80GB,verda,Verda,spot,,0.76,0.77,0.79,90,https://fastgpu.co/gpus/a100-80gb
+2026-12-30,A100 80GB,jarvislabs,Jarvis Labs,spot,,0.89,0.89,0.89,57,https://fastgpu.co/gpus/a100-80gb
+2026-12-30,A100 80GB,hyperstack,Hyperstack,spot,,1.08,1.08,1.08,90,https://fastgpu.co/gpus/a100-80gb
+2026-12-30,A100 80GB,everxcloud,EverXCloud,spot,,1.09,1.15,1.17,86,https://fastgpu.co/gpus/a100-80gb
+2026-12-30,A100 80GB,coreweave,CoreWeave,spot,,1.38,1.38,1.38,90,https://fastgpu.co/gpus/a100-80gb
+2026-12-30,A100 80GB,vultr,Vultr,spot,,1.49,1.49,1.49,90,https://fastgpu.co/gpus/a100-80gb
+2026-12-30,A100 80GB,gcp,Google Cloud,spot,,1.81,1.81,1.81,90,https://fastgpu.co/gpus/a100-80gb
+2026-12-30,A100 80GB,aws,AWS,spot,,1.83,1.83,1.84,90,https://fastgpu.co/gpus/a100-80gb
+2026-12-30,B200,runpod,RunPod,community,,5.98,5.98,5.98,90,https://fastgpu.co/gpus/b200
+2026-12-30,B200,packet,Packet.ai,on-demand,"Los Angeles, United States",3.99,3.99,3.99,90,https://fastgpu.co/gpus/b200
+2026-12-30,B200,deepinfra,DeepInfra,on-demand,,4.89,4.89,4.89,90,https://fastgpu.co/gpus/b200
+2026-12-30,B200,gmi,GMI Cloud,on-demand,,5,5,5,90,https://fastgpu.co/gpus/b200
+2026-12-30,B200,gpuwerk,GPUwerk,on-demand,EU-Central,5.49,5.49,5.49,90,https://fastgpu.co/gpus/b200
+2026-12-30,B200,northflank,Northflank,on-demand,,5.87,5.87,5.87,90,https://fastgpu.co/gpus/b200
+2026-12-30,B200,vast,Vast.ai,on-demand,,6.24,6.28,6.9,90,https://fastgpu.co/gpus/b200
+2026-12-30,B200,upcloud,UpCloud,on-demand,"Helsinki, FI",6.99,6.99,6.99,90,https://fastgpu.co/gpus/b200
+2026-12-30,B200,hyperstack,Hyperstack,on-demand,,7,7,7,90,https://fastgpu.co/gpus/b200
+2026-12-30,B200,lium,Lium,on-demand,,7.25,8.75,9.75,10,https://fastgpu.co/gpus/b200
+2026-12-30,B200,fluence,Fluence,on-demand,,7.36,7.94,12.1,90,https://fastgpu.co/gpus/b200
+2026-12-30,B200,daytona,Daytona,on-demand,,7.49,7.49,7.49,14,https://fastgpu.co/gpus/b200
+2026-12-30,B200,modal,Modal,on-demand,,7.49,7.49,7.49,90,https://fastgpu.co/gpus/b200
+2026-12-30,B200,openrelay,OpenRelay,on-demand,,7.5,7.5,7.5,90,https://fastgpu.co/gpus/b200
+2026-12-30,B200,lambdalabs,Lambda,on-demand,,7.69,7.69,7.69,90,https://fastgpu.co/gpus/b200
+2026-12-30,B200,hostinger,Hostinger,on-demand,,7.97,7.97,7.97,90,https://fastgpu.co/gpus/b200
+2026-12-30,B200,jarvislabs,Jarvis Labs,on-demand,,7.99,7.99,7.99,57,https://fastgpu.co/gpus/b200
+2026-12-30,B200,vultr,Vultr,on-demand,,8.49,8.49,8.49,90,https://fastgpu.co/gpus/b200
+2026-12-30,B200,crusoe,Crusoe,on-demand,,8.5,8.5,8.5,90,https://fastgpu.co/gpus/b200
+2026-12-30,B200,nebius,Nebius,on-demand,,8.5,8.5,8.5,90,https://fastgpu.co/gpus/b200
+2026-12-30,B200,verda,Verda,on-demand,,8.67,8.8,9.03,90,https://fastgpu.co/gpus/b200
+2026-12-30,B200,quantacloud,QuantaCloud,on-demand,,8.7,8.84,9.06,90,https://fastgpu.co/gpus/b200
+2026-12-30,B200,runpod,RunPod,on-demand,,8.99,8.99,8.99,90,https://fastgpu.co/gpus/b200
+2026-12-30,B200,together,Together AI,on-demand,,9.29,9.29,9.29,90,https://fastgpu.co/gpus/b200
+2026-12-30,B200,runcrate,Runcrate,on-demand,"Ashburn, VA, United States",9.59,9.59,9.59,4,https://fastgpu.co/gpus/b200
+2026-12-30,B200,baseten,Baseten,on-demand,,9.98,9.98,9.98,90,https://fastgpu.co/gpus/b200
+2026-12-30,B200,comfycloud,Comfy Cloud,on-demand,,11.23,11.23,11.23,90,https://fastgpu.co/gpus/b200
+2026-12-30,B200,everxcloud,EverXCloud,on-demand,,11.63,11.82,12.1,86,https://fastgpu.co/gpus/b200
+2026-12-30,B200,runcrate,Runcrate,on-demand,"Helsinki, Finland",13.44,13.67,14,86,https://fastgpu.co/gpus/b200
+2026-12-30,B200,oci,Oracle Cloud,on-demand,,14,14,14,90,https://fastgpu.co/gpus/b200
+2026-12-30,B200,aws,AWS,on-demand,,14.24,14.24,14.24,90,https://fastgpu.co/gpus/b200
+2026-12-30,B200,packet,Packet.ai,reserved,"Los Angeles, United States",3.75,3.75,3.75,90,https://fastgpu.co/gpus/b200
+2026-12-30,B200,impossiblecloud,Impossible Cloud,reserved,North America,4.78,4.78,4.78,90,https://fastgpu.co/gpus/b200
+2026-12-30,B200,hyperstack,Hyperstack,reserved,,5.1,5.1,5.1,90,https://fastgpu.co/gpus/b200
+2026-12-30,B200,gcp,Google Cloud,reserved,,14.25,14.25,14.25,90,https://fastgpu.co/gpus/b200
+2026-12-30,B200,gcp,Google Cloud,spot,,1.74,1.74,1.74,90,https://fastgpu.co/gpus/b200
+2026-12-30,B200,upcloud,UpCloud,spot,"Piteå, SE",2.99,2.99,2.99,90,https://fastgpu.co/gpus/b200
+2026-12-30,B200,vultr,Vultr,spot,,3.2,3.2,3.2,90,https://fastgpu.co/gpus/b200
+2026-12-30,B200,verda,Verda,spot,,3.47,3.52,3.61,90,https://fastgpu.co/gpus/b200
+2026-12-30,B200,jarvislabs,Jarvis Labs,spot,,3.99,3.99,3.99,57,https://fastgpu.co/gpus/b200
+2026-12-30,B200,lium,Lium,spot,,4,4,4,5,https://fastgpu.co/gpus/b200
+2026-12-30,B200,daytona,Daytona,spot,,4.3,4.3,4.3,14,https://fastgpu.co/gpus/b200
+2026-12-30,B200,vast,Vast.ai,spot,,4.38,4.66,6.25,90,https://fastgpu.co/gpus/b200
+2026-12-30,B200,together,Together AI,spot,,4.65,4.65,4.65,90,https://fastgpu.co/gpus/b200
+2026-12-30,B200,everxcloud,EverXCloud,spot,,4.78,4.93,5.05,86,https://fastgpu.co/gpus/b200
+2026-12-30,B200,fluence,Fluence,spot,,4.78,4.93,6.76,90,https://fastgpu.co/gpus/b200
+2026-12-30,B200,coreweave,CoreWeave,spot,,5.01,5.01,5.01,90,https://fastgpu.co/gpus/b200
+2026-12-30,B200,aws,AWS,spot,,5.1,5.15,5.21,90,https://fastgpu.co/gpus/b200
+2026-12-30,H100 SXM,runpod,RunPod,community,,2.69,2.69,2.69,90,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,octaspace,OctaSpace,on-demand,,1.48,1.48,1.48,35,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,vast,Vast.ai,on-demand,,1.6,2.53,4.77,85,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,voltagepark,Voltage Park,on-demand,,1.99,1.99,1.99,90,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,fluence,Fluence,on-demand,,2.23,3.1,4.5,90,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,theta,Theta EdgeCloud,on-demand,,2.29,2.29,2.29,90,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,lium,Lium,on-demand,,2.4,2.48,3.75,90,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,kilawatt,Kilawatt Cloud,on-demand,,2.45,2.45,2.45,90,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,gmi,GMI Cloud,on-demand,,2.6,2.6,2.6,90,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,openrelay,OpenRelay,on-demand,,2.6,2.6,2.6,90,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,gpuwerk,GPUwerk,on-demand,EU-Central,2.69,2.69,2.69,90,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,northflank,Northflank,on-demand,,2.74,2.74,2.74,90,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,runcrate,Runcrate,on-demand,"Des Moines, IA, United States",2.89,3.02,3.04,26,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,deepinfra,DeepInfra,on-demand,,2.9,2.9,2.9,90,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,upcloud,UpCloud,on-demand,"Helsinki, FI",2.99,2.99,2.99,90,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,thundercompute,Thunder Compute,on-demand,,3.2,3.2,3.2,90,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,massedcompute,Massed Compute,on-demand,,3.43,3.43,3.43,90,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,runcrate,Runcrate,on-demand,"Stockholm, Sweden",3.44,3.44,3.44,35,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,jarvislabs,Jarvis Labs,on-demand,,3.49,3.49,3.49,57,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,hyperstack,Hyperstack,on-demand,,3.84,3.84,3.84,90,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,together,Together AI,on-demand,,3.99,3.99,3.99,90,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,daytona,Daytona,on-demand,,4.29,4.29,4.29,90,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,modal,Modal,on-demand,,4.29,4.29,4.29,90,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,runpod,RunPod,on-demand,,4.39,4.39,4.39,90,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,paperspace,Paperspace,on-demand,,4.41,4.41,4.41,90,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,vultr,Vultr,on-demand,,4.45,4.45,4.45,90,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,crusoe,Crusoe,on-demand,,4.5,4.5,4.5,90,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,nebius,Nebius,on-demand,,4.5,4.5,4.5,90,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,lambdalabs,Lambda,on-demand,,4.59,4.59,4.59,90,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,everxcloud,EverXCloud,on-demand,,4.8,5.35,6.51,90,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,replicate,Replicate,on-demand,,5.49,5.49,5.49,90,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,verda,Verda,on-demand,,5.68,5.68,5.68,90,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,quantacloud,QuantaCloud,on-demand,,5.71,5.71,5.71,90,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,comfycloud,Comfy Cloud,on-demand,,6.23,6.23,6.23,90,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,runcrate,Runcrate,on-demand,"Atlanta, GA, United States",6.24,6.24,6.24,28,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,baseten,Baseten,on-demand,,6.5,6.5,6.5,90,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,aws,AWS,on-demand,,6.88,6.88,6.88,90,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,runcomfy,RunComfy,on-demand,,7.49,7.49,7.49,90,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,runcrate,Runcrate,on-demand,Finland,8.31,8.31,8.31,1,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,oci,Oracle Cloud,on-demand,,10,10,10,90,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,gcp,Google Cloud,on-demand,,11.06,11.06,11.06,90,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,azure,Azure,on-demand,,12.29,12.29,12.29,86,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,impossiblecloud,Impossible Cloud,reserved,Europe,1.99,1.99,1.99,90,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,hyperstack,Hyperstack,reserved,,2.72,2.72,2.72,90,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,paperspace,Paperspace,reserved,,3.26,3.26,3.26,90,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,vast,Vast.ai,spot,,0.35,0.74,2.62,85,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,gcp,Google Cloud,spot,,1.3,1.3,1.3,90,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,fluence,Fluence,spot,,1.43,1.97,2.2,90,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,upcloud,UpCloud,spot,"Helsinki, FI",1.5,1.5,1.5,90,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,jarvislabs,Jarvis Labs,spot,,1.54,1.54,1.54,57,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,lium,Lium,spot,,1.75,1.84,1.95,88,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,together,Together AI,spot,,2,2,2,90,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,azure,Azure,spot,,2.27,2.27,2.27,86,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,verda,Verda,spot,,2.27,2.27,2.27,90,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,daytona,Daytona,spot,,2.47,2.47,2.47,90,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,aws,AWS,spot,,2.5,2.5,2.5,90,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,coreweave,CoreWeave,spot,,2.78,2.78,2.78,90,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H100 SXM,everxcloud,EverXCloud,spot,,3.2,3.2,3.2,86,https://fastgpu.co/gpus/h100-sxm
+2026-12-30,H200,runpod,RunPod,community,,3.59,3.59,3.59,90,https://fastgpu.co/gpus/h200
+2026-12-30,H200,everxcloud,EverXCloud,on-demand,,2.75,2.75,2.75,90,https://fastgpu.co/gpus/h200
+2026-12-30,H200,packet,Packet.ai,on-demand,,2.75,2.75,2.75,1,https://fastgpu.co/gpus/h200
+2026-12-30,H200,packet,Packet.ai,on-demand,"Longmont, United States",2.75,2.75,2.75,89,https://fastgpu.co/gpus/h200
+2026-12-30,H200,vast,Vast.ai,on-demand,,3.07,3.2,3.34,90,https://fastgpu.co/gpus/h200
+2026-12-30,H200,northflank,Northflank,on-demand,,3.14,3.14,3.14,90,https://fastgpu.co/gpus/h200
+2026-12-30,H200,gmi,GMI Cloud,on-demand,,3.2,3.2,3.2,90,https://fastgpu.co/gpus/h200
+2026-12-30,H200,lium,Lium,on-demand,,3.39,3.45,3.66,90,https://fastgpu.co/gpus/h200
+2026-12-30,H200,deepinfra,DeepInfra,on-demand,,3.49,3.49,3.49,90,https://fastgpu.co/gpus/h200
+2026-12-30,H200,gpuwerk,GPUwerk,on-demand,EU-Central,3.49,3.49,3.49,90,https://fastgpu.co/gpus/h200
+2026-12-30,H200,cloudrift,CloudRift,on-demand,,3.5,3.5,3.5,57,https://fastgpu.co/gpus/h200
+2026-12-30,H200,hostinger,Hostinger,on-demand,,3.58,3.58,3.58,90,https://fastgpu.co/gpus/h200
+2026-12-30,H200,fluence,Fluence,on-demand,,3.59,3.59,3.59,90,https://fastgpu.co/gpus/h200
+2026-12-30,H200,theta,Theta EdgeCloud,on-demand,,3.69,3.69,3.69,90,https://fastgpu.co/gpus/h200
+2026-12-30,H200,runpod,RunPod,on-demand,,3.79,5.24,5.29,90,https://fastgpu.co/gpus/h200
+2026-12-30,H200,quantacloud,QuantaCloud,on-demand,,3.91,7.42,8.01,90,https://fastgpu.co/gpus/h200
+2026-12-30,H200,massedcompute,Massed Compute,on-demand,,3.95,3.95,3.95,90,https://fastgpu.co/gpus/h200
+2026-12-30,H200,paperspace,Paperspace,on-demand,,4.47,4.47,4.47,90,https://fastgpu.co/gpus/h200
+2026-12-30,H200,jarvislabs,Jarvis Labs,on-demand,,4.59,4.59,4.59,57,https://fastgpu.co/gpus/h200
+2026-12-30,H200,runcrate,Runcrate,on-demand,"Frankfurt, Germany",4.67,4.67,4.67,90,https://fastgpu.co/gpus/h200
+2026-12-30,H200,daytona,Daytona,on-demand,,4.99,4.99,4.99,90,https://fastgpu.co/gpus/h200
+2026-12-30,H200,modal,Modal,on-demand,,4.99,4.99,4.99,90,https://fastgpu.co/gpus/h200
+2026-12-30,H200,hyperstack,Hyperstack,on-demand,,5,5,5,90,https://fastgpu.co/gpus/h200
+2026-12-30,H200,kilawatt,Kilawatt Cloud,on-demand,,5.2,5.2,5.2,90,https://fastgpu.co/gpus/h200
+2026-12-30,H200,crusoe,Crusoe,on-demand,,5.4,5.4,5.4,90,https://fastgpu.co/gpus/h200
+2026-12-30,H200,nebius,Nebius,on-demand,,5.4,5.4,5.4,90,https://fastgpu.co/gpus/h200
+2026-12-30,H200,replicate,Replicate,on-demand,,5.49,5.49,5.49,90,https://fastgpu.co/gpus/h200
+2026-12-30,H200,together,Together AI,on-demand,,5.99,5.99,5.99,90,https://fastgpu.co/gpus/h200
+2026-12-30,H200,ovhcloud,OVHcloud,on-demand,,6.2,6.2,6.2,90,https://fastgpu.co/gpus/h200
+2026-12-30,H200,comfycloud,Comfy Cloud,on-demand,,7.71,7.71,7.71,90,https://fastgpu.co/gpus/h200
+2026-12-30,H200,aws,AWS,on-demand,,7.91,7.91,7.91,90,https://fastgpu.co/gpus/h200
+2026-12-30,H200,verda,Verda,on-demand,,7.98,7.98,7.98,90,https://fastgpu.co/gpus/h200
+2026-12-30,H200,runcomfy,RunComfy,on-demand,,9.59,9.59,9.59,90,https://fastgpu.co/gpus/h200
+2026-12-30,H200,oci,Oracle Cloud,on-demand,,10,10,10,90,https://fastgpu.co/gpus/h200
+2026-12-30,H200,azure,Azure,on-demand,,10.6,10.6,10.6,90,https://fastgpu.co/gpus/h200
+2026-12-30,H200,hyperstack,Hyperstack,reserved,,2.79,2.79,2.79,90,https://fastgpu.co/gpus/h200
+2026-12-30,H200,cloudrift,CloudRift,reserved,,2.98,2.98,2.98,57,https://fastgpu.co/gpus/h200
+2026-12-30,H200,impossiblecloud,Impossible Cloud,reserved,Europe,3.05,3.05,3.05,90,https://fastgpu.co/gpus/h200
+2026-12-30,H200,paperspace,Paperspace,reserved,,3.4,3.4,3.4,90,https://fastgpu.co/gpus/h200
+2026-12-30,H200,liquidweb,Liquid Web,reserved,,4.38,4.38,4.38,90,https://fastgpu.co/gpus/h200
+2026-12-30,H200,unihost,Unihost,reserved,NL,5.26,5.26,5.26,56,https://fastgpu.co/gpus/h200
+2026-12-30,H200,vast,Vast.ai,spot,,0.66,1.33,3.78,90,https://fastgpu.co/gpus/h200
+2026-12-30,H200,fluence,Fluence,spot,,1.5,2.79,3.3,90,https://fastgpu.co/gpus/h200
+2026-12-30,H200,aws,AWS,spot,,2,2.02,2.03,90,https://fastgpu.co/gpus/h200
+2026-12-30,H200,jarvislabs,Jarvis Labs,spot,,2.29,2.29,2.29,57,https://fastgpu.co/gpus/h200
+2026-12-30,H200,daytona,Daytona,spot,,2.87,2.87,2.87,90,https://fastgpu.co/gpus/h200
+2026-12-30,H200,coreweave,CoreWeave,spot,,2.96,2.96,2.96,90,https://fastgpu.co/gpus/h200
+2026-12-30,H200,together,Together AI,spot,,3,3,3,90,https://fastgpu.co/gpus/h200
+2026-12-30,H200,lium,Lium,spot,,3.16,4.18,4.25,90,https://fastgpu.co/gpus/h200
+2026-12-30,H200,verda,Verda,spot,,3.19,3.19,3.19,90,https://fastgpu.co/gpus/h200
+2026-12-30,H200,azure,Azure,spot,,10.6,10.6,10.6,90,https://fastgpu.co/gpus/h200
+2026-12-30,RTX 4090,runpod,RunPod,community,,0.34,0.34,0.34,90,https://fastgpu.co/gpus/rtx-4090
+2026-12-30,RTX 4090,salad,SaladCloud,community,,0.44,0.44,0.44,90,https://fastgpu.co/gpus/rtx-4090
+2026-12-30,RTX 4090,packet,Packet.ai,on-demand,"Amsterdam, Netherlands",0.17,0.17,0.17,90,https://fastgpu.co/gpus/rtx-4090
+2026-12-30,RTX 4090,octaspace,OctaSpace,on-demand,,0.19,0.22,0.25,90,https://fastgpu.co/gpus/rtx-4090
+2026-12-30,RTX 4090,clore,Clore.ai,on-demand,,0.21,0.24,0.24,87,https://fastgpu.co/gpus/rtx-4090
+2026-12-30,RTX 4090,lium,Lium,on-demand,,0.25,0.3,0.32,90,https://fastgpu.co/gpus/rtx-4090
+2026-12-30,RTX 4090,fluence,Fluence,on-demand,,0.28,0.34,0.39,90,https://fastgpu.co/gpus/rtx-4090
+2026-12-30,RTX 4090,vast,Vast.ai,on-demand,,0.31,0.33,0.4,90,https://fastgpu.co/gpus/rtx-4090
+2026-12-30,RTX 4090,openrelay,OpenRelay,on-demand,,0.35,0.35,0.35,90,https://fastgpu.co/gpus/rtx-4090
+2026-12-30,RTX 4090,cloudrift,CloudRift,on-demand,,0.36,0.36,0.39,57,https://fastgpu.co/gpus/rtx-4090
+2026-12-30,RTX 4090,simplepod,SimplePod.ai,on-demand,,0.38,0.39,0.43,90,https://fastgpu.co/gpus/rtx-4090
+2026-12-30,RTX 4090,runcrate,Runcrate,on-demand,"Vancouver, Canada",0.41,0.43,0.46,9,https://fastgpu.co/gpus/rtx-4090
+2026-12-30,RTX 4090,hostinger,Hostinger,on-demand,,0.42,0.42,0.42,90,https://fastgpu.co/gpus/rtx-4090
+2026-12-30,RTX 4090,runcrate,Runcrate,on-demand,,0.43,0.45,0.51,5,https://fastgpu.co/gpus/rtx-4090
+2026-12-30,RTX 4090,runcrate,Runcrate,on-demand,"Athens, Greece",0.43,0.44,0.51,35,https://fastgpu.co/gpus/rtx-4090
+2026-12-30,RTX 4090,runcrate,Runcrate,on-demand,"Lisbon, Portugal",0.43,0.43,0.43,6,https://fastgpu.co/gpus/rtx-4090
+2026-12-30,RTX 4090,everxcloud,EverXCloud,on-demand,,0.48,0.63,0.76,75,https://fastgpu.co/gpus/rtx-4090
+2026-12-30,RTX 4090,gpuwerk,GPUwerk,on-demand,EU-Central,0.49,0.49,0.49,90,https://fastgpu.co/gpus/rtx-4090
+2026-12-30,RTX 4090,runcrate,Runcrate,on-demand,"Seoul, South Korea",0.51,0.51,0.51,8,https://fastgpu.co/gpus/rtx-4090
+2026-12-30,RTX 4090,runcrate,Runcrate,on-demand,"Denver, CO, United States",0.61,0.61,0.61,3,https://fastgpu.co/gpus/rtx-4090
+2026-12-30,RTX 4090,runcrate,Runcrate,on-demand,"Bratislava, Slovakia",0.72,0.72,0.72,9,https://fastgpu.co/gpus/rtx-4090
+2026-12-30,RTX 4090,runcrate,Runcrate,on-demand,"Columbus, OH, United States",0.79,0.79,0.79,8,https://fastgpu.co/gpus/rtx-4090
 2026-12-30,RTX 4090,runcrate,Runcrate,on-demand,Norway,0.86,0.86,0.86,4,https://fastgpu.co/gpus/rtx-4090
 2026-12-30,RTX 4090,runcrate,Runcrate,on-demand,United States,0.87,0.87,0.87,3,https://fastgpu.co/gpus/rtx-4090
-2026-12-30,RTX 4090,runpod,RunPod,on-demand,,0.89,0.89,0.89,31,https://fastgpu.co/gpus/rtx-4090
-2026-12-30,RTX 4090,daytona,Daytona,on-demand,,0.99,0.99,0.99,31,https://fastgpu.co/gpus/rtx-4090
-2026-12-30,RTX 4090,packet,Packet.ai,reserved,"Amsterdam, Netherlands",0.16,0.16,0.16,31,https://fastgpu.co/gpus/rtx-4090
-2026-12-30,RTX 4090,cloudrift,CloudRift,reserved,,0.31,0.31,0.31,1,https://fastgpu.co/gpus/rtx-4090
-2026-12-30,RTX 4090,hostkey,HOSTKEY,reserved,,0.45,0.45,0.45,31,https://fastgpu.co/gpus/rtx-4090
-2026-12-30,RTX 4090,maxcloudon,MaxCloudON,reserved,,0.55,0.55,0.55,31,https://fastgpu.co/gpus/rtx-4090
-2026-12-30,RTX 4090,hostease,Hostease,reserved,"Dallas, US",0.69,0.69,0.69,32,https://fastgpu.co/gpus/rtx-4090
-2026-12-30,RTX 4090,unihost,Unihost,reserved,NL,0.71,0.71,0.71,31,https://fastgpu.co/gpus/rtx-4090
-2026-12-30,RTX 4090,databasemart,Database Mart,reserved,,0.75,0.75,0.75,31,https://fastgpu.co/gpus/rtx-4090
-2026-12-30,RTX 4090,salad,SaladCloud,spot,,0.16,0.16,0.16,31,https://fastgpu.co/gpus/rtx-4090
-2026-12-30,RTX 4090,vast,Vast.ai,spot,,0.16,0.19,0.21,31,https://fastgpu.co/gpus/rtx-4090
-2026-12-30,RTX 4090,lium,Lium,spot,,0.25,0.33,0.42,31,https://fastgpu.co/gpus/rtx-4090
-2026-12-30,RTX 4090,fluence,Fluence,spot,,0.28,0.31,0.36,10,https://fastgpu.co/gpus/rtx-4090
-2026-12-30,RTX 4090,daytona,Daytona,spot,,0.57,0.57,0.57,31,https://fastgpu.co/gpus/rtx-4090
+2026-12-30,RTX 4090,runpod,RunPod,on-demand,,0.89,0.89,0.89,90,https://fastgpu.co/gpus/rtx-4090
+2026-12-30,RTX 4090,daytona,Daytona,on-demand,,0.99,0.99,0.99,90,https://fastgpu.co/gpus/rtx-4090
+2026-12-30,RTX 4090,packet,Packet.ai,reserved,"Amsterdam, Netherlands",0.16,0.16,0.16,90,https://fastgpu.co/gpus/rtx-4090
+2026-12-30,RTX 4090,cloudrift,CloudRift,reserved,,0.31,0.31,0.31,57,https://fastgpu.co/gpus/rtx-4090
+2026-12-30,RTX 4090,hostkey,HOSTKEY,reserved,,0.45,0.45,0.45,80,https://fastgpu.co/gpus/rtx-4090
+2026-12-30,RTX 4090,maxcloudon,MaxCloudON,reserved,,0.55,0.55,0.55,90,https://fastgpu.co/gpus/rtx-4090
+2026-12-30,RTX 4090,hostease,Hostease,reserved,"Dallas, US",0.69,0.69,0.69,91,https://fastgpu.co/gpus/rtx-4090
+2026-12-30,RTX 4090,unihost,Unihost,reserved,NL,0.71,0.71,0.71,90,https://fastgpu.co/gpus/rtx-4090
+2026-12-30,RTX 4090,databasemart,Database Mart,reserved,,0.75,0.75,0.75,90,https://fastgpu.co/gpus/rtx-4090
+2026-12-30,RTX 4090,vast,Vast.ai,spot,,0.08,0.19,0.24,88,https://fastgpu.co/gpus/rtx-4090
+2026-12-30,RTX 4090,salad,SaladCloud,spot,,0.16,0.16,0.16,90,https://fastgpu.co/gpus/rtx-4090
+2026-12-30,RTX 4090,lium,Lium,spot,,0.25,0.29,0.52,90,https://fastgpu.co/gpus/rtx-4090
+2026-12-30,RTX 4090,fluence,Fluence,spot,,0.28,0.29,0.36,48,https://fastgpu.co/gpus/rtx-4090
+2026-12-30,RTX 4090,daytona,Daytona,spot,,0.57,0.57,0.57,90,https://fastgpu.co/gpus/rtx-4090
 2026-12-29,A100 80GB,runpod,RunPod,community,,1.39,1.39,1.39,81,https://fastgpu.co/gpus/a100-80gb
 2026-12-29,A100 80GB,clore,Clore.ai,on-demand,,0.37,0.37,0.37,4,https://fastgpu.co/gpus/a100-80gb
 2026-12-29,A100 80GB,vast,Vast.ai,on-demand,,0.67,0.84,0.88,81,https://fastgpu.co/gpus/a100-80gb
@@ -5846,162 +6092,3 @@ day_utc,gpu_model,provider,provider_label,offer_type,region,min_price_usd_hr,avg
 2026-12-01,RTX 4090,lium,Lium,spot,,0.28,0.38,0.54,71,https://fastgpu.co/gpus/rtx-4090
 2026-12-01,RTX 4090,fluence,Fluence,spot,,0.31,0.32,0.33,19,https://fastgpu.co/gpus/rtx-4090
 2026-12-01,RTX 4090,daytona,Daytona,spot,,0.57,0.57,0.57,86,https://fastgpu.co/gpus/rtx-4090
-2026-11-30,A100 80GB,runpod,RunPod,community,,1.19,1.19,1.19,85,https://fastgpu.co/gpus/a100-80gb
-2026-11-30,A100 80GB,vast,Vast.ai,on-demand,,0.52,0.76,0.87,85,https://fastgpu.co/gpus/a100-80gb
-2026-11-30,A100 80GB,lium,Lium,on-demand,,0.8,1.37,1.68,48,https://fastgpu.co/gpus/a100-80gb
-2026-11-30,A100 80GB,fluence,Fluence,on-demand,,0.88,1.37,1.49,85,https://fastgpu.co/gpus/a100-80gb
-2026-11-30,A100 80GB,thundercompute,Thunder Compute,on-demand,,1.09,1.09,1.09,85,https://fastgpu.co/gpus/a100-80gb
-2026-11-30,A100 80GB,openrelay,OpenRelay,on-demand,,1.1,1.1,1.1,85,https://fastgpu.co/gpus/a100-80gb
-2026-11-30,A100 80GB,hyperstack,Hyperstack,on-demand,,1.35,1.35,1.35,85,https://fastgpu.co/gpus/a100-80gb
-2026-11-30,A100 80GB,deepinfra,DeepInfra,on-demand,,1.49,1.49,1.49,85,https://fastgpu.co/gpus/a100-80gb
-2026-11-30,A100 80GB,quantacloud,QuantaCloud,on-demand,,1.51,1.51,1.55,85,https://fastgpu.co/gpus/a100-80gb
-2026-11-30,A100 80GB,northflank,Northflank,on-demand,,1.76,1.76,1.76,85,https://fastgpu.co/gpus/a100-80gb
-2026-11-30,A100 80GB,theta,Theta EdgeCloud,on-demand,,1.99,1.99,1.99,85,https://fastgpu.co/gpus/a100-80gb
-2026-11-30,A100 80GB,crusoe,Crusoe,on-demand,,2,2,2,85,https://fastgpu.co/gpus/a100-80gb
-2026-11-30,A100 80GB,runpod,RunPod,on-demand,,2.09,2.09,2.09,85,https://fastgpu.co/gpus/a100-80gb
-2026-11-30,A100 80GB,vultr,Vultr,on-demand,,2.4,2.4,2.4,85,https://fastgpu.co/gpus/a100-80gb
-2026-11-30,A100 80GB,verda,Verda,on-demand,,2.41,2.46,2.5,85,https://fastgpu.co/gpus/a100-80gb
-2026-11-30,A100 80GB,modal,Modal,on-demand,,2.5,2.5,2.5,85,https://fastgpu.co/gpus/a100-80gb
-2026-11-30,A100 80GB,coreweave,CoreWeave,on-demand,,2.7,2.7,2.7,78,https://fastgpu.co/gpus/a100-80gb
-2026-11-30,A100 80GB,ovhcloud,OVHcloud,on-demand,,3.07,3.07,3.07,85,https://fastgpu.co/gpus/a100-80gb
-2026-11-30,A100 80GB,lambdalabs,Lambda,on-demand,,3.19,3.19,3.19,85,https://fastgpu.co/gpus/a100-80gb
-2026-11-30,A100 80GB,aws,AWS,on-demand,,3.43,3.43,3.43,85,https://fastgpu.co/gpus/a100-80gb
-2026-11-30,A100 80GB,azure,Azure,on-demand,,3.67,3.67,3.67,85,https://fastgpu.co/gpus/a100-80gb
-2026-11-30,A100 80GB,oci,Oracle Cloud,on-demand,,4,4,4,85,https://fastgpu.co/gpus/a100-80gb
-2026-11-30,A100 80GB,replicate,Replicate,on-demand,,5.04,5.04,5.04,85,https://fastgpu.co/gpus/a100-80gb
-2026-11-30,A100 80GB,hyperstack,Hyperstack,reserved,,0.95,0.95,0.95,85,https://fastgpu.co/gpus/a100-80gb
-2026-11-30,A100 80GB,runpod,RunPod,reserved,,2.09,2.09,2.09,85,https://fastgpu.co/gpus/a100-80gb
-2026-11-30,A100 80GB,azure,Azure,spot,,0.68,0.68,0.68,85,https://fastgpu.co/gpus/a100-80gb
-2026-11-30,A100 80GB,hyperstack,Hyperstack,spot,,1.08,1.08,1.08,85,https://fastgpu.co/gpus/a100-80gb
-2026-11-30,A100 80GB,coreweave,CoreWeave,spot,,1.19,1.2,1.38,85,https://fastgpu.co/gpus/a100-80gb
-2026-11-30,A100 80GB,fluence,Fluence,spot,,1.19,1.19,1.19,69,https://fastgpu.co/gpus/a100-80gb
-2026-11-30,A100 80GB,verda,Verda,spot,,1.21,1.23,1.25,85,https://fastgpu.co/gpus/a100-80gb
-2026-11-30,A100 80GB,aws,AWS,spot,,1.65,1.66,1.66,85,https://fastgpu.co/gpus/a100-80gb
-2026-11-30,A100 80GB,gcp,Google Cloud,spot,,1.84,1.84,1.84,85,https://fastgpu.co/gpus/a100-80gb
-2026-11-30,B200,runpod,RunPod,community,,5.98,5.98,5.98,85,https://fastgpu.co/gpus/b200
-2026-11-30,B200,deepinfra,DeepInfra,on-demand,,4.89,4.89,4.89,85,https://fastgpu.co/gpus/b200
-2026-11-30,B200,gmi,GMI Cloud,on-demand,,5,5,5,85,https://fastgpu.co/gpus/b200
-2026-11-30,B200,vast,Vast.ai,on-demand,,5,7.17,8.74,85,https://fastgpu.co/gpus/b200
-2026-11-30,B200,northflank,Northflank,on-demand,,5.87,5.87,5.87,85,https://fastgpu.co/gpus/b200
-2026-11-30,B200,hyperstack,Hyperstack,on-demand,,6,6,6,85,https://fastgpu.co/gpus/b200
-2026-11-30,B200,lium,Lium,on-demand,,6,6.09,6.5,85,https://fastgpu.co/gpus/b200
-2026-11-30,B200,modal,Modal,on-demand,,6.25,6.25,6.25,85,https://fastgpu.co/gpus/b200
-2026-11-30,B200,openrelay,OpenRelay,on-demand,,6.3,6.3,6.3,85,https://fastgpu.co/gpus/b200
-2026-11-30,B200,fluence,Fluence,on-demand,,6.6,6.61,7.15,85,https://fastgpu.co/gpus/b200
-2026-11-30,B200,lambdalabs,Lambda,on-demand,,7.69,7.69,7.69,85,https://fastgpu.co/gpus/b200
-2026-11-30,B200,nebius,Nebius,on-demand,,8.5,8.5,8.5,85,https://fastgpu.co/gpus/b200
-2026-11-30,B200,coreweave,CoreWeave,on-demand,,8.6,8.6,8.6,78,https://fastgpu.co/gpus/b200
-2026-11-30,B200,runpod,RunPod,on-demand,,8.99,8.99,8.99,85,https://fastgpu.co/gpus/b200
-2026-11-30,B200,together,Together AI,on-demand,,9.29,9.29,9.29,85,https://fastgpu.co/gpus/b200
-2026-11-30,B200,verda,Verda,on-demand,,9.6,9.82,9.99,85,https://fastgpu.co/gpus/b200
-2026-11-30,B200,oci,Oracle Cloud,on-demand,,14,14,14,85,https://fastgpu.co/gpus/b200
-2026-11-30,B200,aws,AWS,on-demand,,14.24,14.24,14.24,85,https://fastgpu.co/gpus/b200
-2026-11-30,B200,impossiblecloud,Impossible Cloud,reserved,EU,4.21,4.21,4.21,66,https://fastgpu.co/gpus/b200
-2026-11-30,B200,hyperstack,Hyperstack,reserved,,5.1,5.1,5.1,85,https://fastgpu.co/gpus/b200
-2026-11-30,B200,impossiblecloud,Impossible Cloud,reserved,North America,7.36,7.36,7.36,66,https://fastgpu.co/gpus/b200
-2026-11-30,B200,runpod,RunPod,reserved,,8.99,8.99,8.99,85,https://fastgpu.co/gpus/b200
-2026-11-30,B200,gcp,Google Cloud,reserved,,11.28,11.28,11.28,85,https://fastgpu.co/gpus/b200
-2026-11-30,B200,gcp,Google Cloud,spot,,1.74,1.74,1.74,85,https://fastgpu.co/gpus/b200
-2026-11-30,B200,aws,AWS,spot,,2.79,2.84,2.91,85,https://fastgpu.co/gpus/b200
-2026-11-30,B200,vultr,Vultr,spot,,3.2,3.2,3.2,85,https://fastgpu.co/gpus/b200
-2026-11-30,B200,fluence,Fluence,spot,,3.85,5.25,5.99,85,https://fastgpu.co/gpus/b200
-2026-11-30,B200,lium,Lium,spot,,4,5.48,6.5,81,https://fastgpu.co/gpus/b200
-2026-11-30,B200,coreweave,CoreWeave,spot,,4.26,4.33,5.01,85,https://fastgpu.co/gpus/b200
-2026-11-30,B200,together,Together AI,spot,,4.65,4.65,4.65,85,https://fastgpu.co/gpus/b200
-2026-11-30,B200,verda,Verda,spot,,4.8,4.91,5,85,https://fastgpu.co/gpus/b200
-2026-11-30,H100 SXM,runpod,RunPod,community,,2.69,2.69,2.69,85,https://fastgpu.co/gpus/h100-sxm
-2026-11-30,H100 SXM,vast,Vast.ai,on-demand,,1.73,1.73,1.73,85,https://fastgpu.co/gpus/h100-sxm
-2026-11-30,H100 SXM,voltagepark,Voltage Park,on-demand,,1.99,1.99,1.99,85,https://fastgpu.co/gpus/h100-sxm
-2026-11-30,H100 SXM,fluence,Fluence,on-demand,,2.09,2.58,3.17,85,https://fastgpu.co/gpus/h100-sxm
-2026-11-30,H100 SXM,theta,Theta EdgeCloud,on-demand,,2.29,2.29,2.29,85,https://fastgpu.co/gpus/h100-sxm
-2026-11-30,H100 SXM,gmi,GMI Cloud,on-demand,,2.6,2.6,2.6,85,https://fastgpu.co/gpus/h100-sxm
-2026-11-30,H100 SXM,openrelay,OpenRelay,on-demand,,2.6,2.6,2.6,85,https://fastgpu.co/gpus/h100-sxm
-2026-11-30,H100 SXM,northflank,Northflank,on-demand,,2.74,2.74,2.74,85,https://fastgpu.co/gpus/h100-sxm
-2026-11-30,H100 SXM,lium,Lium,on-demand,,2.8,2.85,3.3,84,https://fastgpu.co/gpus/h100-sxm
-2026-11-30,H100 SXM,deepinfra,DeepInfra,on-demand,,2.9,2.9,2.9,85,https://fastgpu.co/gpus/h100-sxm
-2026-11-30,H100 SXM,hyperstack,Hyperstack,on-demand,,3.2,3.2,3.2,85,https://fastgpu.co/gpus/h100-sxm
-2026-11-30,H100 SXM,thundercompute,Thunder Compute,on-demand,,3.2,3.2,3.2,85,https://fastgpu.co/gpus/h100-sxm
-2026-11-30,H100 SXM,crusoe,Crusoe,on-demand,,3.9,3.9,3.9,85,https://fastgpu.co/gpus/h100-sxm
-2026-11-30,H100 SXM,modal,Modal,on-demand,,3.95,3.95,3.95,85,https://fastgpu.co/gpus/h100-sxm
-2026-11-30,H100 SXM,together,Together AI,on-demand,,3.99,3.99,3.99,85,https://fastgpu.co/gpus/h100-sxm
-2026-11-30,H100 SXM,daytona,Daytona,on-demand,,4.29,4.29,4.29,85,https://fastgpu.co/gpus/h100-sxm
-2026-11-30,H100 SXM,runpod,RunPod,on-demand,,4.39,4.39,4.39,85,https://fastgpu.co/gpus/h100-sxm
-2026-11-30,H100 SXM,paperspace,Paperspace,on-demand,,4.41,4.41,4.41,85,https://fastgpu.co/gpus/h100-sxm
-2026-11-30,H100 SXM,nebius,Nebius,on-demand,,4.5,4.5,4.5,85,https://fastgpu.co/gpus/h100-sxm
-2026-11-30,H100 SXM,lambdalabs,Lambda,on-demand,,4.59,4.59,4.59,85,https://fastgpu.co/gpus/h100-sxm
-2026-11-30,H100 SXM,verda,Verda,on-demand,,5.29,5.41,5.51,85,https://fastgpu.co/gpus/h100-sxm
-2026-11-30,H100 SXM,replicate,Replicate,on-demand,,5.49,5.49,5.49,85,https://fastgpu.co/gpus/h100-sxm
-2026-11-30,H100 SXM,coreweave,CoreWeave,on-demand,,6.16,6.16,6.16,78,https://fastgpu.co/gpus/h100-sxm
-2026-11-30,H100 SXM,aws,AWS,on-demand,,6.88,6.88,6.88,85,https://fastgpu.co/gpus/h100-sxm
-2026-11-30,H100 SXM,oci,Oracle Cloud,on-demand,,10,10,10,85,https://fastgpu.co/gpus/h100-sxm
-2026-11-30,H100 SXM,azure,Azure,on-demand,,12.29,12.29,12.29,81,https://fastgpu.co/gpus/h100-sxm
-2026-11-30,H100 SXM,impossiblecloud,Impossible Cloud,reserved,US,1.89,1.89,1.89,66,https://fastgpu.co/gpus/h100-sxm
-2026-11-30,H100 SXM,hyperstack,Hyperstack,reserved,,2.72,2.72,2.72,85,https://fastgpu.co/gpus/h100-sxm
-2026-11-30,H100 SXM,paperspace,Paperspace,reserved,,3.26,3.26,3.26,85,https://fastgpu.co/gpus/h100-sxm
-2026-11-30,H100 SXM,impossiblecloud,Impossible Cloud,reserved,North America,4.2,4.2,4.2,66,https://fastgpu.co/gpus/h100-sxm
-2026-11-30,H100 SXM,runpod,RunPod,reserved,,4.39,4.39,4.39,85,https://fastgpu.co/gpus/h100-sxm
-2026-11-30,H100 SXM,gcp,Google Cloud,spot,,1.09,1.09,1.09,85,https://fastgpu.co/gpus/h100-sxm
-2026-11-30,H100 SXM,lium,Lium,spot,,1.39,2.03,2.5,79,https://fastgpu.co/gpus/h100-sxm
-2026-11-30,H100 SXM,fluence,Fluence,spot,,1.53,1.96,2.2,79,https://fastgpu.co/gpus/h100-sxm
-2026-11-30,H100 SXM,aws,AWS,spot,,1.91,1.93,1.94,85,https://fastgpu.co/gpus/h100-sxm
-2026-11-30,H100 SXM,together,Together AI,spot,,2,2,2,85,https://fastgpu.co/gpus/h100-sxm
-2026-11-30,H100 SXM,azure,Azure,spot,,2.27,2.27,2.27,81,https://fastgpu.co/gpus/h100-sxm
-2026-11-30,H100 SXM,vultr,Vultr,spot,,2.3,2.3,2.3,85,https://fastgpu.co/gpus/h100-sxm
-2026-11-30,H100 SXM,coreweave,CoreWeave,spot,,2.44,2.47,2.78,85,https://fastgpu.co/gpus/h100-sxm
-2026-11-30,H100 SXM,daytona,Daytona,spot,,2.47,2.47,2.47,85,https://fastgpu.co/gpus/h100-sxm
-2026-11-30,H100 SXM,verda,Verda,spot,,2.65,2.71,2.75,85,https://fastgpu.co/gpus/h100-sxm
-2026-11-30,H200,runpod,RunPod,community,,3.59,3.59,3.59,85,https://fastgpu.co/gpus/h200
-2026-11-30,H200,vast,Vast.ai,on-demand,,1.84,2.77,3.6,85,https://fastgpu.co/gpus/h200
-2026-11-30,H200,lium,Lium,on-demand,,2.99,3.38,4.35,85,https://fastgpu.co/gpus/h200
-2026-11-30,H200,northflank,Northflank,on-demand,,3.14,3.14,3.14,85,https://fastgpu.co/gpus/h200
-2026-11-30,H200,gmi,GMI Cloud,on-demand,,3.2,3.2,3.2,85,https://fastgpu.co/gpus/h200
-2026-11-30,H200,fluence,Fluence,on-demand,,3.29,3.61,4.18,85,https://fastgpu.co/gpus/h200
-2026-11-30,H200,deepinfra,DeepInfra,on-demand,,3.49,3.49,3.49,85,https://fastgpu.co/gpus/h200
-2026-11-30,H200,theta,Theta EdgeCloud,on-demand,,3.69,3.69,3.69,85,https://fastgpu.co/gpus/h200
-2026-11-30,H200,runpod,RunPod,on-demand,,3.79,3.79,3.79,85,https://fastgpu.co/gpus/h200
-2026-11-30,H200,quantacloud,QuantaCloud,on-demand,,3.91,3.91,3.91,73,https://fastgpu.co/gpus/h200
-2026-11-30,H200,hyperstack,Hyperstack,on-demand,,3.99,3.99,3.99,85,https://fastgpu.co/gpus/h200
-2026-11-30,H200,crusoe,Crusoe,on-demand,,4.29,4.29,4.29,85,https://fastgpu.co/gpus/h200
-2026-11-30,H200,paperspace,Paperspace,on-demand,,4.47,4.47,4.47,85,https://fastgpu.co/gpus/h200
-2026-11-30,H200,modal,Modal,on-demand,,4.54,4.54,4.54,85,https://fastgpu.co/gpus/h200
-2026-11-30,H200,daytona,Daytona,on-demand,,4.99,4.99,4.99,85,https://fastgpu.co/gpus/h200
-2026-11-30,H200,nebius,Nebius,on-demand,,5.4,5.4,5.4,85,https://fastgpu.co/gpus/h200
-2026-11-30,H200,replicate,Replicate,on-demand,,5.49,5.49,5.49,85,https://fastgpu.co/gpus/h200
-2026-11-30,H200,together,Together AI,on-demand,,5.99,5.99,5.99,85,https://fastgpu.co/gpus/h200
-2026-11-30,H200,ovhcloud,OVHcloud,on-demand,,6.2,6.2,6.2,85,https://fastgpu.co/gpus/h200
-2026-11-30,H200,coreweave,CoreWeave,on-demand,,6.31,6.31,6.31,78,https://fastgpu.co/gpus/h200
-2026-11-30,H200,verda,Verda,on-demand,,6.77,6.92,7.04,85,https://fastgpu.co/gpus/h200
-2026-11-30,H200,aws,AWS,on-demand,,7.91,7.91,7.91,85,https://fastgpu.co/gpus/h200
-2026-11-30,H200,oci,Oracle Cloud,on-demand,,10,10,10,85,https://fastgpu.co/gpus/h200
-2026-11-30,H200,azure,Azure,on-demand,,10.6,10.6,10.6,85,https://fastgpu.co/gpus/h200
-2026-11-30,H200,hyperstack,Hyperstack,reserved,,2.79,2.79,2.79,85,https://fastgpu.co/gpus/h200
-2026-11-30,H200,impossiblecloud,Impossible Cloud,reserved,US,3.16,3.16,3.16,66,https://fastgpu.co/gpus/h200
-2026-11-30,H200,paperspace,Paperspace,reserved,,3.4,3.4,3.4,85,https://fastgpu.co/gpus/h200
-2026-11-30,H200,runpod,RunPod,reserved,,3.79,3.79,3.79,85,https://fastgpu.co/gpus/h200
-2026-11-30,H200,impossiblecloud,Impossible Cloud,reserved,North America,5.25,5.25,5.25,66,https://fastgpu.co/gpus/h200
-2026-11-30,H200,aws,AWS,spot,,1.72,1.72,1.72,85,https://fastgpu.co/gpus/h200
-2026-11-30,H200,lium,Lium,spot,,1.83,3.19,3.95,51,https://fastgpu.co/gpus/h200
-2026-11-30,H200,fluence,Fluence,spot,,2.01,3.02,3.08,85,https://fastgpu.co/gpus/h200
-2026-11-30,H200,coreweave,CoreWeave,spot,,2.58,2.61,2.96,85,https://fastgpu.co/gpus/h200
-2026-11-30,H200,daytona,Daytona,spot,,2.87,2.87,2.87,85,https://fastgpu.co/gpus/h200
-2026-11-30,H200,together,Together AI,spot,,3,3,3,85,https://fastgpu.co/gpus/h200
-2026-11-30,H200,verda,Verda,spot,,3.38,3.46,3.52,85,https://fastgpu.co/gpus/h200
-2026-11-30,H200,azure,Azure,spot,,10.6,10.6,10.6,85,https://fastgpu.co/gpus/h200
-2026-11-30,RTX 4090,runpod,RunPod,community,,0.34,0.34,0.34,85,https://fastgpu.co/gpus/rtx-4090
-2026-11-30,RTX 4090,salad,SaladCloud,community,,0.44,0.44,0.44,86,https://fastgpu.co/gpus/rtx-4090
-2026-11-30,RTX 4090,vast,Vast.ai,on-demand,,0.07,0.07,0.1,85,https://fastgpu.co/gpus/rtx-4090
-2026-11-30,RTX 4090,octaspace,OctaSpace,on-demand,,0.21,0.24,0.3,85,https://fastgpu.co/gpus/rtx-4090
-2026-11-30,RTX 4090,clore,Clore.ai,on-demand,,0.24,0.26,0.28,85,https://fastgpu.co/gpus/rtx-4090
-2026-11-30,RTX 4090,lium,Lium,on-demand,,0.32,0.35,0.53,85,https://fastgpu.co/gpus/rtx-4090
-2026-11-30,RTX 4090,everxcloud,EverXCloud,on-demand,,0.35,0.35,0.35,85,https://fastgpu.co/gpus/rtx-4090
-2026-11-30,RTX 4090,fluence,Fluence,on-demand,,0.35,0.37,0.4,85,https://fastgpu.co/gpus/rtx-4090
-2026-11-30,RTX 4090,openrelay,OpenRelay,on-demand,,0.35,0.35,0.35,85,https://fastgpu.co/gpus/rtx-4090
-2026-11-30,RTX 4090,cloudrift,CloudRift,on-demand,,0.36,0.36,0.36,85,https://fastgpu.co/gpus/rtx-4090
-2026-11-30,RTX 4090,runpod,RunPod,on-demand,,0.89,0.89,0.89,85,https://fastgpu.co/gpus/rtx-4090
-2026-11-30,RTX 4090,daytona,Daytona,on-demand,,0.99,0.99,0.99,85,https://fastgpu.co/gpus/rtx-4090
-2026-11-30,RTX 4090,runpod,RunPod,reserved,,0.89,0.89,0.89,85,https://fastgpu.co/gpus/rtx-4090
-2026-11-30,RTX 4090,salad,SaladCloud,spot,,0.16,0.16,0.16,86,https://fastgpu.co/gpus/rtx-4090
-2026-11-30,RTX 4090,everxcloud,EverXCloud,spot,,0.17,0.17,0.17,85,https://fastgpu.co/gpus/rtx-4090
-2026-11-30,RTX 4090,lium,Lium,spot,,0.29,0.39,0.54,77,https://fastgpu.co/gpus/rtx-4090
-2026-11-30,RTX 4090,fluence,Fluence,spot,,0.32,0.32,0.33,15,https://fastgpu.co/gpus/rtx-4090
-2026-11-30,RTX 4090,daytona,Daytona,spot,,0.57,0.57,0.57,85,https://fastgpu.co/gpus/rtx-4090
