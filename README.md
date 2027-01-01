@@ -2,6 +2,10 @@
 
 What it costs to rent a GPU by the hour, across the clouds and marketplaces that post a price: NVIDIA B300, B200, H200, H100, A100, RTX PRO 6000, L40S, RTX 5090, RTX 4090 and AMD MI300X among them. Open data under CC BY 4.0, collected by [FastGPU](https://fastgpu.co/?utm_source=github&utm_medium=readme&utm_campaign=cloud-gpu-prices).
 
+<!-- q1-picker -->
+**Q1 2027 Model / VRAM / Hours GPU Picker (`$/hr`, `$/1M tokens`, Spot vs On-Demand vs Flat Monthly).** Compare live in-stock B200, H200, H100, L40S, RTX PRO 6000, RTX 5090, RTX 4090, and MI350X rentals with region (`US`/`EU`/`Asia`) and `$0` egress filters on [fastgpu.co/calculator](https://fastgpu.co/calculator?utm_source=github&utm_medium=readme&utm_campaign=q1-gpu-picker), inspect like-for-like [Spot vs On-Demand vs Flat Monthly rates](https://fastgpu.co/spot-vs-on-demand?utm_source=github&utm_medium=readme&utm_campaign=q1-gpu-picker), or run the zero-dependency CLI [`q1-gpu-picker/pick_gpu.py`](q1-gpu-picker/) locally.
+<!-- /q1-picker -->
+
 <!-- workload-budget -->
 **Budget a quarter of fine-tuning, serving and batch inference.** [Compare live rentals](https://fastgpu-gpu-workload-budget.static.hf.space/#from=github) for one dense model. Include startup time, spot interruptions, disk and transfer charges. Reopen the link before renting to see how the total changed. [Run the same check in your terminal](workload-budget/) or enforce a limit before a job.
 <!-- /workload-budget -->
