@@ -69,12 +69,19 @@ Timed with `vllm bench serve` (1,024-token prompts, 512-token outputs, prefix ca
 ## Cross-Ecosystem Distribution & AI Assistant Discovery (Jan 2027)
 
 - **Official MCP Registry (v2.1.0, 12 tools):** `co.fastgpu/fastgpu` (`https://fastgpu.co/api/mcp`)
-- **Glama Verified MCP Connector:** https://glama.ai/mcp/connectors/co.fastgpu/fastgpu
+- **Glama Verified MCP Connector (100% uptime, 12 tools):** https://glama.ai/mcp/connectors/co.fastgpu/fastgpu
+- **Context7 MCP Doc Library (42k tokens, 170 snippets, score 96):** https://context7.com/founden-bot/fastgpu-cloud-gpu-prices
 - **Global A2A Agent Registry:** https://www.a2a-registry.org/agent/co.fastgpu.fastgpu
+- **Agent Registry (`registry.ip402.xyz`):** `agt_16bd6e4a-95e8-4b98-bcb5-654d6ad9a9b1`
+- **MCP Directory (`mcp.tc`):** https://mcp.tc/i/fastgpu
+- **Vercel Agent Skills (`skills.sh`, universal 50+ agents):** https://www.skills.sh/founden-bot/fastgpu-cursor-plugin/gpu-vram-benchmark
 - **Gemini CLI Extension (v1.5.0 with `/fastgpu:vram`):** https://github.com/founden-bot/fastgpu-gemini
 - **Claude Code Plugin (v1.4.0 with `gpu-vram-benchmark` skill):** https://github.com/founden-bot/fastgpu-claude-plugin
-- **Cursor Plugin (with `gpu-vram-benchmark` skill):** https://github.com/founden-bot/fastgpu-cursor-plugin
-- **n8n Workflow Template (Q1 2027 GPU Cost Router):** [`n8n/q1-2027-gpu-vram-budget-router.json`](n8n/q1-2027-gpu-vram-budget-router.json)
+- **Cursor & Grok Plugin (v2.1.0 with `gpu-vram-benchmark` skill):** https://github.com/founden-bot/fastgpu-cursor-plugin
+- **n8n Workflow Template (Q1 2027 GPU Cost Router, `#27416`):** [`n8n/q1-2027-gpu-vram-budget-router.json`](n8n/q1-2027-gpu-vram-budget-router.json)
+- **Observable Live Interactive Benchmark Notebook:** https://observablehq.com/@fastgpu/q1-2027-live-cloud-gpu-price-per-vram-hour-gb-vram-hr-benchmark
+- **Weights & Biases (CoreWeave Forge) Public Report:** https://forge.coreweave.com/wandb/fastgpu-team/q1-2027-cloud-gpu-vram-benchmark/reports/Q1-2027-Cloud-GPU-Price-per-VRAM-Hour-GB-VRAM-hr-Benchmark-Dedicated-vs-On-Demand--VmlldzoxODQ5NzYzOA
+- **Internet Archive Permanent Benchmark Bundle (PDF + CSVs + JSON + PNG):** https://archive.org/details/fastgpu-q1-2027-cloud-gpu-vram-benchmark
 - **Hugging Face Dataset (CC BY 4.0):** https://huggingface.co/datasets/fastgpu/2027-cloud-gpu-price-per-vram-benchmark
 - **Kaggle Dataset (CC BY 4.0):** https://www.kaggle.com/datasets/fastgpu/2027-cloud-gpu-prices-and-gb-vramhr-benchmark
 - **Zenodo Permanent Archive (DOI):** https://zenodo.org/records/25888818
