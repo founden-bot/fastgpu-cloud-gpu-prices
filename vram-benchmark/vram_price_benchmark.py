@@ -29,7 +29,7 @@ import urllib.request
 API_URL = "https://fastgpu.co/api/v1/vram-benchmark"
 GPUS_URL = "https://fastgpu.co/api/v1/gpus"
 OFFERS_CSV_URL = "https://fastgpu.co/api/v1/dataset/gpu-prices-current.csv"
-PAGE_URL = "https://fastgpu.co/gpu-pricing?utm_source=github&utm_medium=cli&utm_campaign=vram-benchmark-2027"
+PAGE_URL = "https://fastgpu.co/gpu-price-per-vram?utm_source=github&utm_medium=cli&utm_campaign=vram-benchmark-2027"
 UTM = "utm_source=github&utm_medium=cli&utm_campaign=vram-benchmark-2027"
 
 BW_MAP = {
@@ -306,30 +306,37 @@ def main() -> int:
             print(raw)
             return 0
         payload = json.loads(raw)
-        # Normalize primary API rows to our renderer shape
+        # Normalize live /api/v1/vram-benchmark snake_case response to our table renderer shape
         rows = []
-        for r in payload.get("rows", []):
-            bc = r.get("bestCloud")
+        for r in payload.get("gpus") or payload.get("rows") or []:
+            tc = r.get("top_cloud") or r.get("bestCloud")
+            best_cloud = None
+            if isinstance(tc, dict):
+                base_url = tc.get("cloud_page_url") or (f"https://fastgpu.co{tc['pagePath']}" if tc.get("pagePath") else r.get("page_url"))
+                sep = "&" if "?" in base_url else "?"
+                best_cloud = {
+                    "provider_label": tc.get("provider") or tc.get("providerLabel") or "",
+                    "usd_hr": float(tc.get("usd_hr") if tc.get("usd_hr") is not None else tc.get("usdPerHr") or 0),
+                    "launch_url": f"{base_url}{sep}{UTM}",
+                }
+            page_base = r.get("page_url") or f"https://fastgpu.co{r.get('pagePath') or '/gpus/' + r['slug']}"
+            psep = "&" if "?" in page_base else "?"
             rows.append({
                 "gpu": r["gpu"],
                 "slug": r["slug"],
-                "vram_gb": r["vramGb"],
-                "active_usd_hr": r["activeUsdHr"],
-                "active_provider": r.get("marketFloorProviderLabel", ""),
-                "active_usd_per_gb_vram_hr": r["activeUsdPerGbVramHr"],
-                "active_usd_per_gb_vram_month": r["activeUsdPerGbVramMonth"],
-                "active_bandwidth_gbs_per_usd_hr": r["activeBandwidthGbsPerUsdHr"],
-                "best_cloud": {
-                    "provider_label": bc["providerLabel"],
-                    "usd_hr": bc["usdPerHr"],
-                    "launch_url": f"https://fastgpu.co{bc['pagePath']}?{UTM}",
-                } if bc else None,
-                "page_url": f"https://fastgpu.co{r['pagePath']}?{UTM}",
+                "vram_gb": int(r.get("vram_gb") or r.get("vramGb") or 0),
+                "active_usd_hr": float(r.get("usd_hr") if r.get("usd_hr") is not None else r.get("activeUsdHr") or 0),
+                "active_provider": r.get("market_floor_provider") or r.get("marketFloorProviderLabel") or "",
+                "active_usd_per_gb_vram_hr": float(r.get("usd_per_gb_vram_hr") if r.get("usd_per_gb_vram_hr") is not None else r.get("activeUsdPerGbVramHr") or 0),
+                "active_usd_per_gb_vram_month": float(r.get("usd_per_gb_vram_month") if r.get("usd_per_gb_vram_month") is not None else r.get("activeUsdPerGbVramMonth") or 0),
+                "active_bandwidth_gbs_per_usd_hr": float(r.get("bandwidth_gbs_per_usd_hr") if r.get("bandwidth_gbs_per_usd_hr") is not None else r.get("activeBandwidthGbsPerUsdHr") or 0),
+                "best_cloud": best_cloud,
+                "page_url": f"{page_base}{psep}{UTM}",
             })
         render_table({
-            "updated_at": payload.get("updatedAt"),
-            "live_providers": payload.get("liveProviders"),
-            "live_models": payload.get("liveModels"),
+            "updated_at": payload.get("updated_at") or payload.get("updatedAt"),
+            "live_providers": payload.get("live_providers") or payload.get("liveProviders"),
+            "live_models": payload.get("live_models") or payload.get("liveModels"),
             "pricing": args.pricing,
             "sort": args.sort,
             "rows": rows,
