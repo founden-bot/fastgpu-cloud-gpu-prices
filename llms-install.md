@@ -42,7 +42,12 @@ Add the following entry to your `cline_mcp_settings.json` (open Cline -> MCP Ser
       "autoApprove": [
         "list_gpu_prices",
         "match_workload",
-        "estimate_finetune_cost"
+        "benchmark_gpu_vram_price",
+        "estimate_finetune_cost",
+        "plan_gpu_job",
+        "plan_monthly_inference",
+        "list_llm_serving_speeds",
+        "get_model_gpu_matrix"
       ]
     }
   }
@@ -67,6 +72,12 @@ claude mcp add --transport http fastgpu https://fastgpu.co/api/mcp
 gemini extensions install https://github.com/founden-bot/fastgpu-gemini
 ```
 
+Includes `/fastgpu:price`, `/fastgpu:budget`, and `/fastgpu:vram` (Q1 2027 `$/GB-VRAM/hr` and dedicated-monthly vs on-demand benchmark).
+
+## n8n AI Agents & Workflows
+
+Add an **MCP Client Tool** node pointing to `https://fastgpu.co/api/mcp` (Streamable HTTP, no authentication), or import FastGPU's ready-to-run workflow template [`n8n/q1-2027-gpu-vram-budget-router.json`](n8n/q1-2027-gpu-vram-budget-router.json) (submitted on n8n Creator Portal as workflow `#27416`).
+
 ## Cursor / Windsurf / Claude Desktop / Codex
 
 Add to your MCP config file (`.cursor/mcp.json`, `claude_desktop_config.json`, or `~/.codeium/windsurf/mcp_config.json`):
@@ -84,10 +95,11 @@ Add to your MCP config file (`.cursor/mcp.json`, `claude_desktop_config.json`, o
 ## Verify Installation
 
 Ask your assistant:
-- "What is the cheapest live H100 SXM, B200, and RTX 5090 cloud GPU right now?"
+- "Rank Q1 2027 cloud GPUs by $/GB-VRAM/hr for >= 80GB VRAM using `benchmark_gpu_vram_price`, comparing elastic hourly clouds against 24/7 flat-monthly dedicated bare metal."
+- "What is the cheapest live H100 SXM, H200, B200, RTX PRO 6000, and RTX 5090 cloud GPU right now?"
 - "What GPU setup can serve Llama 3.3 70B at INT4 under $2/hr?"
 - "Estimate the QLoRA fine-tuning cost for a 32B model for 8 hours."
 
-All three tools (`list_gpu_prices`, `match_workload`, `estimate_finetune_cost`) are read-only, never require credentials, and never provision or charge anything.
+All 12 tools on FastGPU MCP Server v2.1.0 (`/.well-known/mcp/server-card.json` and `/.well-known/agent-card.json`) are read-only, never require credentials, and never provision or charge anything.
 
-Full docs: https://fastgpu.co/docs
+Full docs: https://fastgpu.co/docs | Live `$/GB-VRAM/hr` benchmark: https://fastgpu.co/gpu-price-per-vram
