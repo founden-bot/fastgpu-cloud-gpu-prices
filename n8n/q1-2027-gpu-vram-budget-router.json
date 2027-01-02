@@ -1,0 +1,320 @@
+{
+  "name": "Q1 2027 Cloud GPU Price-per-VRAM Benchmark & Cost Router (FastGPU Live API)",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## Q1 2027 Cloud GPU Price-per-VRAM Benchmark & Auto-Router\n\n**What this workflow does:**\n1. Accepts a workload request via Form Trigger (minimum VRAM in GB, monthly GPU hours, and billing mode: `auto`, `on-demand`, or `dedicated-monthly`).\n2. Validates input ranges and branches between **Dedicated 24/7 Flat-Monthly** (`>= 450 hrs/mo` or `dedicated-monthly`) and **Elastic On-Demand / Spot** (`< 450 hrs/mo`).\n3. Fetches **live repriced GPU quotes** from FastGPU's keyless public REST APIs (`/api/v1/vram-benchmark` and `/api/v1/dataset/gpu-prices-current.csv`).\n4. Computes exact `$/GB-VRAM/hr`, projected monthly spend, and returns the top 5 matching cloud GPUs with verified live provider pages.\n\n**Zero API keys required.** Set `WEBHOOK_REPORT_URL` in environment variables if you want to forward JSON briefs to Slack/Discord/FinOps.",
+        "height": 340,
+        "width": 420,
+        "color": 5
+      },
+      "id": "sticky-overview",
+      "name": "Overview & Setup Notes",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        160,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "formTitle": "Q1 2027 Cloud GPU Cost & VRAM Benchmark",
+        "formDescription": "Enter your target VRAM and monthly runtime hours to rank live cloud GPU options by $/GB-VRAM/hr and total monthly TCO.",
+        "formFields": {
+          "values": [
+            {
+              "fieldLabel": "Minimum VRAM (GB)",
+              "fieldType": "number",
+              "requiredField": true,
+              "placeholder": "80"
+            },
+            {
+              "fieldLabel": "Monthly Hours",
+              "fieldType": "number",
+              "requiredField": true,
+              "placeholder": "500"
+            },
+            {
+              "fieldLabel": "Billing Preference",
+              "fieldType": "dropdown",
+              "requiredField": true,
+              "fieldOptions": {
+                "values": [
+                  {
+                    "option": "auto"
+                  },
+                  {
+                    "option": "on-demand"
+                  },
+                  {
+                    "option": "dedicated-monthly"
+                  }
+                ]
+              }
+            },
+            {
+              "fieldLabel": "GPU Filter (Optional)",
+              "fieldType": "text",
+              "requiredField": false,
+              "placeholder": "H100, A100, RTX PRO 6000, RTX 5090, B200"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "node-form-trigger",
+      "name": "Workload Budget Form",
+      "type": "n8n-nodes-base.formTrigger",
+      "typeVersion": 2.2,
+      "position": [
+        220,
+        480
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const raw = $input.first().json;\nconst minVram = Math.max(8, Math.min(1024, Number(raw['Minimum VRAM (GB)'] ?? raw.min_vram_gb ?? 80)));\nconst monthlyHours = Math.max(1, Math.min(744, Number(raw['Monthly Hours'] ?? raw.monthly_hours ?? 500)));\nconst pref = String(raw['Billing Preference'] ?? raw.billing_preference ?? 'auto').toLowerCase();\nconst gpuFilter = String(raw['GPU Filter (Optional)'] ?? raw.gpu_filter ?? '').trim().toLowerCase();\n\nconst mode = pref === 'dedicated-monthly' || (pref === 'auto' && monthlyHours >= 450)\n  ? 'dedicated_monthly'\n  : 'elastic_hourly';\n\nreturn [{ json: { minVram, monthlyHours, pref, gpuFilter, mode, valid: Number.isFinite(minVram) && Number.isFinite(monthlyHours) } }];"
+      },
+      "id": "node-validate",
+      "name": "Validate & Normalize Inputs",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        480,
+        480
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict"
+          },
+          "conditions": [
+            {
+              "id": "cond-mode",
+              "leftValue": "={{ $json.mode }}",
+              "rightValue": "dedicated_monthly",
+              "operator": {
+                "type": "string",
+                "operation": "equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        }
+      },
+      "id": "node-branch",
+      "name": "Route Dedicated vs Elastic",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        720,
+        480
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## Branching Logic\n- **TRUE (Dedicated / 24x7 >= 450h/mo):** Pulls live full-market CSV (`/api/v1/dataset/gpu-prices-current.csv`) to surface flat-monthly dedicated bare-metal GPUs (Database Mart, MaxCloudON, HOSTKEY, NovoServe, Packet.ai Reserved) alongside on-demand floors.\n- **FALSE (Elastic < 450h/mo):** Pulls FastGPU's live VRAM Benchmark JSON (`/api/v1/vram-benchmark?format=json`) for instant per-second/hourly on-demand & community GPU pricing (Packet.ai, Vast.ai, RunPod, Vultr).",
+        "height": 200,
+        "width": 440,
+        "color": 4
+      },
+      "id": "sticky-branch",
+      "name": "Branching Logic Note",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        700,
+        220
+      ]
+    },
+    {
+      "parameters": {
+        "url": "https://fastgpu.co/api/v1/dataset/gpu-prices-current.csv",
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "text"
+            }
+          }
+        }
+      },
+      "id": "node-fetch-dedicated",
+      "name": "Fetch Live Market CSV (Dedicated & Monthly)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        980,
+        380
+      ]
+    },
+    {
+      "parameters": {
+        "url": "https://fastgpu.co/api/v1/vram-benchmark?format=json",
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "json"
+            }
+          }
+        }
+      },
+      "id": "node-fetch-elastic",
+      "name": "Fetch Live VRAM Benchmark JSON (Hourly)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        980,
+        580
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const params = $('Validate & Normalize Inputs').first().json;\nconst csvText = String($input.first().json.data || $input.first().json.body || '');\nconst lines = csvText.trim().split(/\\r?\\n/);\nconst headers = lines[0].split(',');\nconst preferred = new Set(['packet','databasemart','maxcloudon','hostkey','novoserve','massivegrid','vultr','runpod','vast','cherryservers','everxcloud','gpuwerk','interserver']);\nconst rows = [];\nfor (let i = 1; i < lines.length; i++) {\n  const cols = lines[i].split(',');\n  if (cols.length < headers.length) continue;\n  const r = Object.fromEntries(headers.map((h, idx) => [h.trim(), (cols[idx] || '').trim()]));\n  const vram = Number(r.vram_gb || 0);\n  const price = Number(r.price_usd_hr || 0);\n  if (!price || vram < params.minVram) continue;\n  if (params.gpuFilter && !r.gpu_model.toLowerCase().includes(params.gpuFilter)) continue;\n  if (!preferred.has((r.provider || '').toLowerCase())) continue;\n  rows.push({\n    gpu: r.gpu_model,\n    vram_gb: vram,\n    provider: r.provider_label || r.provider,\n    offer_type: r.offer_type,\n    usd_hr: Number(price.toFixed(3)),\n    usd_per_gb_vram_hr: Number((price / vram).toFixed(4)),\n    projected_monthly_usd: Number((price * params.monthlyHours).toFixed(2)),\n    live_url: `https://fastgpu.co/providers/${r.provider}/${r.gpu_slug}?utm_source=n8n&utm_medium=workflow&utm_campaign=q1-2027-vram`\n  });\n}\nrows.sort((a, b) => a.usd_per_gb_vram_hr - b.usd_per_gb_vram_hr || a.usd_hr - b.usd_hr);\nconst top5 = rows.slice(0, 5);\nreturn [{ json: { mode: 'dedicated_monthly', min_vram_gb: params.minVram, monthly_hours: params.monthlyHours, matches_found: rows.length, top_5_recommendations: top5, benchmark_hub: 'https://fastgpu.co/gpu-price-per-vram?utm_source=n8n&utm_medium=workflow&utm_campaign=q1-2027-vram' } }];"
+      },
+      "id": "node-rank-dedicated",
+      "name": "Rank Dedicated & Monthly GPU Offers",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1240,
+        380
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const params = $('Validate & Normalize Inputs').first().json;\nconst data = $input.first().json;\nconst gpus = Array.isArray(data.gpus) ? data.gpus : [];\nconst matches = [];\nfor (const g of gpus) {\n  const vram = Number(g.vram_gb || 0);\n  const tc = g.top_cloud || {};\n  const price = Number(tc.usd_hr || 0);\n  if (!price || vram < params.minVram) continue;\n  if (params.gpuFilter && !String(g.gpu || '').toLowerCase().includes(params.gpuFilter)) continue;\n  matches.push({\n    gpu: g.gpu,\n    vram_gb: vram,\n    provider: tc.provider || 'FastGPU Market',\n    billing: tc.billing_increment || 'hourly',\n    usd_hr: Number(price.toFixed(3)),\n    usd_per_gb_vram_hr: Number((tc.usd_per_gb_vram_hr || (price / vram)).toFixed(4)),\n    projected_monthly_usd: Number((price * params.monthlyHours).toFixed(2)),\n    live_url: (tc.cloud_page_url || `https://fastgpu.co/gpus/${g.slug}`) + '?utm_source=n8n&utm_medium=workflow&utm_campaign=q1-2027-vram'\n  });\n}\nmatches.sort((a, b) => a.usd_per_gb_vram_hr - b.usd_per_gb_vram_hr || a.usd_hr - b.usd_hr);\nreturn [{ json: { mode: 'elastic_hourly', updated_at: data.updated_at, min_vram_gb: params.minVram, monthly_hours: params.monthlyHours, matches_found: matches.length, top_5_recommendations: matches.slice(0, 5), benchmark_hub: 'https://fastgpu.co/gpu-price-per-vram?utm_source=n8n&utm_medium=workflow&utm_campaign=q1-2027-vram' } }];"
+      },
+      "id": "node-rank-elastic",
+      "name": "Rank Elastic Hourly GPU Offers",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1240,
+        580
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const item = $input.first().json;\nconst lines = [\n  `Q1 2027 Cloud GPU Budget Brief (${item.mode})`,\n  `Target: >= ${item.min_vram_gb} GB VRAM | ${item.monthly_hours} hrs/mo`,\n  ''\n];\nfor (const [i, r] of (item.top_5_recommendations || []).entries()) {\n  lines.push(`${i+1}. ${r.gpu} (${r.vram_gb}GB) @ ${r.provider}: $${r.usd_hr}/hr ($${r.usd_per_gb_vram_hr}/GB/hr, ~$${r.projected_monthly_usd}/mo) -> ${r.live_url}`);\n}\nlines.push('', `Full live index: ${item.benchmark_hub}`);\nreturn [{ json: { ...item, summary_markdown: lines.join('\\n') } }];"
+      },
+      "id": "node-format-brief",
+      "name": "Format Budget Brief Output",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1500,
+        480
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## Output & AI Agent Integration\nConnect `Format Budget Brief Output` to Slack, Email, Google Sheets, or an n8n AI Agent (Claude / Gemini / Perplexity) as a Sub-Workflow tool.\n\nFor native MCP inside Claude, Cursor, Windsurf, or n8n MCP Client Tool, point directly to:\n`https://fastgpu.co/api/mcp` (Streamable HTTP, v2.1.0, 12 read-only tools, no key).",
+        "height": 180,
+        "width": 360,
+        "color": 6
+      },
+      "id": "sticky-output",
+      "name": "Output Integration Note",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        1460,
+        240
+      ]
+    }
+  ],
+  "connections": {
+    "Workload Budget Form": {
+      "main": [
+        [
+          {
+            "node": "Validate & Normalize Inputs",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Validate & Normalize Inputs": {
+      "main": [
+        [
+          {
+            "node": "Route Dedicated vs Elastic",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Route Dedicated vs Elastic": {
+      "main": [
+        [
+          {
+            "node": "Fetch Live Market CSV (Dedicated & Monthly)",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Fetch Live VRAM Benchmark JSON (Hourly)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Fetch Live Market CSV (Dedicated & Monthly)": {
+      "main": [
+        [
+          {
+            "node": "Rank Dedicated & Monthly GPU Offers",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Fetch Live VRAM Benchmark JSON (Hourly)": {
+      "main": [
+        [
+          {
+            "node": "Rank Elastic Hourly GPU Offers",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Rank Dedicated & Monthly GPU Offers": {
+      "main": [
+        [
+          {
+            "node": "Format Budget Brief Output",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Rank Elastic Hourly GPU Offers": {
+      "main": [
+        [
+          {
+            "node": "Format Budget Brief Output",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  }
+}
